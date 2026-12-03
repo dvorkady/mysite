@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Infra Daily</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<style>
+  /* Layout concept: a single reading column on white, set like a newspaper article.
+     Sticky masthead top-left. Sections divided by hairlines, labelled in small sans capitals. */
+  :root {
+    --bg: #ffffff;
+    --fg: #000000;
+    --muted: #5c5c5c;
+    --rule: #d9d9d9;
+    --tint: #f5f5f5;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    -webkit-text-size-adjust: 100%;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--bg);
+    z-index: 10;
+  }
+  .masthead {
+    position: sticky;
+    top: env(safe-area-inset-top, 0px);
+    z-index: 9;
+    background: var(--bg);
+    margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+    padding: 12px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+    border-bottom: 1px solid var(--rule);
+  }
+  .masthead a {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+    color: var(--fg);
+    text-decoration: none;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding-block: 36px 72px; }
+  .wrap > * { min-width: 0; }
+  .dateline {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+  .lede { font-size: 21px; line-height: 1.5; margin: 0 0 8px; }
+  .meta { font-family: var(--sans); font-size: 14px; color: var(--muted); margin: 0; }
+  section { border-top: 1px solid var(--rule); margin-top: 44px; padding-top: 26px; }
+  .label {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+  }
+  h2 { font-size: 27px; line-height: 1.22; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 12px; text-wrap: balance; }
+  h3 { font-family: var(--sans); font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; margin: 0 0 8px; }
+  p { margin: 0 0 16px; }
+  a { color: var(--fg); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+  .story + .story { margin-top: 34px; }
+  .src { font-family: var(--sans); font-size: 13.5px; color: var(--muted); margin: -4px 0 16px; }
+  .how { background: var(--tint); padding: 16px 18px 4px; margin: 20px 0 8px; }
+  .how p { font-size: 17px; line-height: 1.55; }
+  .links { list-style: none; margin: 0; padding: 0; }
+  .links li { padding: 12px 0; border-top: 1px solid var(--rule); }
+  .links li:first-child { border-top: 0; padding-top: 0; }
+  .links .note { display: block; font-family: var(--sans); font-size: 13.5px; color: var(--muted); margin-top: 2px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .two > div { min-width: 0; }
+  .task { margin: 0; padding-left: 1.2em; }
+  .task li { margin-bottom: 6px; }
+  .quiet { color: var(--muted); font-size: 17px; }
+  footer { border-top: 1px solid var(--rule); margin-top: 44px; padding-top: 22px; font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--muted); }
+  footer p { margin: 0 0 10px; }
+  @media (max-width: 640px) {
+    body { font-size: 18px; }
+    h1 { font-size: 31px; }
+    h2 { font-size: 23px; }
+    .lede { font-size: 19px; }
+    .wrap { padding-block: 26px 56px; }
+    .two { grid-template-columns: 1fr; gap: 24px; }
+    section { margin-top: 36px; }
+  }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+</head>
+<body>
+<header class="masthead"><a href="#top">Infra Daily</a></header>
+
+<main class="wrap" id="top">
+  <p class="dateline">Thursday 3 December 2026</p>
+  <h1>Good morning, Dhruva. Here's what's happening.</h1>
+  <p class="lede">NHAI is about to sell nine more operating highways to a trust, Kuwait handed three of the world's biggest funds a stake in its pipelines, and Indian cities raised about one twenty-second of what that one highway sale is worth.</p>
+  <p class="meta">About 9 minutes today. Issue 1, built by hand to set the format.</p>
+
+  <section>
+    <p class="label">India infrastructure finance</p>
+
+    <article class="story">
+      <h2>NHAI's second sale to its own InvIT: nine roads, about ₹22,000 crore</h2>
+      <p class="src">Source: <a href="https://indianinfrastructure.com/news/nhai-targets-rs-220-billion-through-public-invit-for-highway-asset-monetisation-12852597">Indian Infrastructure</a>, 30 November 2026</p>
+      <p>NHAI plans to move nine operating highway stretches, about 820 km in all, into the Raajmarg Infra Investment Trust (RIIT) and raise roughly ₹22,000 crore. Up to ₹13,000 crore comes from selling new units. Banks and other lenders provide the rest as debt. About a quarter of the new units are set aside for retail investors, and the remainder is expected to go to the sponsor and to Indian and overseas institutions.</p>
+      <p>This is the trust's second round. The first bought five operating roads for about ₹9,500 crore. NHAI uses the proceeds to repay its own borrowing, and its annual monetisation target is ₹30,000 crore. The same report says NHAI has also offered 450 km across four sections to National Highways Infra Trust for that trust's sixth round.</p>
+      <p>The sequence matters for how you read these deals. NHAI builds a road with public money and carries the construction risk. Once traffic is established and the toll stream is visible, it sells the road to investors who want steady, long-dated cash and will accept traffic risk to get it. NHAI is paid upfront and recycles the money into new roads.</p>
+      <div class="how">
+        <h3>How the deal works</h3>
+        <p>An InvIT is a trust that owns operating infrastructure. The sponsor (here NHAI) transfers the roads to the trust and receives cash. The trust pays for them with money from unitholders and from lenders. Lenders are repaid first from toll collections. What remains is paid out to unitholders as distributions.</p>
+        <p>An investor in the units is therefore buying a share of toll cash after debt service. If traffic or toll revenue falls short, distributions fall first, and the unit price follows. Unit prices are also compared with bond yields, so when interest rates move, the price of the units moves too.</p>
+      </div>
+    </article>
+
+    <article class="story">
+      <h2>The wider pipeline: 17 projects and 1,692.5 km on the FY27 list</h2>
+      <p class="src">Source: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266193&reg=3&lang=1">PIB</a>, 28 May 2026</p>
+      <p>The government's tentative list for FY27 names 17 projects covering 1,692.5 km across nine states: Haryana, Jharkhand, Karnataka, Rajasthan, Tamil Nadu, Telangana, Uttar Pradesh, Bihar and Maharashtra. They are to be monetised through TOT and InvITs. The release gives no rupee target, and it notes that the assets planned for RIIT are not on this list, so the RIIT sale above is additional to it.</p>
+      <div class="how">
+        <h3>How the deal works</h3>
+        <p>In a Toll-Operate-Transfer, one concessionaire pays NHAI a lump sum upfront and receives the right to collect tolls on an operating road for a fixed period, after which the road goes back to NHAI. Compared with an InvIT, the buyer is a single operator, not a trust funded by many investors. Both turn a mature road into upfront cash for NHAI.</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <p class="label">India cities</p>
+
+    <article class="story">
+      <h2>Municipal bonds are growing, from a very small base and with a subsidy</h2>
+      <p class="src">Source: <a href="https://www.business-standard.com/finance/news/municipal-bond-issuances-hit-record-high-in-fy26-so-far-amid-fiscal-support-126011100447_1.html">Business Standard</a>, 11 January 2026, citing SEBI data</p>
+      <p>Indian cities made nine municipal bond issues through December 2025, up from three the year before. About ₹1,000 crore was raised in calendar 2025, and the total outstanding stood at ₹3,783.9 crore. First-time issuers in 2025 were Agra, Prayagraj, Varanasi and Bhavnagar. Chennai and Nashik issued again.</p>
+      <p>The article attributes the pick-up to incentives under Amrut 2.0. A first-time issuer receives ₹13 crore for every ₹100 crore of bonds, subject to caps, and there are further incentives for green bonds and pooled issues that let smaller cities borrow together.</p>
+      <p>Put the figures next to the highway story. One NHAI sale of about ₹22,000 crore is more than twenty times what every Indian city raised in bonds in a year. The incentive tells you the market does not yet price city credit at a rate cities will pay without help. For your capstone, the question is what would have to change in city revenues and governance for the subsidy to become unnecessary.</p>
+    </article>
+
+    <article class="story">
+      <h3>Links for you to read further</h3>
+      <ul class="links">
+        <li><a href="https://www.smartcitiesworld.net/news/finalists-chosen-to-transform-crowd-management-in-sacred-indian-city-11826">Finalists chosen to transform crowd management in sacred Indian city</a><span class="note">Smart Cities World. I could not confirm the publication date.</span></li>
+        <li><a href="https://www.smartcitiesworld.net/news/india-documents-landmark-smart-city-projects-to-capture-best-practice-7289">India documents landmark smart city projects to capture best practice</a><span class="note">Smart Cities World. Older piece, useful as background on the Smart Cities Mission.</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <p class="label">Global deals</p>
+
+    <article class="story">
+      <h2>Kuwait leases its crude pipelines to Blackstone, Brookfield and KKR for $16 billion</h2>
+      <p class="src">Source: <a href="https://bluevaultpartners.com/blackstone-brookfield-and-kkr-join-record-16-billion-kuwait-pipeline-infrastructure-partnership/">Blue Vault</a>, 30 July 2026. Not from this week, but it is the clearest template for a structure you will meet often.</p>
+      <p>Kuwait Oil Company signed a lease-and-leaseback with a consortium of the three firms. The consortium takes 49% of a newly formed joint venture that holds usage rights to Kuwait's 13 domestic and export crude pipelines. KOC keeps 51%, keeps full ownership of the network and keeps running and maintaining it. The lease lasts 20.5 years and the deal is valued at $16 billion, with about $7.85 billion expected to reach Kuwait upfront to fund its plan to reach 4 million barrels a day of capacity by 2035.</p>
+      <p>The article does not give the pricing or payment terms. It describes the appeal as long-duration, tariff-based cash flows, so the likely return is lease payments linked to pipeline use. Treat that as an inference until the terms are published.</p>
+      <div class="how">
+        <h3>Why it differs from the norm</h3>
+        <p>A fund usually buys an asset outright, or buys a majority and operates it. Here the seller keeps control, ownership and operations, and the investors buy only a contracted claim on the cash the pipes generate. Kuwait gets capital without giving up the asset or its strategic control. The investors accept a narrower package: no operating role, a 49% minority position and a fixed term.</p>
+        <p>Compare it with the RIIT sale above. In both, a public body sells the right to future cash to raise money now. NHAI sells to a listed trust that many investors can own. Kuwait sells to three large private funds in one transaction.</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <p class="label">Frontier Watch</p>
+    <div class="two">
+      <div>
+        <h3>India</h3>
+        <p>MeitY figures reported by <a href="https://www.crnasia.com/india/news/2026/india-s-data-centre-capacity-crosses-1-5-gw-as-metro-hubs-drive-growth">CRN Asia</a> (19 March 2026) put India's data centre capacity at over 1,500 MW in 2025, up from about 375 MW in 2020. Mumbai and Navi Mumbai hold 790 MW, Chennai 305 MW and Bengaluru 182 MW. Budget 2026-27 announced a tax exemption through 2047 for foreign cloud providers serving global clients from Indian data centres. The report lists power availability as a main constraint.</p>
+      </div>
+      <div>
+        <h3>Global</h3>
+        <p>A <a href="https://kpmg.com/de/en/insights/digital-transformation/artificial-intelligence/artificial-intelligence-as-a-strategic-success-factor.html">KPMG survey</a> of asset management and private equity leaders found that 71% are changing how they recruit early-career professionals, in response to AI. The survey summary does not say how. It is a data point for the skills you are building: judgement on top of models you can check by hand.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">What you're learning</p>
+    <p><strong>Week 0: diagnostic and setup.</strong> Today's tasks from your plan:</p>
+    <ul class="task">
+      <li>Write the 300-word essay on who pays for a city to exist and where a private developer makes money. Keep it private.</li>
+      <li>Open Excel and list what you cannot do yet.</li>
+      <li>Choose your fixed daily hour.</li>
+    </ul>
+    <p class="quiet" style="margin-top:16px">Question for today: after NHAI sells a road to RIIT, who is exposed if traffic falls short, and what happens to the unit price?</p>
+  </section>
+
+  <section>
+    <p class="label">Paper of the day</p>
+    <h2><a href="https://www.nber.org/papers/w34537">Financial Returns to Equity Investments in Infrastructure in Emerging-Market and Developing Economies</a></h2>
+    <p class="src">Anusha Chari, Peter Blair Henry, Yanru Lee and Paolo Mauro. NBER Working Paper 34537. Summary: <a href="https://www.nber.org/digest/202602/rate-return-emerging-market-infrastructure-projects">NBER Digest, February 2026</a></p>
+    <p>The authors study 266 equity investments the IFC made in power, telecom, transport and utilities between 1961 and 2020. Against the S&amp;P 500 the portfolio beat public markets, with a public market equivalent (PME) of 1.17, about 2 percentage points a year over an average hold of roughly eight years. Against MSCI Emerging Markets the PME was 1.26. A PME above 1.0 means the investment beat the public index over the same period.</p>
+    <p>Read it for the result most people skip. Investments started between 2010 and 2020 had a PME of 0.68 against the S&amp;P 500, so recent vintages underperformed. The authors point to strong US stock returns, weaker conditions in some emerging markets and dollar appreciation. It is the best available answer to whether emerging-market infrastructure pays, and it is a useful correction to a one-sided pitch.</p>
+  </section>
+
+  <footer>
+    <p>The regulator update appears here on Mondays. The monthly reading list appears on the 1st. Neither is due today.</p>
+    <p>Items above are dated. Most are older than a week because this first issue was assembled from a single round of searches. Once the daily refresh runs, it will work from a fixed list of sources and show fewer items on quiet days. Figures were read from the linked articles, not from filings, so check the filing before you quote a number.</p>
+  </footer>
+</main>
+</body>
+</html>
