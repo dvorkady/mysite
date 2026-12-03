@@ -71,14 +71,7 @@
     background: var(--fg); color: var(--bg); text-decoration: none;
   }
   .masthead a.ask svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
-  .masthead a.ask .tip {
-    position: absolute; right: 58px; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 0.15s;
-    background: var(--fg); color: var(--bg);
-    font-family: var(--sans); font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-    padding: 7px 11px;
-  }
   .masthead a.ask:hover, .masthead a.ask:focus-visible { background: var(--topic); }
-  .masthead a.ask:hover .tip, .masthead a.ask:focus-visible .tip { opacity: 1; background: var(--topic); }
   .masthead a.ask:focus-visible { outline: 2px solid var(--topic); outline-offset: 3px; }
   .wrap { max-width: 680px; margin: 0 auto; padding-block: 36px 72px; }
   .wrap > * { min-width: 0; }
@@ -146,7 +139,7 @@
 
 </head>
 <body>
-<header class="masthead"><a href="#top"><em class="topic">Infra</em> Daily</a><a class="ask" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new" aria-label="Open Claude in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><span class="tip">Ask Claude</span></a></header>
+<header class="masthead"><a href="#top"><em class="topic">Infra</em> Daily</a><a class="ask" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new" aria-label="Open Claude in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg></a></header>
 
 <main class="wrap" id="top">
   <p class="dateline">Thursday 3 December 2026</p>
