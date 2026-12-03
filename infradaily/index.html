@@ -63,6 +63,16 @@
     text-decoration: none;
   }
   .masthead .topic { font-family: var(--serif); font-size: 22px; font-weight: 700; letter-spacing: -0.015em; color: var(--topic); font-style: italic; }
+  .masthead a.ask {
+    position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 8;
+    writing-mode: vertical-rl;
+    background: var(--fg); color: var(--bg);
+    font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 16px 9px; padding-right: calc(9px + env(safe-area-inset-right, 0px));
+    text-decoration: none;
+  }
+  .masthead a.ask:hover { background: var(--topic); }
+  .masthead a.ask:focus-visible { outline: 2px solid var(--topic); outline-offset: 2px; }
   .wrap { max-width: 680px; margin: 0 auto; padding-block: 36px 72px; }
   .wrap > * { min-width: 0; }
   .dateline {
@@ -124,12 +134,19 @@
     .two { grid-template-columns: 1fr; gap: 24px; }
     section { margin-top: 36px; }
   }
+  @media (max-width: 760px) {
+    .masthead a.ask {
+      writing-mode: horizontal-tb; top: auto; transform: none;
+      right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      padding: 11px 16px; border-radius: 999px; font-size: 12.5px;
+    }
+  }
   @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
 
 </head>
 <body>
-<header class="masthead"><a href="#top"><em class="topic">Infra</em> Daily</a></header>
+<header class="masthead"><a href="#top"><em class="topic">Infra</em> Daily</a><a class="ask" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new" aria-label="Open Claude in a new tab">Ask Claude</a></header>
 
 <main class="wrap" id="top">
   <p class="dateline">Thursday 3 December 2026</p>
