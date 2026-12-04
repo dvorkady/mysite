@@ -1,0 +1,138 @@
+{
+ "week": 1,
+ "kind": "Excel drill",
+ "title": "Excel drill: references, SUMIF, XLOOKUP",
+ "titleHtml": "Excel drill: <i>references</i> and lookups",
+ "lead": "Build a ratio table from raw numbers in a blank workbook, using no template and as little mouse as you can manage.",
+ "duration": "1 hour · Excel open, phone away",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–10",
+     "text": "Shortcuts. Practise until you stop looking: Ctrl+Arrow (jump), Ctrl+Shift+Arrow (select a block), F2 (edit), F4 (cycle references), Ctrl+D and Ctrl+R (fill down and right), Alt+= (AutoSum), Ctrl+1 (format cells). On a Mac, use Cmd for Ctrl, and Cmd+T for references."
+    },
+    {
+     "min": "10–20",
+     "text": "References (first video). Then build a 5 by 5 multiplication grid with <strong>one</strong> formula copied across the whole grid."
+    },
+    {
+     "min": "20–35",
+     "text": "SUMIF and XLOOKUP (second video, plus Microsoft's <a href=\"https://support.microsoft.com/article/08961937-d6ff-4634-bdcd-57d17eec9631\">SUMIF</a> and <a href=\"https://support.microsoft.com/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929\">XLOOKUP</a> pages if stuck)."
+    },
+    {
+     "min": "35–60",
+     "text": "The ratio table."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "6r51SWSImYY",
+   "title": "Beginners guide to Relative, Absolute and Mixed Cell References in Excel",
+   "channel": "Bitesize Excel"
+  },
+  {
+   "type": "p",
+   "text": "<code>A1</code> moves when copied. <code>$A$1</code> never moves. <code>$A1</code> locks the column. <code>A$1</code> locks the row."
+  },
+  {
+   "type": "mcq",
+   "q": "Your multiplication grid has row numbers in column A and column numbers in row 1. Which formula in B2 can be copied to the whole grid?",
+   "options": [
+    "<code>=A2*B1</code>",
+    "<code>=$A$2*$B$1</code>",
+    "<code>=$A2*B$1</code>",
+    "<code>=A$2*$B1</code>"
+   ],
+   "answer": 2,
+   "explain": "Lock the column of the row header ($A) and the row of the column header ($1). Everything else moves."
+  },
+  {
+   "type": "video",
+   "id": "xnLvEhXWSas",
+   "title": "How an Excel Pro Uses XLOOKUP",
+   "channel": "Leila Gharani"
+  },
+  {
+   "type": "h",
+   "text": "Raw data (practice company, made-up numbers, ₹ crore)"
+  },
+  {
+   "type": "p",
+   "text": "Copy this into a sheet named <strong>Data</strong> and use Data → Text to Columns (comma) to split it."
+  },
+  {
+   "type": "code",
+   "text": "Item,Year,Value\nRevenue,FY24,900\nRevenue,FY25,1000\nRevenue,FY26,1120\nEBITDA,FY24,760\nEBITDA,FY25,850\nEBITDA,FY26,950\nDepreciation,FY24,270\nDepreciation,FY25,300\nDepreciation,FY26,330\nInterest,FY24,140\nInterest,FY25,150\nInterest,FY26,170\nNet income,FY24,262\nNet income,FY25,300\nNet income,FY26,338\nDebt,FY24,3000\nDebt,FY25,3300\nDebt,FY26,3700\nEquity,FY24,2300\nEquity,FY25,2500\nEquity,FY26,2720\nCapex,FY24,600\nCapex,FY25,700\nCapex,FY26,800"
+  },
+  {
+   "type": "h",
+   "text": "Tasks"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "text": "<strong>SUMIF:</strong> total capex over all three years with one formula that reads \"Capex\" from an input cell."
+    },
+    {
+     "text": "<strong>XLOOKUP:</strong> on a sheet named Ratios, pull each value into a grid (items down, years across). Combine item and year in the lookup, for example <code>=XLOOKUP($A3&amp;B$2, Data!$A$2:$A$25&amp;Data!$B$2:$B$25, Data!$C$2:$C$25)</code>, and copy one formula across the grid."
+    },
+    {
+     "text": "<strong>Ratios for each year:</strong> EBITDA margin, net margin, debt to equity, debt to EBITDA, interest cover (EBITDA ÷ interest), capex ÷ depreciation, return on equity."
+    },
+    {
+     "text": "<strong>Formatting:</strong> inputs in blue font, formulas in black, percentages to one decimal place."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "What is FY26 interest cover (EBITDA ÷ interest)?",
+   "options": [
+    "3.9x",
+    "5.6x",
+    "6.8x",
+    "2.4x"
+   ],
+   "answer": 1,
+   "explain": "950 ÷ 170 = 5.59x."
+  },
+  {
+   "type": "reveal",
+   "summary": "Check all your FY26 answers",
+   "items": [
+    "EBITDA margin 84.8%. Net margin 30.2%. Debt to equity 1.36x. Debt to EBITDA 3.89x. Interest cover 5.59x. Capex ÷ depreciation 2.42x. Return on equity 12.4% on closing equity. Three-year capex total 2,100."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved in your models folder as W01_ratio_drill.xlsx.",
+    "Optional: paste a screenshot in the study thread and Claude checks the formulas."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "XLOOKUP function",
+   "by": "Microsoft Support",
+   "url": "https://support.microsoft.com/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929",
+   "why": "Every argument, including match mode and if_not_found."
+  },
+  {
+   "kind": "Reading",
+   "title": "SUMIF function",
+   "by": "Microsoft Support",
+   "url": "https://support.microsoft.com/article/08961937-d6ff-4634-bdcd-57d17eec9631",
+   "why": "Criteria syntax, wildcards and SUMIFS for more than one condition."
+  }
+ ]
+}

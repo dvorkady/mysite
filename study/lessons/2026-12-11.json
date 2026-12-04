@@ -1,0 +1,54 @@
+{
+ "week": 1,
+ "kind": "Review",
+ "title": "Review, essay outline, frontier watch",
+ "titleHtml": "Review, essay outline, <i>frontier</i> watch",
+ "lead": "Friday closes the week: you leave with an essay outline and one honest note on where AI tools help and where they mislead.",
+ "duration": "1 hour",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–30",
+     "text": "Review with Claude. Post \"review\" in the study thread with your weak-spots list and your three Power Grid observations. Claude pushes back on anything vague and sets two short fix-ups for the weekend."
+    },
+    {
+     "min": "30–45",
+     "text": "Essay outline for Sunday. The angle: <strong>how an infrastructure company actually makes money</strong>. A one-line thesis and three supporting points, using Power Grid as the example. Write it yourself."
+    },
+    {
+     "min": "45–60",
+     "text": "Frontier watch. Give an AI tool one section of the <a href=\"https://www.powergrid.in/sites/default/files/annual_reports/Powergrid%20Annual%20Report%202025-26%20Final_1.pdf\">Power Grid annual report</a> and ask for a summary with figures. Then check every figure against the PDF."
+    }
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Your essay thesis, in one sentence.",
+   "answer": [
+    "No model answer: this is yours. A strong thesis makes a claim someone could disagree with, for example about who really carries the risk, not just a description of the business."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Frontier watch: how many figures did the AI give, how many were right, and what kind of mistakes did it make?",
+   "answer": [
+    "Common mistakes to look for: wrong year, crore versus lakh or million, standalone figures given as consolidated, and figures that appear nowhere in the report."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Essay outline saved.",
+    "Frontier watch note in your log.",
+    "Hours for the week logged in column M of the plan sheet."
+   ]
+  }
+ ],
+ "later": []
+}

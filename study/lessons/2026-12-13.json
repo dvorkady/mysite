@@ -1,0 +1,38 @@
+{
+ "week": 1,
+ "kind": "Sunday essay",
+ "title": "Essay: how an infrastructure company actually makes money",
+ "titleHtml": "Essay: how an infrastructure company actually <i>makes money</i>",
+ "lead": "Write 600 to 800 words from Friday's outline. Write alone, with no AI drafting.",
+ "duration": "2 hours",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "How to approach it"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Open with your thesis in the first two sentences.",
+    "Use Power Grid as the running example, with two or three figures you checked yourself.",
+    "Say who pays, why, for how long, and what could break it.",
+    "End with what this means for an investor."
+   ]
+  },
+  {
+   "type": "box",
+   "items": [
+    "On Monday 14 December, the first 15 minutes are Claude's critique of the <strong>argument</strong> only, not the prose. Then you fix it and publish."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Draft essay saved.",
+    "Word count between 600 and 800.",
+    "Week 1 total: 5 weekday hours + 4.5 weekend hours = 9.5."
+   ]
+  }
+ ],
+ "later": []
+}

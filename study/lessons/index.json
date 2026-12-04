@@ -1,0 +1,174 @@
+{
+ "weeks": {
+  "1": {
+   "start": "2026-12-07",
+   "phase": "1 Foundations",
+   "focus": "Financial statements and Excel basics"
+  },
+  "2": {
+   "start": "2026-12-14",
+   "phase": "1 Foundations",
+   "focus": "Accounting for capital-heavy businesses",
+   "learn": "Accruals versus cash, depreciation, working capital, capex versus opex. Indian case: IRB Infrastructure."
+  },
+  "3": {
+   "start": "2026-12-21",
+   "phase": "1 Foundations",
+   "focus": "Three-statement model",
+   "learn": "Linking the three statements through debt, interest, tax and cash. Indian case: Indus Towers."
+  },
+  "4": {
+   "start": "2026-12-28",
+   "phase": "1 Foundations",
+   "focus": "Ratios and model audit",
+   "learn": "Leverage, coverage, return on capital, free cash flow. Compare Power Grid, IRB and Indus Towers."
+  },
+  "5": {
+   "start": "2027-01-04",
+   "phase": "2 Valuation",
+   "focus": "Time value and IRR"
+  },
+  "6": {
+   "start": "2027-01-11",
+   "phase": "2 Valuation",
+   "focus": "Cost of capital"
+  },
+  "7": {
+   "start": "2027-01-18",
+   "phase": "2 Valuation",
+   "focus": "Enterprise value and comparables"
+  },
+  "8": {
+   "start": "2027-01-25",
+   "phase": "2 Valuation",
+   "focus": "Sensitivity analysis and review"
+  },
+  "9": {
+   "start": "2027-02-01",
+   "phase": "3 Deals and funds",
+   "focus": "M&A mechanics"
+  },
+  "10": {
+   "start": "2027-02-08",
+   "phase": "3 Deals and funds",
+   "focus": "LBO and fund economics"
+  },
+  "11": {
+   "start": "2027-02-15",
+   "phase": "4 Project finance",
+   "focus": "Project finance structure"
+  },
+  "12": {
+   "start": "2027-02-22",
+   "phase": "4 Project finance",
+   "focus": "Revenue build"
+  },
+  "13": {
+   "start": "2027-03-01",
+   "phase": "4 Project finance",
+   "focus": "Debt sizing"
+  },
+  "14": {
+   "start": "2027-03-08",
+   "phase": "4 Project finance",
+   "focus": "Waterfall and reserves"
+  },
+  "15": {
+   "start": "2027-03-15",
+   "phase": "4 Project finance",
+   "focus": "Returns and sensitivities"
+  },
+  "16": {
+   "start": "2027-03-22",
+   "phase": "4 Project finance",
+   "focus": "Risk and model audit"
+  },
+  "17": {
+   "start": "2027-03-29",
+   "phase": "5 Indian sectors",
+   "focus": "Power sector"
+  },
+  "18": {
+   "start": "2027-04-05",
+   "phase": "5 Indian sectors",
+   "focus": "Roads and InvITs"
+  },
+  "19": {
+   "start": "2027-04-12",
+   "phase": "5 Indian sectors",
+   "focus": "Digital infrastructure and airports"
+  },
+  "20": {
+   "start": "2027-04-19",
+   "phase": "5 Indian sectors",
+   "focus": "Water, waste and institutions"
+  },
+  "21": {
+   "start": "2027-04-26",
+   "phase": "6 City development",
+   "focus": "Land and approvals"
+  },
+  "22": {
+   "start": "2027-05-03",
+   "phase": "6 City development",
+   "focus": "Development and city finance"
+  },
+  "23": {
+   "start": "2027-05-10",
+   "phase": "7 Investment memo",
+   "focus": "Diligence and risk"
+  },
+  "24": {
+   "start": "2027-05-17",
+   "phase": "7 Investment memo",
+   "focus": "Investment memo"
+  },
+  "25": {
+   "start": "2027-05-24",
+   "phase": "8 Capstone and outreach",
+   "focus": "Capstone research"
+  },
+  "26": {
+   "start": "2027-05-31",
+   "phase": "8 Capstone and outreach",
+   "focus": "Portfolio and outreach"
+  }
+ },
+ "lessons": [
+  {
+   "date": "2026-12-07",
+   "week": 1,
+   "title": "How the three statements connect"
+  },
+  {
+   "date": "2026-12-08",
+   "week": 1,
+   "title": "Excel drill: references, SUMIF, XLOOKUP"
+  },
+  {
+   "date": "2026-12-09",
+   "week": 1,
+   "title": "Power Grid: the business and its segments"
+  },
+  {
+   "date": "2026-12-10",
+   "week": 1,
+   "title": "Cash is king, then a quiz"
+  },
+  {
+   "date": "2026-12-11",
+   "week": 1,
+   "title": "Review, essay outline, frontier watch"
+  },
+  {
+   "date": "2026-12-12",
+   "week": 1,
+   "title": "Build the model template with Power Grid history"
+  },
+  {
+   "date": "2026-12-13",
+   "week": 1,
+   "title": "Essay: how an infrastructure company actually makes money"
+  }
+ ]
+}

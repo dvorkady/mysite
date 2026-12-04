@@ -1,0 +1,108 @@
+{
+ "week": 1,
+ "kind": "Indian case",
+ "title": "Power Grid: the business and its segments",
+ "titleHtml": "Power Grid: the <i>business</i> and its segments",
+ "lead": "Today you read, not analyse. By the end you should be able to say in two sentences what Power Grid sells, to whom, and how the price is set.",
+ "duration": "1 hour · annual report open in a second tab",
+ "blocks": [
+  {
+   "type": "box",
+   "items": [
+    "<strong>Source:</strong> <a href=\"https://www.powergrid.in/sites/default/files/annual_reports/Powergrid%20Annual%20Report%202025-26%20Final_1.pdf\">POWERGRID Annual Report 2025-26</a> (from the <a href=\"https://www.powergrid.in/en/annual-reports\">annual reports page</a>).",
+    "<strong>Scale:</strong> the <a href=\"https://www.powergrid.in/sites/default/files/press_document/Press%20release%20Q4%20FY26%20%20FY26_%20FINAL_0.pdf\">Q4 FY26 press release</a> reports FY26 (Apr 2025 to Mar 2026) consolidated total income of ₹47,684 crore, profit after tax of ₹15,928 crore, 1,84,960 circuit km of lines and 291 substations."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–10",
+     "text": "The corporate overview and chairman's letter. Write down the three biggest claims the company makes about itself."
+    },
+    {
+     "min": "10–35",
+     "text": "Management Discussion and Analysis, business sections. Find how transmission revenue is earned: tariffs set by CERC on a regulated return, versus projects won through competitive bidding (TBCB)."
+    },
+    {
+     "min": "35–50",
+     "text": "The segment note in the consolidated financial statements (search the PDF for \"segment\"). Note revenue and assets for each segment: transmission, telecom, consultancy and any others listed."
+    },
+    {
+     "min": "50–60",
+     "text": "Write your three observations."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Before you read: which best describes how most of Power Grid's transmission revenue is set?",
+   "options": [
+    "By how much electricity flows through its lines each day",
+    "By tariffs that recover costs plus a return on equity, set by a regulator or fixed in a bid",
+    "By spot prices on the power exchange",
+    "By advertising and telecom fees"
+   ],
+   "answer": 1,
+   "explain": "Transmission is paid for being available, not for volume. Regulated assets earn a tariff set by CERC; TBCB assets earn the tariff fixed in the winning bid. Check this against what the report says."
+  },
+  {
+   "type": "h",
+   "text": "Answer as you read"
+  },
+  {
+   "type": "open",
+   "q": "What share of revenue comes from transmission? Give the figure and the page.",
+   "answer": [
+    "Check your figure in the segment note. If it is above 90%, ask yourself what that means for how risky the other segments are to the whole company."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Who pays Power Grid, and what happens if they pay late?",
+   "answer": [
+    "Look for the payment security mechanism and late payment surcharge in the MD&amp;A. The payers are mostly state distribution companies, via the national pooling arrangement. Bring what you find to Friday's review."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "How does revenue differ between a regulated (cost-plus) asset and a TBCB asset?",
+   "answer": [
+    "Regulated: the tariff is reset to recover approved costs plus a set return on equity, so overruns can be passed through if approved. TBCB: the tariff is fixed for the contract term at the bid level, so the bidder carries cost overruns and keeps savings."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Which number in the report would you most want to check against another source, and why?",
+   "answer": [
+    "No model answer: this one is your judgement. Bring it to Friday's review."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Three observations in your learning log, each one sentence, each tied to a page number in the report."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Report",
+   "title": "POWERGRID Annual Report 2024-25",
+   "by": "Power Grid Corporation",
+   "url": "https://www.powergrid.in/sites/default/files/annual_reports/Powergrid_Annual_Report_2024-25-1.pdf",
+   "why": "The previous year, for the five-year history you enter on Saturday."
+  },
+  {
+   "kind": "Reading",
+   "title": "Q4 FY26 results press release",
+   "by": "Power Grid Corporation",
+   "url": "https://www.powergrid.in/sites/default/files/press_document/Press%20release%20Q4%20FY26%20%20FY26_%20FINAL_0.pdf",
+   "why": "Two pages: how the company sums up its own year."
+  }
+ ]
+}
