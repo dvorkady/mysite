@@ -1,4 +1,216 @@
-{"date":"2026-12-04","week":null,"sample":true,"questions":[
-{"cat":"fin","topic":"LBO","q":"In a leveraged buyout, what usually happens to the buyer's equity return if more debt is used and the deal performs as planned?","options":["It rises, because less equity is needed for the same asset","It falls, because interest costs always exceed profit","It is unchanged","It becomes guaranteed"],"answer":0,"explain":"Debt replaces equity in the purchase price, so the same profit is shared over a smaller equity cheque. Risk rises too.","link":""},
-{"cat":"study","topic":"Sample","q":"This is a sample question to test the page. Which option is marked correct?","options":["A","B","C","D"],"answer":1,"explain":"B is correct in this sample.","link":""}
-]}
+{
+ "date": "2026-12-04",
+ "week": 1,
+ "questions": [
+  {
+   "cat": "study",
+   "topic": "Cash flow from operations",
+   "q": "A toll road company reports net profit of ₹100 crore. Depreciation was ₹30 crore and trade receivables rose by ₹20 crore during the year. Ignoring everything else, what is cash flow from operations?",
+   "options": [
+    "₹150 crore",
+    "₹90 crore",
+    "₹110 crore",
+    "₹130 crore"
+   ],
+   "answer": 2,
+   "explain": "Start at profit, add back non-cash depreciation (+30) and subtract the rise in receivables (−20), because money owed but not yet collected is not cash: 100 + 30 − 20 = 110.",
+   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+  },
+  {
+   "cat": "study",
+   "topic": "Linking the statements",
+   "q": "A power company borrows ₹500 crore and immediately spends it all on a new substation. On the day of the purchase, what happens to its balance sheet?",
+   "options": [
+    "Assets fall and equity rises",
+    "Nothing changes until the substation earns revenue",
+    "Assets rise and equity rises by ₹500 crore",
+    "Assets and liabilities both rise by ₹500 crore; equity is unchanged"
+   ],
+   "answer": 3,
+   "explain": "The substation is a new asset and the loan a new liability of the same size, so equity does not move. Profit only changes later, through depreciation and interest.",
+   "link": ""
+  },
+  {
+   "cat": "study",
+   "topic": "Capex versus expense",
+   "q": "A transmission company spends ₹1,000 crore on a line expected to last 25 years, depreciated straight-line with no residual value. How does this show up in year one?",
+   "options": [
+    "₹1,000 crore expense on the income statement and ₹1,000 crore operating cash outflow",
+    "₹40 crore depreciation on the income statement; ₹1,000 crore investing cash outflow",
+    "₹40 crore investing cash outflow; ₹1,000 crore expense on the income statement",
+    "No effect on any statement until the line is commissioned and earning"
+   ],
+   "answer": 1,
+   "explain": "Capex is spread over the asset's life as depreciation (1,000 ÷ 25 = 40 a year) but the cash leaves at once, in investing activities. That gap is why profit and cash differ so much in infrastructure.",
+   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+  },
+  {
+   "cat": "study",
+   "topic": "Profit versus cash",
+   "q": "Power Grid-style transmission companies often report strong, steady profits but small or negative free cash flow in years of heavy building. What is the most likely reason?",
+   "options": [
+    "Their tariffs are not recorded as revenue",
+    "Depreciation is counted twice",
+    "Interest payments are excluded from profit",
+    "Large capital spending uses cash that profit does not reflect"
+   ],
+   "answer": 3,
+   "explain": "Free cash flow subtracts capex from operating cash, while profit only carries a small slice of that capex each year as depreciation. In a building phase, cash spent on new lines far exceeds depreciation.",
+   "link": ""
+  },
+  {
+   "cat": "study",
+   "topic": "Excel references",
+   "q": "In a ratio table, cell B1 holds the tax rate and you want =C5*(1-B1) to keep pointing at B1 when you copy it down 20 rows and across 5 columns. How should B1 be written?",
+   "options": [
+    "$B$1",
+    "B$1",
+    "$B1",
+    "B1"
+   ],
+   "answer": 0,
+   "explain": "Dollar signs before both the column and the row lock the reference in both directions. B$1 would drift across columns, and $B1 would drift down rows.",
+   "link": "https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0b8d0baca9"
+  },
+  {
+   "cat": "study",
+   "topic": "XLOOKUP",
+   "q": "You have a table of five years of Power Grid revenue with years in column A and revenue in column D. Which formula returns FY2025 revenue, and returns \"n/a\" if that year is missing?",
+   "options": [
+    "=SUMIF(D:D,\"FY2025\",A:A)",
+    "=XLOOKUP(\"FY2025\",A:A,D:D,\"n/a\")",
+    "=XLOOKUP(\"FY2025\",D:D,A:A,\"n/a\")",
+    "=XLOOKUP(A:A,\"FY2025\",D:D)"
+   ],
+   "answer": 1,
+   "explain": "XLOOKUP takes the value to find, the column to search, the column to return, then an optional value if not found. Swapping the search and return columns would look for the year among revenue figures.",
+   "link": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929"
+  },
+  {
+   "cat": "study",
+   "topic": "Interest and debt repayment",
+   "q": "A company pays ₹60 crore of interest and repays ₹200 crore of loan principal this year. Which statement is correct?",
+   "options": [
+    "Both reduce net profit",
+    "Neither affects the cash flow statement",
+    "Only the interest reduces profit; the principal repayment appears only as a financing cash outflow",
+    "Only the principal repayment reduces profit"
+   ],
+   "answer": 2,
+   "explain": "Interest is a cost of borrowing and hits the income statement. Repaying principal just shrinks a liability, so it moves cash and the balance sheet but not profit.",
+   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+  },
+  {
+   "cat": "infra",
+   "topic": "Raajmarg InvIT purchase",
+   "q": "Raajmarg InvIT seeks approval to buy up to ₹22,000 crore of NHAI roads, about 3.3 times its own market value, funded partly by new units. As an existing unitholder, what should you watch most closely?",
+   "options": [
+    "The price of the new units against the price paid for the roads",
+    "Whether NHAI keeps the roads on its own balance sheet",
+    "The trust's share price on the day of the vote",
+    "Whether the roads are in the same state as existing ones"
+   ],
+   "answer": 0,
+   "explain": "NHAI is both seller and sponsor, so this is a related-party deal. If the roads are bought dear or the new units are issued cheap, future toll cash is spread more thinly across holders.",
+   "link": "https://www.stockwatch.live/in/reports/raajmarg-invit-puts-a-22000-crore-nhai-road-purchase-33-its-market-cap-to-a-dec-20-unitholder-vote-7e7642b6-b8e4-4d58-9a0e-2080793f94ea"
+  },
+  {
+   "cat": "infra",
+   "topic": "PGInvIT tariff step-down",
+   "q": "PGInvIT expects income from its existing transmission tariffs to fall about 22–23% around FY2027-28. Why does this matter when comparing its yield with another InvIT's?",
+   "options": [
+    "It shows transmission lines carry high demand risk",
+    "Today's yield overstates what the same assets will pay later, unless new assets are bought",
+    "It means the distribution guidance must be cut immediately",
+    "It only matters if interest rates rise"
+   ],
+   "answer": 1,
+   "explain": "Availability-based tariffs can step down on a known date, so a trust holding only its first assets shrinks. Model the step-down year by year rather than comparing headline yields.",
+   "link": "https://www.multibagg.ai/market-pulse/articles/pginvit-debt-capacity-tbcb-bids-concall-cmx4lnisa00042ontphtdhs5g"
+  },
+  {
+   "cat": "infra",
+   "topic": "AES take-private",
+   "q": "The GIP-EQT consortium bought AES for equity of $10.7 billion at an enterprise value of about $35.1 billion. Roughly how much net debt stays with the business, and what makes the deal unusual?",
+   "options": [
+    "About $10.7 billion; the buyers refinanced all existing debt",
+    "About $45.8 billion; the buyers added heavy new acquisition debt",
+    "About $24.4 billion; the buyers paid the purchase price with equity, leaving existing debt in place",
+    "About $35.1 billion; the deal had no equity component"
+   ],
+   "answer": 2,
+   "explain": "Enterprise value minus equity value is roughly net debt: 35.1 − 10.7 ≈ 24.4. Infrastructure buyouts often add new borrowing, but here the consortium funded the purchase with equity because AES needs heavy future investment.",
+   "link": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_ex99-1.htm"
+  },
+  {
+   "cat": "infra",
+   "topic": "Bengaluru North municipal bond",
+   "q": "Bengaluru North's ₹200 crore bond is rated AA+ with no Karnataka government guarantee. What mainly lets lenders accept it without a state guarantee?",
+   "options": [
+    "Tolls from the elevated corridors are paid directly to bondholders",
+    "SEBI guarantees municipal bonds it approves",
+    "The AMRUT 2.0 incentive of ₹26 crore covers repayment",
+    "An escrow sweeping chosen city revenues daily, plus a one-year interest reserve"
+   ],
+   "answer": 3,
+   "explain": "Ring-fenced cash from the escrow and the reserve stands in for a guarantee. The corridor tolls go to the private builder; the city borrows to fund its viability gap share, so bondholders are repaid from city revenue.",
+   "link": "https://dailypioneer.com/business/bengaluru-north-corporation-sebi-approval-municipal-bonds"
+  },
+  {
+   "cat": "fin",
+   "topic": "Management fee base",
+   "q": "A fund has ₹2,000 crore of commitments, a 2% fee, and a five-year investment period. In year one it has called only ₹300 crore. Under classic terms, what fee does the GP charge that year?",
+   "options": [
+    "₹6 crore",
+    "Nothing until the first company is sold",
+    "₹20 crore",
+    "₹40 crore"
+   ],
+   "answer": 3,
+   "explain": "During the investment period the fee is usually charged on committed capital, called or not: 2% × 2,000 = 40. It switches to invested capital later, which is why fees are front-loaded.",
+   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "IRR versus multiple",
+   "q": "Fund A triples investors' money over 10 years. Fund B doubles it over 4 years. Which has the higher IRR, roughly?",
+   "options": [
+    "Fund B, about 19% versus about 12%",
+    "Fund A, because 3x beats 2x",
+    "They are about equal",
+    "Fund A, about 20% versus about 15%"
+   ],
+   "answer": 0,
+   "explain": "3^(1/10) ≈ 1.116, so about 11.6% a year; 2^(1/4) ≈ 1.189, so about 19%. The multiple ignores time; IRR rewards speed, which is why long holds like Hilton's 11 years dilute the yearly return.",
+   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Carry and the hurdle",
+   "q": "A ₹1,000 crore fund with 2/20, an 8% hurdle and a whole-fund waterfall returns ₹1,100 crore to investors after ten years. What does the GP earn?",
+   "options": [
+    "Fees only; no carry, because the hurdle was not met",
+    "₹20 crore of carry plus fees",
+    "Carry on the ₹100 crore profit but no fees",
+    "Nothing, because fees are refunded when the hurdle is missed"
+   ],
+   "answer": 0,
+   "explain": "₹100 crore of profit over ten years is far below 8% a year, so the waterfall never reaches the GP's share. Management fees were still collected every year regardless of performance.",
+   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Waterfall styles",
+   "q": "Under a deal-by-deal waterfall, a GP takes carry on two early winners, but the fund's later deals lose money and the whole fund ends below the hurdle. What protects investors?",
+   "options": [
+    "The catch-up",
+    "The management fee step-down",
+    "A clawback clause requiring the GP to return excess carry",
+    "A continuation fund"
+   ],
+   "answer": 2,
+   "explain": "Deal-by-deal lets the GP be paid on early winners before the whole fund is judged. A clawback makes the GP give back carry it would not have earned on a whole-fund basis.",
+   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
+  }
+ ]
+}
