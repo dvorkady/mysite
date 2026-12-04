@@ -1,0 +1,159 @@
+{
+ "week": 1,
+ "kind": "Concept",
+ "title": "How the three statements connect",
+ "titleHtml": "How the three <i>statements</i> connect",
+ "lead": "By the end of the hour you should be able to trace one rupee of profit from the income statement, through the cash flow statement, to the balance sheet.",
+ "duration": "1 hour · no essay to critique this week, so the full hour goes to the concept",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Watch the video below."
+    },
+    {
+     "min": "15–35",
+     "text": "Read Part One and the start of Part Two of <a href=\"https://www.oreilly.com/library/view/financial-intelligence-revised/9781422144121/\"><em>Financial Intelligence</em></a> (Berman and Knight). Note every term you couldn't explain to a friend."
+    },
+    {
+     "min": "35–60",
+     "text": "Work the example further down by hand, on paper, before you open the answers."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "CE9HnV3b_jY",
+   "title": "The 3 Financial Statements Explained: How They Connect",
+   "channel": "Ryan O'Connell, CFA, FRM"
+  },
+  {
+   "type": "h",
+   "text": "The theory in five lines"
+  },
+  {
+   "type": "list",
+   "items": [
+    "The <strong>income statement</strong> shows profit over a period. Net income is the bottom line.",
+    "The <strong>balance sheet</strong> is a snapshot on one date: assets = liabilities + equity, always.",
+    "The <strong>cash flow statement</strong> explains why cash changed between two balance sheets: operating, investing, financing.",
+    "Net income starts the cash flow statement and also adds to retained earnings (equity), less dividends.",
+    "Depreciation is an expense but not a cash outflow, so it is added back. Capex is a cash outflow but not an expense; it goes onto the balance sheet as fixed assets."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "A company buys a new substation for ₹700 crore in cash. On the day of purchase, what happens?",
+   "options": [
+    "Net income falls by 700",
+    "Cash falls by 700 and fixed assets rise by 700; net income doesn't change",
+    "Equity falls by 700",
+    "Nothing is recorded until the asset starts earning"
+   ],
+   "answer": 1,
+   "explain": "Capex is swapped from one asset (cash) to another (fixed assets). It reaches the income statement only slowly, through depreciation over the asset's life."
+  },
+  {
+   "type": "mcq",
+   "q": "Depreciation of 300 is charged this year. Which line of the cash flow statement adds it back?",
+   "options": [
+    "Investing",
+    "Financing",
+    "Operating",
+    "It isn't added back"
+   ],
+   "answer": 2,
+   "explain": "Operating cash flow starts from net income, which had depreciation subtracted, so the non-cash charge is added back there."
+  },
+  {
+   "type": "h",
+   "text": "Worked example: a small transmission company (₹ crore)"
+  },
+  {
+   "type": "box",
+   "items": [
+    "<strong>Opening balance sheet:</strong> cash 100, receivables 200, net fixed assets 5,000, debt 3,000, equity 2,300.",
+    "<strong>During the year:</strong> revenue 1,000; operating costs 150; depreciation 300; interest 150; tax at 25%. Receivables rise to 250. Capex is 700. The company borrows 300 more and pays a dividend of 100."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "On paper, build the income statement, the cash flow statement and the closing balance sheet. Then check that the balance sheet balances."
+  },
+  {
+   "type": "open",
+   "q": "What is net income, and what is the closing cash balance?",
+   "answer": [
+    "Income statement: EBITDA 850, EBIT 550, profit before tax 400, tax 100, <strong>net income 300</strong>.",
+    "Cash flow: operating 300 + 300 depreciation − 50 rise in receivables = 550. Investing −700. Financing +300 − 100 = +200. Change in cash +50, so <strong>closing cash 150</strong>.",
+    "Closing balance sheet: cash 150, receivables 250, net fixed assets 5,000 + 700 − 300 = 5,400, total 5,800. Debt 3,300, equity 2,300 + 300 − 100 = 2,500, total 5,800. It balances."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Practice"
+  },
+  {
+   "type": "open",
+   "q": "Net income was 300 but cash rose only 50. Name the biggest reasons.",
+   "answer": [
+    "Capex of 700, the 50 rise in receivables and the dividend of 100, partly offset by new debt of 300 and the 300 depreciation add-back."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "If depreciation were 400 instead of 300 (tax at 25%), what happens to closing cash?",
+   "options": [
+    "Falls by 100",
+    "Falls by 75",
+    "Rises by 25",
+    "No change"
+   ],
+   "answer": 2,
+   "explain": "Profit before tax falls 100, so tax paid falls 25. Net income falls 75, but the extra 100 of depreciation is added back: operating cash flow rises by 25. Depreciation saves cash only through tax."
+  },
+  {
+   "type": "open",
+   "q": "Why does a transmission company in a growth phase usually spend more on capex than it reports as depreciation?",
+   "answer": [
+    "Depreciation spreads the cost of old assets over their life. Capex pays for new ones. A growing network adds assets faster than old ones wear out, so capex runs above depreciation."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "One paragraph in your own words on how the statements connect, in your learning log.",
+    "Terms you couldn't explain, added to your weak-spots list."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Video",
+   "title": "How the 3 Financial Statements Connect Together",
+   "by": "Josh Aharonoff",
+   "url": "https://www.youtube.com/watch?v=f3T0tCjw1k8",
+   "why": "A second angle on the same links, with a worked company."
+  },
+  {
+   "kind": "Reading",
+   "title": "How the 3 Financial Statements are Linked",
+   "by": "Corporate Finance Institute",
+   "url": "https://corporatefinanceinstitute.com/resources/accounting/3-financial-statements",
+   "why": "Step-by-step written version with a short Excel demo."
+  },
+  {
+   "kind": "Book",
+   "title": "Financial Intelligence, Revised Edition",
+   "by": "Karen Berman and Joe Knight",
+   "url": "https://www.oreilly.com/library/view/financial-intelligence-revised/9781422144121/",
+   "why": "Your Week 1 book. Read ahead into Parts Two and Three."
+  }
+ ]
+}

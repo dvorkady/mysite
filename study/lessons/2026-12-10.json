@@ -1,0 +1,100 @@
+{
+ "week": 1,
+ "kind": "Concept and quiz",
+ "title": "Cash is king, then a quiz",
+ "titleHtml": "Cash is <i>king</i>, then a quiz",
+ "lead": "The second half of the topic is cash: why profit and cash differ, and why investors in infrastructure care more about the second.",
+ "duration": "1 hour · 20 minutes of it is a quiz with Claude",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–10",
+     "text": "Watch the video."
+    },
+    {
+     "min": "10–25",
+     "text": "Read Part Four of <a href=\"https://www.oreilly.com/library/view/financial-intelligence-revised/9781422144121/\"><em>Financial Intelligence</em></a> (\"Cash is King\"). Skim Part Three on the balance sheet if you didn't finish it Monday."
+    },
+    {
+     "min": "25–45",
+     "text": "Quiz. Post \"quiz\" in the study thread and Claude asks 12 questions, one at a time, mixing Monday's links, Tuesday's Excel and Wednesday's Power Grid reading. No notes."
+    },
+    {
+     "min": "45–60",
+     "text": "Rework any wrong answer on paper and add it to your weak-spots list."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "xSo3IlkGipo",
+   "title": "The Best Beginner's Guide to the Cash Flow Statement",
+   "channel": "rareliquid"
+  },
+  {
+   "type": "h",
+   "text": "Three ideas to hold"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Operating cash flow</strong> = net income + non-cash costs (mainly depreciation) − the increase in working capital.",
+    "<strong>Free cash flow</strong> = operating cash flow − capex. A growing utility can show steady profits and negative free cash flow for years.",
+    "Lenders and investors in infrastructure watch <strong>cash available to service debt</strong>, because interest and repayments are paid in cash, not profit."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Warm-up, using Monday's example (operating cash flow 550, capex 700). What was free cash flow?",
+   "options": [
+    "+550",
+    "+150",
+    "−150",
+    "−700"
+   ],
+   "answer": 2,
+   "explain": "550 − 700 = −150. New debt of 300 covered it and the 100 dividend, leaving cash up 50."
+  },
+  {
+   "type": "mcq",
+   "q": "Receivables rise from 200 to 250 during the year. What does that do to operating cash flow?",
+   "options": [
+    "Adds 50",
+    "Subtracts 50",
+    "No effect, it's a balance sheet item",
+    "Subtracts 250"
+   ],
+   "answer": 1,
+   "explain": "Revenue was booked but 50 more wasn't collected in cash, so it is subtracted. For a utility, slow payers show up exactly here."
+  },
+  {
+   "type": "open",
+   "q": "In one or two sentences: why might a lender to Power Grid care more about cash flow than net income?",
+   "answer": [
+    "Interest and principal are paid in cash. Net income includes non-cash items and booked-but-uncollected revenue, so it can look healthy while the cash to pay lenders is short."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Quiz score out of 12.",
+    "Weak-spots list updated with every miss."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Book",
+   "title": "Financial Intelligence, Part Four: Cash is King",
+   "by": "Karen Berman and Joe Knight",
+   "url": "https://www.oreilly.com/library/view/financial-intelligence-revised/9781422144121/",
+   "why": "Finish this part over the weekend if you ran out of time."
+  }
+ ]
+}

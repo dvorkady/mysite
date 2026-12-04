@@ -1,0 +1,55 @@
+{
+ "week": 1,
+ "kind": "Saturday build",
+ "title": "Build the model template with Power Grid history",
+ "titleHtml": "Build: the model <i>template</i>",
+ "lead": "Your first portfolio piece: a clean model template holding five years of real Power Grid numbers.",
+ "duration": "2.5 hours · build it yourself first, audit afterwards",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Steps"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "text": "Set up a workbook with three tabs: <strong>Inputs</strong>, <strong>Calculations</strong>, <strong>Outputs</strong>. Inputs in blue font, formulas in black, one unit stated per sheet (₹ crore)."
+    },
+    {
+     "text": "On Inputs, enter five years of Power Grid consolidated history, FY22 to FY26: revenue, EBITDA, depreciation, interest, tax, net income, total debt, equity, capex, operating cash flow. Take each figure from the <a href=\"https://www.powergrid.in/en/annual-reports\">annual reports</a> and note the page in a source column."
+    },
+    {
+     "text": "On Calculations, link Tuesday's ratios to these inputs with formulas only. No typed numbers."
+    },
+    {
+     "text": "On Outputs, a small summary table of the ratios by year."
+    },
+    {
+     "text": "Post the file in the study thread. Claude audits it for wrong links, hard-coded numbers and unit mix-ups."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "The FY26 annual report shows FY25 figures as well, but they differ slightly from the FY25 report. Which do you use?",
+   "options": [
+    "The original FY25 report, always",
+    "The restated figure in the newer report, with a note",
+    "Whichever is higher",
+    "An average of the two"
+   ],
+   "answer": 1,
+   "explain": "Companies restate prior years for accounting changes or reclassifications. Use the restated figure so years are comparable, and note it in the source column."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W01_powergrid_template.xlsx.",
+    "Sent to Claude for audit.",
+    "Every input has a page reference."
+   ]
+  }
+ ],
+ "later": []
+}
