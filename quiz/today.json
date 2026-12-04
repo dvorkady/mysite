@@ -1,0 +1,4 @@
+{"date":"2026-12-04","week":null,"sample":true,"questions":[
+{"cat":"fin","topic":"LBO","q":"In a leveraged buyout, what usually happens to the buyer's equity return if more debt is used and the deal performs as planned?","options":["It rises, because less equity is needed for the same asset","It falls, because interest costs always exceed profit","It is unchanged","It becomes guaranteed"],"answer":0,"explain":"Debt replaces equity in the purchase price, so the same profit is shared over a smaller equity cheque. Risk rises too.","link":""},
+{"cat":"study","topic":"Sample","q":"This is a sample question to test the page. Which option is marked correct?","options":["A","B","C","D"],"answer":1,"explain":"B is correct in this sample.","link":""}
+]}
