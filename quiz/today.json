@@ -1,216 +1,426 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "week": 1,
  "questions": [
   {
    "cat": "study",
-   "topic": "Cash flow from operations",
-   "q": "A toll road company reports net profit of ₹100 crore. Depreciation was ₹30 crore and trade receivables rose by ₹20 crore during the year. Ignoring everything else, what is cash flow from operations?",
+   "topic": "Depreciation and tax",
+   "q": "A transmission company books ₹50 crore of depreciation and pays tax at 25%. Compared with an identical year with no depreciation, how is its cash different?",
    "options": [
-    "₹150 crore",
-    "₹90 crore",
-    "₹110 crore",
-    "₹130 crore"
+    "Cash is unchanged, because depreciation is non-cash",
+    "Cash is ₹50 crore lower",
+    "Cash is ₹12.5 crore higher, because depreciation lowers the tax bill",
+    "Cash is ₹37.5 crore lower"
    ],
    "answer": 2,
-   "explain": "Start at profit, add back non-cash depreciation (+30) and subtract the rise in receivables (−20), because money owed but not yet collected is not cash: 100 + 30 − 20 = 110.",
-   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+   "explain": "Depreciation moves no cash itself, but it cuts taxable profit by ₹50 crore, saving 25% × 50 = ₹12.5 crore of tax. This is the depreciation tax shield.",
+   "link": "https://www.investopedia.com/terms/t/taxshield.asp"
   },
   {
    "cat": "study",
    "topic": "Linking the statements",
-   "q": "A power company borrows ₹500 crore and immediately spends it all on a new substation. On the day of the purchase, what happens to its balance sheet?",
+   "q": "A company earns ₹100 crore of net profit and pays ₹40 crore of dividends. What happens to retained earnings on the balance sheet?",
    "options": [
-    "Assets fall and equity rises",
-    "Nothing changes until the substation earns revenue",
-    "Assets rise and equity rises by ₹500 crore",
-    "Assets and liabilities both rise by ₹500 crore; equity is unchanged"
+    "They rise by ₹100 crore; dividends are an expense already deducted",
+    "They rise by ₹60 crore",
+    "They rise by ₹140 crore",
+    "They fall by ₹40 crore"
    ],
-   "answer": 3,
-   "explain": "The substation is a new asset and the loan a new liability of the same size, so equity does not move. Profit only changes later, through depreciation and interest.",
-   "link": ""
+   "answer": 1,
+   "explain": "Profit flows into retained earnings and dividends flow out of them: 100 − 40 = 60. Dividends are a distribution to owners, not an expense on the income statement.",
+   "link": "https://www.investopedia.com/terms/r/retainedearnings.asp"
   },
   {
    "cat": "study",
-   "topic": "Capex versus expense",
-   "q": "A transmission company spends ₹1,000 crore on a line expected to last 25 years, depreciated straight-line with no residual value. How does this show up in year one?",
+   "topic": "Capitalising versus expensing",
+   "q": "A company records ₹200 crore of routine maintenance as capex instead of an expense. In the year it does this, what happens?",
    "options": [
-    "₹1,000 crore expense on the income statement and ₹1,000 crore operating cash outflow",
-    "₹40 crore depreciation on the income statement; ₹1,000 crore investing cash outflow",
-    "₹40 crore investing cash outflow; ₹1,000 crore expense on the income statement",
-    "No effect on any statement until the line is commissioned and earning"
+    "Total cash rises by ₹200 crore",
+    "Profit and operating cash flow both look higher, investing outflow is larger, and total cash is unchanged",
+    "Profit falls, because depreciation starts immediately on the full amount",
+    "Nothing changes on any statement until the asset is sold"
    ],
    "answer": 1,
-   "explain": "Capex is spread over the asset's life as depreciation (1,000 ÷ 25 = 40 a year) but the cash leaves at once, in investing activities. That gap is why profit and cash differ so much in infrastructure.",
+   "explain": "Moving a cost into capex takes it out of the income statement (profit up) and out of operating cash flow into investing cash flow. The money spent is the same, so total cash does not move. This is why analysts watch capex as closely as profit.",
    "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
   },
   {
    "cat": "study",
-   "topic": "Profit versus cash",
-   "q": "Power Grid-style transmission companies often report strong, steady profits but small or negative free cash flow in years of heavy building. What is the most likely reason?",
+   "topic": "Working capital",
+   "q": "A state DISCOM starts paying a power generator three months later than before, while tariffs and output stay the same. What happens to the generator this year?",
    "options": [
-    "Their tariffs are not recorded as revenue",
-    "Depreciation is counted twice",
-    "Interest payments are excluded from profit",
-    "Large capital spending uses cash that profit does not reflect"
+    "Profit falls by three months of revenue",
+    "Profit and cash flow both fall by the same amount",
+    "Nothing changes, because the revenue is still contracted",
+    "Profit is unchanged, receivables rise and operating cash flow falls"
    ],
    "answer": 3,
-   "explain": "Free cash flow subtracts capex from operating cash, while profit only carries a small slice of that capex each year as depreciation. In a building phase, cash spent on new lines far exceeds depreciation.",
-   "link": ""
+   "explain": "Revenue is recognised when power is supplied, so profit does not change. But the cash arrives later, so receivables build up and operating cash flow drops, which is why DISCOM payment delays hurt generators' liquidity.",
+   "link": "https://www.investopedia.com/terms/w/workingcapital.asp"
   },
   {
    "cat": "study",
-   "topic": "Excel references",
-   "q": "In a ratio table, cell B1 holds the tax rate and you want =C5*(1-B1) to keep pointing at B1 when you copy it down 20 rows and across 5 columns. How should B1 be written?",
+   "topic": "Balancing a model",
+   "q": "Your three-statement model's balance sheet is off by exactly the year's depreciation. The income statement deducts depreciation and the cash flow statement adds it back. What is the most likely error?",
    "options": [
-    "$B$1",
-    "B$1",
-    "$B1",
-    "B1"
+    "Depreciation should not have been added back in the cash flow statement",
+    "Retained earnings were reduced twice",
+    "Fixed assets (PP&E) were not reduced by the depreciation",
+    "Tax was calculated before depreciation"
    ],
-   "answer": 0,
-   "explain": "Dollar signs before both the column and the row lock the reference in both directions. B$1 would drift across columns, and $B1 would drift down rows.",
+   "answer": 2,
+   "explain": "Depreciation lowers retained earnings through profit, and cash is unchanged after the add-back. If PP&E is not cut by the same amount, assets exceed liabilities plus equity by exactly the depreciation.",
+   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+  },
+  {
+   "cat": "study",
+   "topic": "SUMIF",
+   "q": "Column A lists each Power Grid segment (Transmission, Telecom, Consultancy) by year and column C holds revenue, in rows 2 to 50. Which formula gives total Transmission revenue?",
+   "options": [
+    "=SUMIF(C2:C50,\"Transmission\",A2:A50)",
+    "=SUMIF(A2:A50,\"Transmission\",C2:C50)",
+    "=COUNTIF(A2:A50,\"Transmission\")",
+    "=SUM(A2:A50,\"Transmission\",C2:C50)"
+   ],
+   "answer": 1,
+   "explain": "SUMIF takes the range to test, the condition, and then the range to add up. Swapping the ranges tests revenue numbers for the word \"Transmission\" and finds nothing.",
+   "link": "https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b"
+  },
+  {
+   "cat": "study",
+   "topic": "Mixed references",
+   "q": "Growth rates for each company sit in column A (rows 2 to 6) and years run across row 1. In B2 you write a formula that uses the growth rate and copy it right and down the grid. How should the growth-rate cell be written so each row keeps reading its own rate from column A?",
+   "options": [
+    "A$2",
+    "$A$2",
+    "$A2",
+    "A2"
+   ],
+   "answer": 2,
+   "explain": "The dollar before A locks the column when you copy right; leaving the row free lets each row pick up its own rate when you copy down. $A$2 would make every row use the first company's rate.",
    "link": "https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0b8d0baca9"
   },
   {
    "cat": "study",
-   "topic": "XLOOKUP",
-   "q": "You have a table of five years of Power Grid revenue with years in column A and revenue in column D. Which formula returns FY2025 revenue, and returns \"n/a\" if that year is missing?",
+   "topic": "Interest coverage",
+   "q": "A toll road company has EBIT of ₹600 crore and interest of ₹200 crore. It doubles its debt at the same interest rate and EBIT does not change. What is its interest coverage now?",
    "options": [
-    "=SUMIF(D:D,\"FY2025\",A:A)",
-    "=XLOOKUP(\"FY2025\",A:A,D:D,\"n/a\")",
-    "=XLOOKUP(\"FY2025\",D:D,A:A,\"n/a\")",
-    "=XLOOKUP(A:A,\"FY2025\",D:D)"
+    "3.0 times",
+    "6.0 times",
+    "2.0 times",
+    "1.5 times"
    ],
-   "answer": 1,
-   "explain": "XLOOKUP takes the value to find, the column to search, the column to return, then an optional value if not found. Swapping the search and return columns would look for the year among revenue figures.",
-   "link": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929"
+   "answer": 3,
+   "explain": "Coverage is EBIT ÷ interest. Doubling debt doubles interest to ₹400 crore, so 600 ÷ 400 = 1.5 times, down from 3 times. More debt leaves less room if toll income dips.",
+   "link": "https://www.investopedia.com/terms/i/interestcoverageratio.asp"
   },
   {
    "cat": "study",
-   "topic": "Interest and debt repayment",
-   "q": "A company pays ₹60 crore of interest and repays ₹200 crore of loan principal this year. Which statement is correct?",
+   "topic": "Free cash flow",
+   "q": "In a heavy building year a transmission company reports profit of ₹15,000 crore, operating cash flow of ₹20,000 crore and capex of ₹25,000 crore. What is its free cash flow?",
    "options": [
-    "Both reduce net profit",
-    "Neither affects the cash flow statement",
-    "Only the interest reduces profit; the principal repayment appears only as a financing cash outflow",
-    "Only the principal repayment reduces profit"
+    "+₹10,000 crore",
+    "+₹35,000 crore",
+    "−₹5,000 crore",
+    "−₹10,000 crore"
    ],
    "answer": 2,
-   "explain": "Interest is a cost of borrowing and hits the income statement. Repaying principal just shrinks a liability, so it moves cash and the balance sheet but not profit.",
-   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+   "explain": "Free cash flow is operating cash flow minus capex: 20,000 − 25,000 = −5,000. Profit is not the starting point. A profitable builder can still need fresh debt or equity to fund growth.",
+   "link": "https://www.investopedia.com/terms/f/freecashflow.asp"
   },
   {
    "cat": "infra",
-   "topic": "Raajmarg InvIT purchase",
-   "q": "Raajmarg InvIT seeks approval to buy up to ₹22,000 crore of NHAI roads, about 3.3 times its own market value, funded partly by new units. As an existing unitholder, what should you watch most closely?",
+   "topic": "Cube Highways refinancing",
+   "q": "Cube Highways Trust swapped commercial paper and bank loans for ₹1,150 crore of five-year bonds at 7.5%, bought by ICICI Bank and Axis Bank. What is the main trade-off?",
    "options": [
-    "The price of the new units against the price paid for the roads",
-    "Whether NHAI keeps the roads on its own balance sheet",
-    "The trust's share price on the day of the vote",
-    "Whether the roads are in the same state as existing ones"
+    "It locks in funding and its rate for five years, but the whole amount falls due in 2031 and must be repaid or refinanced at whatever rates apply then",
+    "It removes interest rate risk permanently",
+    "It lowers the trust's total debt by ₹1,150 crore",
+    "It moves the debt off the trust onto the two banks' toll roads"
    ],
    "answer": 0,
-   "explain": "NHAI is both seller and sponsor, so this is a related-party deal. If the roads are bought dear or the new units are issued cheap, future toll cash is spread more thinly across holders.",
+   "explain": "Commercial paper must be rolled every few months, so bonds buy certainty at a possibly higher rate. The cost is a single large maturity in 2031: refinancing risk is concentrated, not removed.",
+   "link": "https://indianinfrastructure.com/key-finance/cube-highways-trust-raises-rs-115-billion-through-five-year-ncd-issuance-12866129"
+  },
+  {
+   "cat": "infra",
+   "topic": "Raajmarg related-party deal",
+   "q": "NHAI is both the sponsor of Raajmarg InvIT and the seller of the roads it wants to buy for up to ₹22,000 crore. Why does this make the unitholder vote on 20 December important?",
+   "options": [
+    "NHAI cannot legally sell roads without a public vote",
+    "Unitholders must approve any debt the trust takes",
+    "The vote fixes the toll rates on the nine roads",
+    "A higher price benefits NHAI as seller and lowers the return to the trust's unitholders, so independent holders must approve"
+   ],
+   "answer": 3,
+   "explain": "This is a related-party deal: the sponsor sits on both sides. Valuation, and the price of the new units that fund it, decide whether value moves from unitholders to NHAI.",
    "link": "https://www.stockwatch.live/in/reports/raajmarg-invit-puts-a-22000-crore-nhai-road-purchase-33-its-market-cap-to-a-dec-20-unitholder-vote-7e7642b6-b8e4-4d58-9a0e-2080793f94ea"
   },
   {
    "cat": "infra",
-   "topic": "PGInvIT tariff step-down",
-   "q": "PGInvIT expects income from its existing transmission tariffs to fall about 22–23% around FY2027-28. Why does this matter when comparing its yield with another InvIT's?",
+   "topic": "PGInvIT tariff step-down (calculation)",
+   "q": "Suppose PGInvIT units trade at ₹100 and pay ₹12 a year, a 12% yield. If tariff income from its existing assets falls 22% and it buys nothing new, roughly what yield would today's buyer earn on that price once the step-down hits (assuming payouts fall in line)?",
    "options": [
-    "It shows transmission lines carry high demand risk",
-    "Today's yield overstates what the same assets will pay later, unless new assets are bought",
-    "It means the distribution guidance must be cut immediately",
-    "It only matters if interest rates rise"
+    "12%, because the distribution guidance is maintained",
+    "About 9.4%",
+    "About 14.6%",
+    "About 2.6%"
    ],
    "answer": 1,
-   "explain": "Availability-based tariffs can step down on a known date, so a trust holding only its first assets shrinks. Model the step-down year by year rather than comparing headline yields.",
+   "explain": "12 × (1 − 0.22) ≈ ₹9.36, which is about 9.4% on ₹100. A trust that only holds its first assets shrinks, so today's yield overstates the future one unless acquisitions fill the gap. (Unit price here is invented.)",
    "link": "https://www.multibagg.ai/market-pulse/articles/pginvit-debt-capacity-tbcb-bids-concall-cmx4lnisa00042ontphtdhs5g"
   },
   {
    "cat": "infra",
-   "topic": "AES take-private",
-   "q": "The GIP-EQT consortium bought AES for equity of $10.7 billion at an enterprise value of about $35.1 billion. Roughly how much net debt stays with the business, and what makes the deal unusual?",
+   "topic": "AES and leverage (calculation)",
+   "q": "AES was bought at an equity value of $10.7 billion and an enterprise value of about $35.1 billion. If the business's enterprise value later rose 10% with debt unchanged, roughly how much would the equity value rise?",
    "options": [
-    "About $10.7 billion; the buyers refinanced all existing debt",
-    "About $45.8 billion; the buyers added heavy new acquisition debt",
-    "About $24.4 billion; the buyers paid the purchase price with equity, leaving existing debt in place",
-    "About $35.1 billion; the deal had no equity component"
+    "About 33%",
+    "10%",
+    "About 3.5%",
+    "About 25%"
    ],
-   "answer": 2,
-   "explain": "Enterprise value minus equity value is roughly net debt: 35.1 − 10.7 ≈ 24.4. Infrastructure buyouts often add new borrowing, but here the consortium funded the purchase with equity because AES needs heavy future investment.",
+   "answer": 0,
+   "explain": "Debt is about 35.1 − 10.7 = $24.4 billion. A 10% rise in enterprise value adds about $3.5 billion, all of which goes to equity: 3.5 ÷ 10.7 ≈ 33%. Leverage magnifies gains, and losses, for the owners.",
    "link": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_ex99-1.htm"
   },
   {
    "cat": "infra",
-   "topic": "Bengaluru North municipal bond",
-   "q": "Bengaluru North's ₹200 crore bond is rated AA+ with no Karnataka government guarantee. What mainly lets lenders accept it without a state guarantee?",
+   "topic": "Capital Power reverse break fee",
+   "q": "In the Capital Power take-private, the buyers owe a C$576 million reverse break fee if approvals fail, while Capital Power owes C$406 million if it walks away. What does the larger reverse fee mainly signal?",
    "options": [
-    "Tolls from the elevated corridors are paid directly to bondholders",
-    "SEBI guarantees municipal bonds it approves",
-    "The AMRUT 2.0 incentive of ₹26 crore covers repayment",
-    "An escrow sweeping chosen city revenues daily, plus a one-year interest reserve"
-   ],
-   "answer": 3,
-   "explain": "Ring-fenced cash from the escrow and the reserve stands in for a guarantee. The corridor tolls go to the private builder; the city borrows to fund its viability gap share, so bondholders are repaid from city revenue.",
-   "link": "https://dailypioneer.com/business/bengaluru-north-corporation-sebi-approval-municipal-bonds"
-  },
-  {
-   "cat": "fin",
-   "topic": "Management fee base",
-   "q": "A fund has ₹2,000 crore of commitments, a 2% fee, and a five-year investment period. In year one it has called only ₹300 crore. Under classic terms, what fee does the GP charge that year?",
-   "options": [
-    "₹6 crore",
-    "Nothing until the first company is sold",
-    "₹20 crore",
-    "₹40 crore"
-   ],
-   "answer": 3,
-   "explain": "During the investment period the fee is usually charged on committed capital, called or not: 2% × 2,000 = 40. It switches to invested capital later, which is why fees are front-loaded.",
-   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "IRR versus multiple",
-   "q": "Fund A triples investors' money over 10 years. Fund B doubles it over 4 years. Which has the higher IRR, roughly?",
-   "options": [
-    "Fund B, about 19% versus about 12%",
-    "Fund A, because 3x beats 2x",
-    "They are about equal",
-    "Fund A, about 20% versus about 15%"
-   ],
-   "answer": 0,
-   "explain": "3^(1/10) ≈ 1.116, so about 11.6% a year; 2^(1/4) ≈ 1.189, so about 19%. The multiple ignores time; IRR rewards speed, which is why long holds like Hilton's 11 years dilute the yearly return.",
-   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Carry and the hurdle",
-   "q": "A ₹1,000 crore fund with 2/20, an 8% hurdle and a whole-fund waterfall returns ₹1,100 crore to investors after ten years. What does the GP earn?",
-   "options": [
-    "Fees only; no carry, because the hurdle was not met",
-    "₹20 crore of carry plus fees",
-    "Carry on the ₹100 crore profit but no fees",
-    "Nothing, because fees are refunded when the hurdle is missed"
-   ],
-   "answer": 0,
-   "explain": "₹100 crore of profit over ten years is far below 8% a year, so the waterfall never reaches the GP's share. Management fees were still collected every year regardless of performance.",
-   "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Waterfall styles",
-   "q": "Under a deal-by-deal waterfall, a GP takes carry on two early winners, but the fund's later deals lose money and the whole fund ends below the hurdle. What protects investors?",
-   "options": [
-    "The catch-up",
-    "The management fee step-down",
-    "A clawback clause requiring the GP to return excess carry",
-    "A continuation fund"
+    "Capital Power's shareholders are paid C$576 million on top of the C$85 share price",
+    "The buyers are guaranteed the deal will close",
+    "The buyers carry more of the regulatory and approval risk, and compensate the target if the deal cannot close",
+    "Capital Power must pay it if its credit rating falls"
    ],
    "answer": 2,
-   "explain": "Deal-by-deal lets the GP be paid on early winners before the whole fund is judged. A clawback makes the GP give back carry it would not have earned on a whole-fund basis.",
+   "explain": "A reverse break fee is paid by the buyer to the target when the deal fails for reasons on the buyer's side, such as approvals. Its size tells you how much of that risk the buyers accepted.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/03/3414664/0/en/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction.html"
+  },
+  {
+   "cat": "infra",
+   "topic": "Capital Power debt target (calculation)",
+   "q": "Capital Power's deal values equity at about C$14 billion and the enterprise at about C$21 billion. If the buyers want debt at 3.5 times EBITDA, roughly what EBITDA does that gap imply, treating it all as net debt?",
+   "options": [
+    "About C$2 billion",
+    "About C$6 billion",
+    "About C$4 billion",
+    "About C$24.5 billion"
+   ],
+   "answer": 0,
+   "explain": "Net debt ≈ 21 − 14 = C$7 billion. At 3.5 times, EBITDA ≈ 7 ÷ 3.5 = C$2 billion. A rough check like this shows whether a leverage target fits the price paid.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/03/3414664/0/en/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction.html"
+  },
+  {
+   "cat": "infra",
+   "topic": "Grants versus bonds",
+   "q": "Karnataka approved ₹9,420 crore of road grants for 308 urban local bodies, while Bengaluru North raised a ₹200 crore bond. What is the key difference for the towns getting grants?",
+   "options": [
+    "They must repay the state from property tax over 10 years",
+    "They get lower interest rates than Bengaluru North",
+    "They take on more credit risk than Bengaluru North",
+    "They repay nothing, but the money depends on the state budget and leaves them no stronger at raising their own funds"
+   ],
+   "answer": 3,
+   "explain": "A grant is free money on the state's schedule. A bond must be repaid from the city's own revenue, which forces it to ring-fence income and builds a borrowing record.",
+   "link": "https://www.nationpress.com/national/karnataka-cmo-announces-urban-road-plan"
+  },
+  {
+   "cat": "infra",
+   "topic": "NaBFID guarantee facility",
+   "q": "The World Bank is backing a NaBFID facility that partly guarantees infrastructure bonds. Why should that bring in pension funds and insurers?",
+   "options": [
+    "The guarantee removes all default risk for investors",
+    "A partial guarantee lifts a bond's rating to the level these investors are allowed to hold, often lowering its cost and lengthening its tenor",
+    "It lets pension funds lend directly to the World Bank",
+    "It replaces the need for a credit rating"
+   ],
+   "answer": 1,
+   "explain": "Many long-term investors can only buy highly rated debt. The guarantor absorbs part of any loss, investors keep the rest, and the better rating opens up a larger pool of buyers.",
+   "link": "https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-india-s-efforts-to-strengthen-its-bond-markets-to-finance-infrastructure-and-create-more-jobs"
+  },
+  {
+   "cat": "infra",
+   "topic": "Urban Challenge Fund (calculation)",
+   "q": "Under the Urban Challenge Fund rules, the Centre pays up to 25% of a project's cost and at least 50% must come from loans, bonds or PPPs. For a ₹400 crore drainage project, what is the most the Centre pays and the least that must be raised from the market?",
+   "options": [
+    "Centre up to ₹200 crore; at least ₹100 crore from the market",
+    "Centre up to ₹100 crore; at least ₹300 crore from the market",
+    "Centre up to ₹100 crore; at least ₹200 crore from the market",
+    "Centre up to ₹25 crore; at least ₹50 crore from the market"
+   ],
+   "answer": 2,
+   "explain": "25% of 400 = 100 and 50% of 400 = 200. The state or city covers the remaining ₹100 crore or raises it too. The grant only works if a lender believes the project or city can repay the market share.",
+   "link": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026214790101.pdf"
+  },
+  {
+   "cat": "fin",
+   "topic": "Tenancy ratio (calculation)",
+   "q": "An invented tower costs ₹50 lakh to build and ₹1.5 lakh a year to run. Each tenant pays ₹3 lakh a year. What is the yearly return on the build cost with two tenants?",
+   "options": [
+    "6%",
+    "12%",
+    "9%",
+    "4.5%"
+   ],
+   "answer": 2,
+   "explain": "Two tenants pay ₹6 lakh; minus ₹1.5 lakh of costs leaves ₹4.5 lakh, which is 9% of ₹50 lakh. With one tenant it is only 3%, which is why the second tenant matters so much (Episode 4).",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Why Jio sold its towers",
+   "q": "Reliance sold Jio's towers to a Brookfield-led group and Jio signed a 30-year agreement to keep renting them. What did Reliance mainly give up?",
+   "options": [
+    "The towers' future profits, especially the extra rent from other operators added to them",
+    "Its right to use the towers for its network",
+    "Control of Jio's spectrum licences",
+    "All of the deal money, which went to Brookfield's fund investors"
+   ],
+   "answer": 0,
+   "explain": "A sale and leaseback swaps an asset for cash now plus a long rent bill. Reliance kept using every tower but handed the upside from second tenants to the new owners (Episode 4).",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "InvIT payout rule",
+   "q": "An Indian InvIT must pay out at least 90% of its net distributable cash flows. What does this make harder for the trust itself?",
+   "options": [
+    "Funding growth from its own cash, so acquisitions usually need new units or more debt",
+    "Paying its unitholders regularly",
+    "Listing on a stock exchange",
+    "Raising debt, because lenders are not allowed to lend to trusts"
+   ],
+   "answer": 0,
+   "explain": "Paying out nearly everything makes an InvIT a steady income vehicle, but it keeps little cash back. That is why trusts like Raajmarg and PGInvIT talk about new units and debt capacity when they want to grow (Episode 4).",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Contracted income and debt",
+   "q": "Why can a tower portfolio with a 25-year contract usually carry more debt than a toy retailer with the same yearly income?",
+   "options": [
+    "Towers never need maintenance spending",
+    "Its income is contracted, so the interest is more reliably covered; the risk moves to the creditworthiness of the main tenant",
+    "Lenders charge no interest on infrastructure",
+    "Retailers are not allowed to borrow against their stores"
+   ],
+   "answer": 1,
+   "explain": "Toys R Us depended on shoppers each year; a tower owner depends on a contract. The same debt is safer against steady income, but the owner is now exposed to that one customer (Episodes 2 and 4).",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Cash yield to equity (calculation)",
+   "q": "An invented fund buys towers for ₹8,000 crore, half with a loan at 9%. Towers earn ₹800 crore a year after running costs, and tax and upkeep take ₹40 crore. Second tenants later lift income to ₹1,000 crore, with interest and other costs unchanged. What is the yearly cash return on the fund's equity after that?",
+   "options": [
+    "10%",
+    "15%",
+    "12.5%",
+    "25%"
+   ],
+   "answer": 1,
+   "explain": "Interest is 9% of 4,000 = 360. Later cash to equity = 1,000 − 360 − 40 = 600, which is 15% of the 4,000 equity, up from 10% at the start. Debt cost is fixed, so the extra rent flows straight to equity.",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Leverage in an LBO (calculation)",
+   "q": "A buyer pays ₹1,000 crore for a company and sells it for ₹1,300 crore five years later. Ignoring interest and repayments, what multiple does the equity make if 70% of the price was borrowed?",
+   "options": [
+    "1.3 times",
+    "4.3 times",
+    "1.6 times",
+    "2.0 times"
+   ],
+   "answer": 3,
+   "explain": "Equity is ₹300 crore. At exit, 1,300 − 700 debt = ₹600 crore, so 2.0 times, against 1.3 times with no debt. This is the core engine of an LBO, as in Blackstone's Hilton deal (Episode 1).",
+   "link": "https://docs.google.com/document/d/1dKxaKMVBCXYuGIq9fTk-9JGcOrGmqEyH7Zimu2uN95w/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "When debt goes wrong (calculation)",
+   "q": "An invented retailer has EBITDA of ₹500 crore and interest of ₹250 crore. A bad year cuts EBITDA by 30%. What happens to how many times EBITDA covers interest?",
+   "options": [
+    "It stays at 2.0 times, because interest falls too",
+    "It falls from 2.0 to 1.4 times",
+    "It falls from 2.0 to 1.0 times",
+    "It falls from 2.0 to 1.7 times"
+   ],
+   "answer": 1,
+   "explain": "EBITDA becomes 350 while the interest bill stays at 250, so 350 ÷ 250 = 1.4. Fixed interest against volatile income is how heavy debt squeezed Toys R Us (Episode 2).",
+   "link": "https://docs.google.com/document/d/1oTh3VNp4tSjzbJqP2DXJn1SK-n1hBxdVBDEGoNpN7W0/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Management fee after the investment period (calculation)",
+   "q": "A fund has ₹1,500 crore of commitments and charges 2%. After the investment period, its terms switch the fee base to capital still invested, and ₹900 crore remains invested. What is the yearly fee now?",
+   "options": [
+    "₹30 crore",
+    "₹12 crore",
+    "Nothing, because fees stop after the investment period",
+    "₹18 crore"
+   ],
+   "answer": 3,
+   "explain": "2% × 900 = ₹18 crore, down from 2% × 1,500 = ₹30 crore during the investment period. The step-down stops the GP collecting full fees on money already returned (Episode 3).",
    "link": "https://docs.google.com/document/d/1DRBYaH2XoQoegfigZIgE67sPsc_WEqV01nOvE9OZtYc/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Core infrastructure fund terms",
+   "q": "Why do core infrastructure funds usually charge lower fees and carry than buyout funds?",
+   "options": [
+    "Their assets earn steadier, contracted income, so expected returns are lower and investors will not pay buyout-level fees for them",
+    "Regulators cap infrastructure fund fees at 1%",
+    "Infrastructure funds have no general partner",
+    "They never use debt, so they need less management"
+   ],
+   "answer": 0,
+   "explain": "Lower risk usually means lower expected returns, and the fee and carry levels follow. Value-add infrastructure funds that build or change assets look more like buyout funds (Episodes 3 and 4).",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
+  },
+  {
+   "cat": "review",
+   "topic": "Cash flow from operations (rewrite)",
+   "q": "A solar producer reports net profit of ₹80 crore and depreciation of ₹25 crore. During the year, money owed to it by the state DISCOM rose by ₹35 crore and the amount it owes its own suppliers rose by ₹10 crore. Ignoring everything else, what is its operating cash flow?",
+   "options": [
+    "₹70 crore",
+    "₹150 crore",
+    "₹90 crore",
+    "₹80 crore"
+   ],
+   "answer": 3,
+   "explain": "80 + 25 (non-cash depreciation) − 35 (receivables up: sales not yet collected) + 10 (payables up: bills not yet paid) = 80. A rise in what you owe others helps cash; a rise in what others owe you hurts it.",
+   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+  },
+  {
+   "cat": "review",
+   "topic": "Interest versus principal (rewrite)",
+   "q": "A road developer pays ₹40 crore of interest and repays ₹150 crore of a term loan this year. How much of the ₹190 crore reduces its net profit?",
+   "options": [
+    "Only the ₹40 crore of interest; the ₹150 crore repayment lowers cash and debt but never touches the income statement",
+    "All ₹190 crore, because both are cash leaving the business",
+    "Only the ₹150 crore, because interest is capitalised into the loan",
+    "None of it; both are financing items shown only in the cash flow statement"
+   ],
+   "answer": 0,
+   "explain": "Interest is the cost of borrowing, so it is an expense. Repaying principal just returns borrowed money: cash falls and the loan liability falls by the same amount, with no profit effect.",
+   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
+  },
+  {
+   "cat": "review",
+   "topic": "Municipal bonds without a guarantee (rewrite)",
+   "q": "A city corporation issues a bond rated AA+ even though the state government gives no guarantee. Which feature most plausibly earns that rating?",
+   "options": [
+    "An escrow that sweeps chosen daily revenue collections, plus a reserve covering a year of interest",
+    "SEBI's approval of the issue, which commits the regulator to cover a default",
+    "Toll income from the projects being funded, paid straight to bondholders",
+    "A one-time central incentive paid to first-time issuers"
+   ],
+   "answer": 0,
+   "explain": "Ring-fenced cash that the city cannot divert, backed by a debt service reserve, gives lenders a dependable source of repayment. SEBI approval is not a guarantee, and the tolls belong to the private builder, not the city.",
+   "link": "https://dailypioneer.com/business/bengaluru-north-corporation-sebi-approval-municipal-bonds"
   }
  ]
 }
