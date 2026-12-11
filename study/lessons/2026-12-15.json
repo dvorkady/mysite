@@ -1,0 +1,93 @@
+{
+ "week": 2,
+ "kind": "Excel drill",
+ "title": "Excel drill: depreciation and working capital schedules",
+ "titleHtml": "Excel drill: <i>depreciation</i> and working capital schedules",
+ "lead": "Every infrastructure model has these two schedules. Today you build both from a blank sheet: depreciation that follows capex, and working capital driven by days.",
+ "duration": "1 hour · Excel open",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–5",
+     "text": "Paste the inputs below into a sheet named <strong>Inputs</strong>. Colour them blue."
+    },
+    {
+     "min": "5–30",
+     "text": "Depreciation schedule (a \"waterfall\"). Each year's capex starts depreciating the following year, straight-line over 25 years. Existing assets add a fixed 300 a year. Roll the net block forward: opening + capex − depreciation = closing."
+    },
+    {
+     "min": "30–50",
+     "text": "Working capital schedule. Receivables = revenue × receivable days ÷ 365. Payables = opex × payable days ÷ 365. Net working capital = receivables − payables. The cash flow line is the <strong>change</strong> in net working capital."
+    },
+    {
+     "min": "50–60",
+     "text": "Check your answers, then fix what's off."
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "text": "Input,FY26,FY27,FY28,FY29,FY30,FY31\nRevenue,1120,1250,1380,1500,1640,1780\nCapex,,800,900,1000,700,600\nDepreciation on existing assets,,300,300,300,300,300\nUseful life of new assets (years),25,,,,,\nOpex as % of revenue,15%,,,,,\nReceivable days,60,,,,,\nPayable days (on opex),45,,,,,\nOpening net block (end FY26),5400,,,,,"
+  },
+  {
+   "type": "p",
+   "text": "Hint for the waterfall: put capex years across the top and depreciation years down the side. Each cell is <code>=IF(year &gt; capex year, capex ÷ life, 0)</code>, then sum across each row to get that year's depreciation. Microsoft's <a href=\"https://support.microsoft.com/en-us/excel/functions/sln-function\">SLN function</a> gives the same straight-line figure if you prefer."
+  },
+  {
+   "type": "mcq",
+   "q": "What is total depreciation in FY29?",
+   "options": [
+    "300",
+    "336",
+    "368",
+    "404"
+   ],
+   "answer": 2,
+   "explain": "300 on existing assets + FY27 capex 800 ÷ 25 = 32 + FY28 capex 900 ÷ 25 = 36. FY29's own capex only starts in FY30. Total 368."
+  },
+  {
+   "type": "mcq",
+   "q": "Receivables rise from 184 to 206 between FY26 and FY27, and payables from 21 to 23. What does working capital do to FY27 cash flow?",
+   "options": [
+    "Adds about 19",
+    "Takes away about 19",
+    "Takes away about 22",
+    "No effect"
+   ],
+   "answer": 1,
+   "explain": "Net working capital rises from about 163 to 182. That increase is cash tied up, so it is subtracted from operating cash flow."
+  },
+  {
+   "type": "reveal",
+   "summary": "Check all your answers",
+   "items": [
+    "Depreciation FY27 to FY31: 300, 332, 368, 408, 436.",
+    "Closing net block FY27 to FY31: 5,900, 6,468, 7,100, 7,392, 7,556.",
+    "Net working capital FY26 to FY31: 163.4, 182.4, 201.3, 218.8, 239.3, 259.7.",
+    "Change in net working capital FY27 to FY31: 19.0, 19.0, 17.5, 20.4, 20.4 (each a cash outflow)."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W02_schedules.xlsx.",
+    "Optional: paste a screenshot in the study thread for a formula check."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "SLN function",
+   "by": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/excel/functions/sln-function",
+   "why": "Straight-line depreciation in one formula. The same page links to DB and DDB for declining-balance methods."
+  }
+ ]
+}

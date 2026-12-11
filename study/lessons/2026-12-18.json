@@ -1,0 +1,54 @@
+{
+ "week": 2,
+ "kind": "Review",
+ "title": "Review, essay outline, frontier watch",
+ "titleHtml": "Review, essay outline, <i>frontier</i> watch",
+ "lead": "Close the week with Claude's review, an outline for Sunday, and a test of how well an AI tool handles a depreciation problem.",
+ "duration": "1 hour",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–30",
+     "text": "Review with Claude. Post \"review\" in the study thread with your weak-spots list and your three IRB observations. Claude pushes back on anything vague and sets two short fix-ups for the weekend."
+    },
+    {
+     "min": "30–45",
+     "text": "Essay outline. The angle: <strong>why profit and cash differ in infrastructure</strong>. Write a one-line thesis and three points, using IRB or Power Grid. Write it yourself."
+    },
+    {
+     "min": "45–60",
+     "text": "Frontier watch. Give an AI tool Tuesday's depreciation question: the inputs table and \"What is total depreciation in FY29 if each year's capex starts depreciating the following year?\" Compare its answer with yours (368)."
+    }
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Your essay thesis, in one sentence.",
+   "answer": [
+    "No model answer: this is yours. Make a claim someone could argue with, for example about which gap matters most to a lender, not just a list of the differences."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Frontier watch: did the AI get 368? If not, where did it go wrong?",
+   "answer": [
+    "Common errors: starting depreciation in the year of spend instead of the next year; forgetting the existing-asset depreciation; dividing by the wrong life; or adding up the wrong years. Note which one, because the same mistakes slip into real models."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Essay outline saved.",
+    "Frontier watch note in your log.",
+    "Week 2 hours logged in column M of the plan sheet."
+   ]
+  }
+ ],
+ "later": []
+}

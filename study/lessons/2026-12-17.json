@@ -1,0 +1,86 @@
+{
+ "week": 2,
+ "kind": "Concept and quiz",
+ "title": "Working capital and capex versus opex, then a quiz",
+ "titleHtml": "Working capital, capex versus opex, then a <i>quiz</i>",
+ "lead": "The second half of the topic covers two judgement calls that move profit and cash in different directions: how much cash is tied up in day-to-day operations, and which spending gets capitalised.",
+ "duration": "1 hour · 20 minutes of it is a quiz with Claude",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–10",
+     "text": "Watch the video."
+    },
+    {
+     "min": "10–25",
+     "text": "Read the notes below and answer the two questions in this section."
+    },
+    {
+     "min": "25–45",
+     "text": "Quiz. Post \"quiz\" in the study thread. Claude asks 12 questions on Monday to Wednesday, one at a time. No notes."
+    },
+    {
+     "min": "45–60",
+     "text": "Rework every miss on paper. Add each one to your weak-spots list."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "J3I-8Nf0HkA",
+   "title": "Working Capital EXPLAINED",
+   "channel": "THE CFO"
+  },
+  {
+   "type": "h",
+   "text": "Notes"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Net working capital</strong> = receivables + inventory − payables. When it grows, cash is tied up. When it shrinks, cash is released.",
+    "Toll roads collect cash daily, so receivables are small. Transmission companies and HAM projects bill a public counterparty and wait, so receivables can be large, and late payment by the counterparty shows up here.",
+    "<strong>Capex</strong> buys or extends an asset that lasts more than a year and goes on the balance sheet. <strong>Opex</strong> keeps things running this year and goes straight to the income statement.",
+    "Capitalising a cost raises EBITDA today and spreads the charge through depreciation later. That's why analysts read the capitalisation policy, including interest capitalised during construction."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is most likely capex?",
+   "options": [
+    "Routine repainting of lane markings each year",
+    "Salaries of toll booth staff",
+    "Replacing the toll plaza's entire FASTag reader system, expected to last seven years",
+    "Electricity for highway lighting"
+   ],
+   "answer": 2,
+   "explain": "It is a new asset with a multi-year life. The others are recurring costs of running the road this year."
+  },
+  {
+   "type": "mcq",
+   "q": "A company reclassifies ₹50 crore of maintenance from opex to capex this year. What happens to EBITDA and to operating cash flow?",
+   "options": [
+    "Both rise by 50",
+    "EBITDA rises by 50; operating cash flow rises but investing cash flow falls by 50, so total cash is unchanged",
+    "Neither changes",
+    "EBITDA falls by 50"
+   ],
+   "answer": 1,
+   "explain": "The cash spent is the same. It moves from the operating line to the investing line, and the cost moves from the income statement to the balance sheet. That is why free cash flow (after capex) is harder to dress up than EBITDA."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Quiz score out of 12.",
+    "Weak-spots list updated."
+   ]
+  }
+ ],
+ "later": []
+}

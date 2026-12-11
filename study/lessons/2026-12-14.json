@@ -1,0 +1,123 @@
+{
+ "week": 2,
+ "kind": "Concept",
+ "title": "Accruals, cash and depreciation",
+ "titleHtml": "Accruals, cash and <i>depreciation</i>",
+ "lead": "This week explains why an infrastructure company can report a profit and still run short of cash. Today covers the two main reasons: accruals and depreciation.",
+ "duration": "1 hour · first 15 minutes are the critique of last week's essay",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Essay critique. Paste your Week 1 essay in the study thread. Claude critiques the argument only, not the prose. Fix it and publish."
+    },
+    {
+     "min": "15–35",
+     "text": "Watch the two videos below."
+    },
+    {
+     "min": "35–60",
+     "text": "Work the HAM road example by hand, then answer the questions."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "GEZZftO_VrE",
+   "title": "Cash vs Accrual Accounting Explained With A Story",
+   "channel": "Leila Gharani"
+  },
+  {
+   "type": "h",
+   "text": "The idea in four lines"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Accrual accounting</strong> records revenue when it is earned and costs when they are incurred, not when cash moves.",
+    "So a sale billed but not yet paid is revenue today and a <strong>receivable</strong> on the balance sheet. A cost incurred but not yet paid is an expense today and a <strong>payable</strong>.",
+    "<strong>Depreciation</strong> spreads the cost of a long-lived asset over its useful life. The cash went out once, at purchase. The expense comes a bit each year.",
+    "In infrastructure, assets last 25 to 35 years and are paid for up front, so depreciation is large and the gap between profit and cash is wide."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "An asset costs ₹1,000 crore and has a 25-year life with no salvage value. Under straight-line depreciation, what is its net book value after 10 years?",
+   "options": [
+    "₹400 crore",
+    "₹600 crore",
+    "₹750 crore",
+    "₹1,000 crore until it is sold"
+   ],
+   "answer": 1,
+   "explain": "Depreciation is 1,000 ÷ 25 = 40 a year. After 10 years, 400 has been charged, leaving 600."
+  },
+  {
+   "type": "video",
+   "id": "6SY8s1_OEro",
+   "title": "Depreciation explained",
+   "channel": "The Finance Storyteller"
+  },
+  {
+   "type": "h",
+   "text": "Worked example: a HAM road project, one year (₹ crore, made-up numbers)"
+  },
+  {
+   "type": "box",
+   "items": [
+    "Under the hybrid annuity model (HAM), the authority pays the developer an annuity. This year the project bills an annuity of <strong>120</strong>, but the payment arrives after year-end.",
+    "Operating and maintenance cost is <strong>20</strong>, of which <strong>5</strong> is still unpaid at year-end. Depreciation and amortisation is <strong>30</strong>. Interest of <strong>40</strong> is paid in cash. Ignore tax."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "What is profit for the year, and how much did cash change? Explain the gap in one line.",
+   "answer": [
+    "Profit = 120 − 20 − 30 − 40 = <strong>30</strong>.",
+    "Cash: nothing received, 15 of O&amp;M paid, 40 of interest paid, so cash falls by <strong>55</strong>.",
+    "Gap of 85 = the 120 receivable not yet collected, less the 30 depreciation added back (no cash), less the 5 payable not yet paid. 30 + 30 − 120 + 5 = −55."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "A toll road must resurface its carriageway every five years. Many toll operators book a provision for it each year. What does that do?",
+   "options": [
+    "Spreads the expense over the five years while the cash goes out in one go",
+    "Moves the cash outflow forward to each year",
+    "Has no effect on profit",
+    "Turns the resurfacing into revenue"
+   ],
+   "answer": 0,
+   "explain": "Accrual accounting matches the cost to the years the road wears out. Profit takes a hit each year. Cash takes one big hit when the resurfacing is done. Look for this in IRB's report on Wednesday."
+  },
+  {
+   "type": "open",
+   "q": "In your own words: why is the profit-to-cash gap usually wider for a toll road or a transmission line than for a consultancy?",
+   "answer": [
+    "The road or line is paid for up front and depreciated over decades, so depreciation is a large non-cash cost. Capex and debt service are lumpy. A consultancy has few fixed assets: its costs are salaries, paid in cash as they are incurred, so profit and cash move together."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Week 1 essay critiqued, fixed and published.",
+    "Three sentences in your log: accruals, depreciation, and why the profit-cash gap is wide in infrastructure."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Book",
+   "title": "Financial Intelligence, Revised Edition",
+   "by": "Karen Berman and Joe Knight",
+   "url": "https://www.oreilly.com/library/view/financial-intelligence-revised/9781422144121/",
+   "why": "Its chapters on accruals and depreciation in Part Two cover today's ideas in more depth."
+  }
+ ]
+}

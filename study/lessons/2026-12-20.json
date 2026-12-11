@@ -1,0 +1,38 @@
+{
+ "week": 2,
+ "kind": "Sunday essay",
+ "title": "Essay: why profit and cash differ in infrastructure",
+ "titleHtml": "Essay: why profit and cash <i>differ</i> in infrastructure",
+ "lead": "Write 600 to 800 words from Friday's outline. Write alone, with no AI drafting.",
+ "duration": "2 hours",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "How to approach it"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Open with your thesis in the first two sentences.",
+    "Use one real company, IRB or Power Grid, with two or three figures you checked yourself.",
+    "Cover at least two causes of the gap: depreciation, working capital, one-off gains, provisions or capitalisation.",
+    "End with who should care most about the gap, the equity investor or the lender, and why."
+   ]
+  },
+  {
+   "type": "box",
+   "items": [
+    "On Monday 21 December, the first 15 minutes are Claude's critique of the <strong>argument</strong> only."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Draft essay saved.",
+    "Word count between 600 and 800.",
+    "Week 2 total: 5 weekday hours + 4.5 weekend hours = 9.5."
+   ]
+  }
+ ],
+ "later": []
+}

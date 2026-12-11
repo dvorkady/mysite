@@ -1,0 +1,61 @@
+{
+ "week": 2,
+ "kind": "Saturday build",
+ "title": "Forecast five years of Power Grid's income statement",
+ "titleHtml": "Build: a five-year <i>forecast</i> for Power Grid",
+ "lead": "Extend last Saturday's template into the future. Every forecast line comes from an input you can defend, not from a growth rate you made up.",
+ "duration": "2.5 hours · build it yourself, audit afterwards",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Steps"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "text": "On Inputs, add forecast assumptions for FY27 to FY31: capex per year, assets capitalised per year, opex as a share of revenue, average interest rate, tax rate. Write a source or reason beside each one, from the <a href=\"https://www.powergrid.in/en/annual-reports\">annual reports</a> or the history you entered last week."
+    },
+    {
+     "text": "Revenue: for a regulated transmission company, revenue follows the asset base. Link revenue to gross assets in service (for example, last year's revenue ÷ last year's gross block, applied to the new gross block), not to a flat growth rate."
+    },
+    {
+     "text": "Depreciation: reuse Tuesday's waterfall, fed by assets capitalised."
+    },
+    {
+     "text": "Interest: average debt × rate. For now, assume debt grows with capex less operating cash flow; Week 3 builds a proper debt schedule."
+    },
+    {
+     "text": "Income statement FY27 to FY31: revenue, opex, EBITDA, depreciation, EBIT, interest, profit before tax, tax, net income."
+    },
+    {
+     "text": "Sanity check: compare forecast EBITDA margin and growth with the five-year history. Explain any jump."
+    },
+    {
+     "text": "Post the file in the study thread. Claude audits it."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Your forecast shows EBITDA margin jumping from 86% to 92% in FY27. What is the first thing to check?",
+   "options": [
+    "Whether the opex input is linked to revenue or typed as a fixed number",
+    "Whether the tax rate is right",
+    "Whether the font is blue",
+    "Nothing: higher margins are good news"
+   ],
+   "answer": 0,
+   "explain": "A sudden margin jump in a forecast usually means a broken link or a hard-coded cost, not a real change in the business. Interest and tax sit below EBITDA, so they can't move it."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W02_powergrid_forecast.xlsx.",
+    "Every assumption has a source or a reason.",
+    "Sent to Claude for audit."
+   ]
+  }
+ ],
+ "later": []
+}

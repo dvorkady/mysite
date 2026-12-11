@@ -1,0 +1,101 @@
+{
+ "week": 2,
+ "kind": "Indian case",
+ "title": "IRB: how toll revenue turns into cash",
+ "titleHtml": "IRB: how toll revenue turns into <i>cash</i>",
+ "lead": "Tolls arrive almost daily, so a toll road should be a cash machine. Today you check how much of IRB's reported profit actually turns into cash, and what gets in the way.",
+ "duration": "1 hour · annual report open in a second tab",
+ "blocks": [
+  {
+   "type": "box",
+   "items": [
+    "<strong>Source:</strong> <a href=\"https://www.irb.co.in/home/wp-content/uploads/2026/08/2.-IRBIDL-IR-2026_Final-Web.pdf\">IRB Infrastructure Developers Integrated Annual Report 2025-26</a> (from the <a href=\"https://www.irb.co.in/home/investors-relations-annual-report-of-the-company/\">annual reports page</a>). Monthly toll collection updates are on the company's <a href=\"https://www.irb.co.in/home/disclosurescorp-announcements/\">disclosures page</a>.",
+    "<strong>A puzzle to keep in mind:</strong> <a href=\"https://www.angelone.in/news/stocks/irb-infrastructure-developers-share-price-gains-over-6-on-q4-fy26-earnings-results-net-profit-up-38-yoy\">reported results</a> show FY26 (Apr 2025 to Mar 2026) total income of ₹7,854 crore, down 2% from FY25, but net profit of ₹850 crore against ₹6,481 crore in FY25. Income barely moved. Profit fell 87%. Find out why."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Business overview and MD&amp;A. List the project types IRB runs: toll (BOT and TOT), HAM, and construction (EPC). Note which earn tolls and which earn annuities or contract payments."
+    },
+    {
+     "min": "15–35",
+     "text": "Consolidated cash flow statement. Compare net profit with cash from operating activities for FY26 and FY25. Write both numbers down."
+    },
+    {
+     "min": "35–50",
+     "text": "Notes. Search the PDF for \"exceptional\", \"resurfacing\" and \"amortis\"."
+    },
+    {
+     "min": "50–60",
+     "text": "Answer the questions below and write your three observations."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Before you read: which project type would you expect to have the <strong>highest</strong> receivables relative to revenue?",
+   "options": [
+    "A toll road collecting through FASTag",
+    "A HAM project paid by NHAI annuities",
+    "They would be about the same"
+   ],
+   "answer": 1,
+   "explain": "FASTag tolls reach the operator within days. HAM annuities are paid by the authority on a set schedule after milestones and billing, so money sits as receivables for longer. Check this against the receivables note."
+  },
+  {
+   "type": "h",
+   "text": "Answer as you read"
+  },
+  {
+   "type": "open",
+   "q": "Why did FY25 net profit look so much bigger than FY26? Name the item and the page.",
+   "answer": [
+    "Look in the consolidated profit and loss statement and the note on exceptional items for a large one-off gain in FY25. A one-off gain lifts profit but says nothing about recurring cash, which is why investors look through it."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "How does IRB amortise its toll collection rights: straight-line, or in line with traffic or revenue? What difference does the choice make?",
+   "answer": [
+    "Indian rules (Schedule II of the Companies Act, 2013) let toll road companies amortise toll rights using a revenue-based method. Check which one IRB's accounting policy note uses.",
+    "A revenue-based method charges less amortisation in the early years, when traffic is low, and more later. Profit looks smoother over the concession, but the cash is unchanged."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Compare FY26 net profit with cash from operating activities. Which is bigger, and what explains most of the difference?",
+   "answer": [
+    "For a toll operator, expect operating cash flow to be well above net profit, because large amortisation and depreciation charges are non-cash. Where profit is inflated by a one-off gain, the relationship flips for that year. Bring your numbers to Friday's review."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Three observations in your learning log, each one sentence, each tied to a page number."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Report",
+   "title": "IRB Integrated Annual Report 2024-25",
+   "by": "IRB Infrastructure Developers",
+   "url": "https://www.irb.co.in/home/wp-content/uploads/2025/08/IRBIDL-IR-2025_Final.pdf",
+   "why": "The FY25 report, to see the one-off gain from the year it happened."
+  },
+  {
+   "kind": "Slides",
+   "title": "IRB corporate presentations",
+   "by": "IRB Infrastructure Developers",
+   "url": "https://www.irb.co.in/home/investors-relations-corporate-presentation/",
+   "why": "The company's own slides on its portfolio and cash flows. Quicker to read than the annual report."
+  }
+ ]
+}
