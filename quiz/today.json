@@ -1,216 +1,216 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "week": 1,
  "questions": [
   {
    "cat": "study",
-   "topic": "Interest that accrues before it is paid",
-   "q": "Adani's cumulative five-year bond pays nothing until maturity, when each ₹1,000 becomes about ₹1,557. How does the interest show up in Adani's statements over the five years?",
+   "topic": "Raising equity to repay debt",
+   "q": "A transmission company issues ₹1,000 crore of new shares and uses ₹600 crore of it to repay a bank loan the same week. What has changed by the end of that week?",
    "options": [
-    "No interest expense until year five, when the full ₹557 hits the income statement and cash at once",
-    "An interest expense every year, about ₹93 per ₹1,000 in year one and rising as it compounds, added to the bond's balance sheet liability; the cash leaves only in year five",
-    "An interest expense every year, paid in cash every year into an escrow account",
-    "No interest expense ever; the ₹557 is treated as a repayment of principal"
+    "Net profit rises by ₹400 crore because the company now has more cash",
+    "Equity rises by ₹1,000 crore, debt falls by ₹600 crore and cash rises by ₹400 crore; the cash flow statement shows a net ₹400 crore inflow from financing, and profit is untouched",
+    "Cash rises by ₹1,000 crore and the loan repayment is shown as an operating outflow",
+    "Equity rises by ₹400 crore only, since the repayment is netted against the share issue"
    ],
    "answer": 1,
-   "explain": "Accrual accounting books interest as it is earned by the lender, even with no cash paid, so profit falls each year while the liability grows. Cash flow differs from profit until year five, when the whole accrued amount is paid out.",
-   "link": "https://www.investopedia.com/terms/z/zero-couponbond.asp"
-  },
-  {
-   "cat": "study",
-   "topic": "Buying on credit",
-   "q": "A road operator buys ₹100 crore of spare parts on 60-day credit just before year-end and uses none of them yet. What changes on the year-end statements?",
-   "options": [
-    "Expenses rise by ₹100 crore and cash falls by ₹100 crore",
-    "Cash falls by ₹100 crore and inventory rises by ₹100 crore",
-    "Inventory and trade payables each rise by ₹100 crore; profit and cash are unchanged",
-    "Inventory rises by ₹100 crore and equity rises by ₹100 crore"
-   ],
-   "answer": 2,
-   "explain": "An asset (inventory) and a liability (payables) rise together, so the balance sheet still balances. Nothing is expensed until the parts are used, and no cash moves until the supplier is paid.",
-   "link": "https://www.investopedia.com/terms/a/accountspayable.asp"
-  },
-  {
-   "cat": "study",
-   "topic": "Prepaid costs",
-   "q": "A transmission company's year ends on 31 March. On 1 October it pays ₹12 crore for a year of insurance in advance. What does it report for the year?",
-   "options": [
-    "A ₹6 crore expense, a ₹6 crore prepaid asset, and a ₹12 crore operating cash outflow",
-    "A ₹12 crore expense and a ₹12 crore operating cash outflow",
-    "A ₹6 crore expense and a ₹6 crore operating cash outflow",
-    "No expense yet, a ₹12 crore prepaid asset, and a ₹12 crore investing outflow"
-   ],
-   "answer": 0,
-   "explain": "Half the cover was used by 31 March, so half is expensed and the unused half sits as an asset. All ₹12 crore of cash left this year, which is why operating cash is ₹6 crore lower than profit implies.",
-   "link": "https://www.investopedia.com/terms/p/prepaidexpense.asp"
-  },
-  {
-   "cat": "study",
-   "topic": "Gain on selling an asset",
-   "q": "A power company sells old turbines with a book value of ₹30 crore for ₹50 crore cash. How does the indirect cash flow statement treat this?",
-   "options": [
-    "Adds ₹50 crore to operating cash flow",
-    "Subtracts the ₹20 crore gain from net profit in operating cash flow, and shows ₹50 crore as an investing inflow",
-    "Shows the ₹20 crore gain as an investing inflow only, and leaves operating cash flow alone",
-    "Adds the ₹20 crore gain in operating cash flow and ₹30 crore in investing"
-   ],
-   "answer": 1,
-   "explain": "The ₹20 crore gain is already inside net profit, so it is removed from operating cash to avoid counting the sale twice. The full ₹50 crore of proceeds goes in investing, where asset sales belong.",
+   "explain": "Raising shares and repaying loans are both financing flows: they move balance sheet items and cash, not profit. Profit only changes later, through lower interest.",
    "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
   },
   {
    "cat": "study",
-   "topic": "XLOOKUP copied across",
-   "q": "In C5 you write =XLOOKUP($A5,Data!$A$2:$A$20,Data!C$2:C$20) to pull FY revenue, then copy it one column right into D5. What does D5 return?",
+   "topic": "Cash received in advance (calculation)",
+   "q": "An airport operator's year ends 31 March. On 1 January a retailer pays it ₹120 crore upfront for a full year's lease of shop space. What does the operator report for the year ending 31 March?",
    "options": [
-    "The same revenue figure, because every reference is locked",
-    "An error, because the lookup range moved",
-    "The value from Data column C for the year in B5",
-    "The value from Data column D for the year in A5"
+    "Revenue ₹120 crore, because the cash has arrived",
+    "Revenue nil, because the lease is not yet complete",
+    "Revenue ₹40 crore, since a third of the term has passed",
+    "Revenue ₹30 crore and a ₹90 crore liability for rent received but not yet earned; operating cash flow includes the full ₹120 crore"
    ],
    "answer": 3,
-   "explain": "$A5 keeps the column fixed so it still looks up the year in A5, and $A$2:$A$20 is fully locked. Data!C$2:C$20 has a relative column, so it shifts to column D, which is how one formula fills a whole ratio table.",
-   "link": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929"
+   "explain": "Revenue follows the service delivered: three of twelve months is ₹30 crore. The other ₹90 crore sits as deferred revenue, a liability, while the cash flow statement shows all ₹120 crore received.",
+   "link": "https://www.investopedia.com/terms/d/deferredrevenue.asp"
   },
   {
    "cat": "study",
-   "topic": "Opening to closing cash (calculation)",
-   "q": "A toll company starts the year with ₹200 crore of cash. Net profit ₹80 crore, depreciation ₹30 crore, receivables up ₹20 crore, capex ₹120 crore, new loan ₹50 crore, dividends ₹25 crore. What is closing cash?",
+   "topic": "SUMIFS with two conditions",
+   "q": "Your Power Grid sheet has segment names in A2:A50, financial years in B2:B50 and revenue in C2:C50. Which formula gives Transmission revenue for FY2025 only?",
    "options": [
-    "₹235 crore",
-    "₹215 crore",
-    "₹195 crore",
-    "₹285 crore"
-   ],
-   "answer": 2,
-   "explain": "Operating cash is 80 + 30 − 20 = ₹90 crore; investing is −₹120 crore; financing is 50 − 25 = +₹25 crore. Net change −₹5 crore, so closing cash is ₹195 crore, which must match the balance sheet.",
-   "link": "https://www.investopedia.com/terms/c/cashflowstatement.asp"
-  },
-  {
-   "cat": "infra",
-   "topic": "Adani's bond yield gap",
-   "q": "Adani Enterprises' five-year retail bonds yield up to 9.25%, against 8.05% on PFC's five-year bond this week. What best explains most of the gap?",
-   "options": [
-    "Retail investors always demand exactly 1.2 points more than institutions",
-    "PFC's bond is longer, so it should pay less",
-    "Lenders charge more for a heavily borrowed private group than for a state-backed lender, and retail bonds are also harder to sell",
-    "Adani's bond is unsecured while PFC's is secured by roads"
-   ],
-   "answer": 2,
-   "explain": "The roughly 1.2-point spread is mostly credit risk (AA private group versus state-backed PFC) plus some illiquidity premium for a retail issue. Both are five-year, and Adani's issue is in fact secured.",
-   "link": "https://www.adani.com/newsroom/media-releases/adani-enterprises-to-launch-its-4th-public-issue-of-ncds-of-1000-crore"
-  },
-  {
-   "cat": "infra",
-   "topic": "Wabag's water platform (calculation)",
-   "q": "Wabag will invest up to ₹250 crore for up to 26% of a new municipal water platform. If both caps are hit, roughly what total equity does that imply for the platform?",
-   "options": [
-    "About ₹960 crore",
-    "About ₹325 crore",
-    "About ₹650 crore",
-    "About ₹2,500 crore"
+    "=SUMIFS(C2:C50,A2:A50,\"Transmission\",B2:B50,\"FY2025\")",
+    "=SUMIF(A2:A50,\"Transmission\",B2:B50,\"FY2025\",C2:C50)",
+    "=SUMIFS(A2:A50,\"Transmission\",B2:B50,\"FY2025\",C2:C50)",
+    "=SUMIF(C2:C50,A2:A50,\"Transmission\")+SUMIF(C2:C50,B2:B50,\"FY2025\")"
    ],
    "answer": 0,
-   "explain": "₹250 crore divided by 0.26 is about ₹960 crore, roughly $115 million, in line with the 'more than $100 million' of commitments reported. The other 74% comes from Norfund's consortium.",
-   "link": "https://indianinfrastructure.com/company-releases/va-tech-wabag-to-invest-up-to-rs-25-billion-2652-million-for-26-per-cent-stake-in-municipal-water-infrastructure-platform-12879734"
+   "explain": "SUMIFS puts the range to add first, then pairs of criteria range and criterion. SUMIF takes only one condition and puts the sum range last, which is why people mix the two up.",
+   "link": "https://support.microsoft.com/en-us/office/sumifs-function-c9e748f5-7ea7-455d-9406-611cebce642b"
+  },
+  {
+   "cat": "study",
+   "topic": "Checking an AI summary",
+   "q": "You ask an AI tool for Power Grid's transmission revenue. It gives a figure that does appear in the annual report, but in the previous year's column. Following the St. Gallen finding in today's Infra Daily, what kind of error is this, and what check catches it?",
+   "options": [
+    "A reasoning error; ask the tool to explain its maths step by step",
+    "A made-up number; ask a second AI tool and take the average",
+    "A retrieval error: it found a real number in the wrong place; make it quote the page and column, then read that line in the report yourself",
+    "A rounding error; switch the report's units from crore to lakh"
+   ],
+   "answer": 2,
+   "explain": "The figure exists, so the tool understood the question but pulled the wrong cell. Most errors in that study came from finding the wrong passage, so checking the exact page and column is the fix.",
+   "link": "https://www.unisg.ch/en/universitaet/schools/school-of-computer-science/newsoverview/detail/news/new-benchmark-shows-ai-understands-finance-but-is-often-blind-when-searching-for-information/"
+  },
+  {
+   "cat": "study",
+   "topic": "Return on equity (calculation)",
+   "q": "From raw numbers: EBIT ₹30,000 crore, interest ₹9,000 crore, tax 25%, shareholders' equity ₹90,000 crore. What is return on equity?",
+   "options": [
+    "About 25%",
+    "About 17.5%",
+    "About 23%",
+    "About 33%"
+   ],
+   "answer": 1,
+   "explain": "Profit before tax is 30,000 minus 9,000, or ₹21,000 crore. After 25% tax that is ₹15,750 crore, and 15,750 divided by 90,000 is 17.5%.",
+   "link": "https://www.investopedia.com/terms/r/returnonequity.asp"
+  },
+  {
+   "cat": "study",
+   "topic": "Ratios that can divide by zero",
+   "q": "Your ratio table computes interest coverage as =B5/B6 across ten companies. One company has no debt, so B6 is 0 and the cell shows #DIV/0!. What is the cleanest fix that keeps the table honest?",
+   "options": [
+    "Type 0 into B6 by hand for that company",
+    "Delete the company's row",
+    "Change the formula to =B5/(B6+1)",
+    "Use =IFERROR(B5/B6,\"no debt\") so the cell says why there is no ratio"
+   ],
+   "answer": 3,
+   "explain": "IFERROR shows a clear label instead of an error, without changing the inputs. Adding 1 to the denominator quietly distorts every other company's ratio.",
+   "link": "https://support.microsoft.com/en-us/office/iferror-function-c526fd07-caeb-47b8-8bb6-63f3e417f611"
   },
   {
    "cat": "infra",
-   "topic": "Why sell to a secondaries fund",
-   "q": "A pension fund holds a stake in a 2019 infrastructure fund with five years left and sells it to Pantheon's new secondaries fund at a 10% discount to reported value. Why might it accept the discount?",
+   "topic": "NaBFID guarantee savings (calculation)",
+   "q": "Invented numbers: a road developer's ₹1,000 crore bond rated A would pay 9.5%. NaBFID's partial guarantee lifts it to AA and the coupon to 8.5%. What changes for the developer?",
    "options": [
-    "Because the underlying assets have certainly lost 10% of their value",
-    "It gets cash now instead of waiting years for exits, which can matter more to it than the 10%",
-    "Because secondaries buyers are required by law to pay below value",
-    "Because selling removes its obligation to ever invest in infrastructure again"
+    "It saves about ₹10 crore of interest a year, and insurers and pension funds, which mostly stick to AA or better, can now buy the bond",
+    "It saves ₹100 crore a year, since a guarantee removes the interest entirely",
+    "Nothing, because a partial guarantee does not change the rating",
+    "It pays more, because the guarantee fee always exceeds the saving"
    ],
-   "answer": 1,
-   "explain": "The discount is the price of liquidity: the seller swaps uncertain, delayed distributions for cash today. The buyer gets known assets at a markdown, which is why a fund of this size could raise $10.1 billion.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/08/3417120/0/en/pantheon-raises-10-1bn-in-largest-infrastructure-secondaries-fundraise-to-date.html"
+   "answer": 0,
+   "explain": "One percentage point on ₹1,000 crore is ₹10 crore a year, before any guarantee fee. The bigger prize is the new buyers the AA rating opens up.",
+   "link": "https://www.chinimandi.com/adb-approves-usd-500-million-financing-for-nabfid-to-unlock-usd-2-5-billion-in-infrastructure-bonds/"
   },
   {
    "cat": "infra",
-   "topic": "US data centre grid costs",
-   "q": "Under the new US rule, utilities must take financial guarantees before building grid lines for a data centre, and keep recovering the cost even if it leaves early. For a utility's lenders, what risk does this mainly reduce?",
+   "topic": "POWERGRID's Ladakh line (calculation)",
+   "q": "Assume, for illustration, that the ₹31,427 crore Ladakh line is funded 70% debt and 30% equity, and the regulated return on equity is 15.5%. Roughly what yearly equity return does it add once the full cost is approved?",
    "options": [
-    "Construction cost overruns on the line",
-    "Interest rate risk on the utility's bonds",
-    "The risk that the data centre stops paying and the line's cost falls on other customers or the utility",
-    "Fuel price risk for power plants"
+    "About ₹4,870 crore",
+    "About ₹3,400 crore",
+    "About ₹1,460 crore",
+    "About ₹470 crore"
    ],
    "answer": 2,
-   "explain": "The guarantee and continued recovery move stranded-asset risk onto the data centre. That makes the line's cash flows look more like a contract, which lenders can lend against more cheaply.",
-   "link": "https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid"
+   "explain": "Equity is 30% of ₹31,427 crore, about ₹9,430 crore, and 15.5% of that is about ₹1,460 crore. Under the regulated tariff route the return is earned on approved cost, so the size of the asset base drives earnings.",
+   "link": "https://indianinfrastructure.com/news/powergrid-to-implement-rs-31427-billion-transmission-scheme-for-75-gw-leh-re-projects-12886283"
   },
   {
-   "cat": "fin",
-   "topic": "NPV of a short concession (calculation)",
-   "q": "An invented TOT road costs ₹120 crore today and pays ₹50 crore at the end of each of the next three years. At a 10% discount rate, roughly what is its NPV?",
+   "cat": "infra",
+   "topic": "Why banks issue infrastructure bonds",
+   "q": "Union Bank raised ₹7,000 crore of ten-year infrastructure bonds at 7.94%, even though deposits usually cost a bank less. Why bother?",
    "options": [
-    "About +₹30 crore",
-    "About −₹4 crore",
-    "About +₹4 crore",
-    "About +₹12 crore"
-   ],
-   "answer": 2,
-   "explain": "50/1.1 + 50/1.21 + 50/1.331 is about 45.5 + 41.3 + 37.6 = ₹124.4 crore of value today, so NPV is about +₹4 crore. The +₹30 crore answer forgets to discount.",
-   "link": "https://docs.google.com/document/d/1G8Mq3GTTb864XVdO5dRMu2SM9GqHhHGNbzgZ0xWTO8s/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "IRR versus NPV",
-   "q": "Fund A turns ₹100 crore into ₹200 crore in 2 years (IRR about 41%). Fund B turns ₹100 crore into ₹800 crore in 15 years (IRR about 15%). If the best you could do with A's proceeds is a 7% deposit, which choice leaves you richer after 15 years?",
-   "options": [
-    "A, because a higher IRR always means more wealth",
-    "B: A's ₹200 crore grown at 7% for 13 years is only about ₹480 crore, well short of ₹800 crore",
-    "They end up equal, because IRR adjusts for time",
-    "A, as long as the deposit rate is positive"
+    "Because bond interest is not an expense for a bank",
+    "Because deposits can leave at short notice, so ten-year money better matches 15-year project loans, and these bonds get relief from some reserve rules",
+    "Because RBI bans banks from using deposits for infrastructure loans",
+    "Because AAA bonds always cost less than deposits"
    ],
    "answer": 1,
-   "explain": "A's 41% assumes you can reinvest at 41%, which you can't. At 7%, ₹200 crore becomes about ₹480 crore, so B's slower but bigger result wins, matching its higher NPV.",
-   "link": "https://docs.google.com/document/d/1G8Mq3GTTb864XVdO5dRMu2SM9GqHhHGNbzgZ0xWTO8s/edit"
+   "explain": "The point is matching the life of the funding to the life of the loans. The reserve relief narrows the cost gap with deposits.",
+   "link": "https://indianmasterminds.com/news/union-bank-of-india-7000-crore-infrastructure-bonds-257218/"
+  },
+  {
+   "cat": "infra",
+   "topic": "Verizon's Fidium multiple (calculation)",
+   "q": "Verizon is paying about $6.5 billion for Fidium, about 9.5 times expected 2027 earnings after synergies. Suppose synergies make up about $150 million of those earnings. Roughly what multiple is Verizon paying on Fidium's earnings on its own?",
+   "options": [
+    "About 8.0 times",
+    "About 9.5 times",
+    "About 10.5 times",
+    "About 12 times"
+   ],
+   "answer": 3,
+   "explain": "6.5 billion divided by 9.5 is about $685 million of earnings with synergies. Take out $150 million and Fidium alone earns about $535 million, so the price is about 12 times. Quoting the multiple after synergies makes the price look cheaper.",
+   "link": "https://www.acquisitionsnews.com/deals/verizon-fidium"
   },
   {
    "cat": "fin",
-   "topic": "Discount rates and far-off cash (calculation)",
-   "q": "A concession pays ₹200 crore in year 30. If an investor's discount rate drops from 10% to 7%, roughly what happens to that payment's value today?",
+   "topic": "WACC (calculation)",
+   "q": "An invented solar platform is funded half with debt at 10% and half with equity that expects 14%. Tax is 25%. What is its after-tax WACC?",
    "options": [
-    "It rises about 30%, from ₹11 crore to ₹15 crore",
-    "It barely changes, because it is only a three-point drop",
-    "It falls, because a lower rate means less return",
-    "It more than doubles, from about ₹11 crore to about ₹26 crore"
+    "About 12%",
+    "About 10.75%",
+    "About 9.5%",
+    "About 11.25%"
    ],
-   "answer": 3,
-   "explain": "200/1.1^30 is about ₹11 crore and 200/1.07^30 is about ₹26 crore. Over long horizons small rate changes swing value enormously, which is one reason bids for 30-year roads can be so far apart.",
-   "link": "https://docs.google.com/document/d/1G8Mq3GTTb864XVdO5dRMu2SM9GqHhHGNbzgZ0xWTO8s/edit"
+   "answer": 1,
+   "explain": "Debt after tax costs 10 × 0.75 = 7.5%. Half of 7.5 is 3.75 and half of 14 is 7, so the WACC is about 10.75%.",
+   "link": "https://docs.google.com/document/d/1YQw9RNoE0xBeqRZR_BAgOeb2ud8HMKJiJ8WfzUtKPq0/edit"
   },
   {
    "cat": "fin",
-   "topic": "Reading the Safeway headline",
-   "q": "Macquarie paid about ₹9,681 crore for nine toll roads in 2018 and agreed in 2026 to sell at an enterprise value of about ₹15,000 crore. A naive sum says that is about 5.6% a year. Which is NOT a reason that sum misleads?",
+   "topic": "Cost of equity with CAPM (calculation)",
+   "q": "Use the 10-year government bond yield of about 7.4% as the safe rate and an invented equity risk premium of 6%. A steady toll road has a beta of 0.7 and a power trading start-up has a beta of 1.5. How far apart are their costs of equity?",
    "options": [
-    "It ignores eight years of toll cash collected in between",
-    "₹15,000 crore is enterprise value, part of which may belong to lenders",
-    "The 2018 price may have been partly funded by debt, so Macquarie's own equity was smaller",
-    "Enterprise value already deducts all the tolls received during the hold"
+    "About 4.8 percentage points (11.6% versus 16.4%)",
+    "About 0.8 percentage points",
+    "About 6 percentage points, the full risk premium",
+    "No gap, since both share the same safe rate"
+   ],
+   "answer": 0,
+   "explain": "Road: 7.4 + 0.7 × 6 = 11.6%. Start-up: 7.4 + 1.5 × 6 = 16.4%. The gap is the beta difference (0.8) times the 6% premium.",
+   "link": "https://docs.google.com/document/d/1YQw9RNoE0xBeqRZR_BAgOeb2ud8HMKJiJ8WfzUtKPq0/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Same road, two buyers (calculation)",
+   "q": "An invented road will pay its owner ₹100 crore a year for 20 years. A pension fund needs 9% and a growth fund needs 12%. Roughly how much can each pay and still hit its target?",
+   "options": [
+    "Both about ₹2,000 crore, since the cash flows are the same",
+    "Pension fund about ₹1,100 crore, growth fund about ₹900 crore",
+    "Pension fund about ₹910 crore, growth fund about ₹750 crore",
+    "Pension fund about ₹750 crore, growth fund about ₹910 crore"
+   ],
+   "answer": 2,
+   "explain": "Discounting 20 years of ₹100 crore gives about ₹913 crore at 9% and about ₹747 crore at 12%. The buyer with cheaper money can outbid by about ₹165 crore on identical cash flows. (Episode 10 used ₹120 crore a year, which gives 1,100 and 900.)",
+   "link": "https://docs.google.com/document/d/1YQw9RNoE0xBeqRZR_BAgOeb2ud8HMKJiJ8WfzUtKPq0/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "More debt in NHIT's later rounds",
+   "q": "NHAI's highway trust went from roughly a quarter debt in Round 1 to roughly 55% debt in Round 4. What is the most sensible reading?",
+   "options": [
+    "The trust's WACC must have risen, since debt is the expensive money",
+    "Unitholders now face no extra risk because the roads are already built",
+    "Nothing changed for unitholders, since the debt sits at the road level",
+    "More cheap debt lowers the weighted average cost on paper, but unitholders' payouts now swing harder with traffic and rates, so they may want a higher return"
    ],
    "answer": 3,
-   "explain": "Enterprise value is the value of the whole business going forward; it does not net off past tolls. The other three are exactly why nobody outside the deal can work out Macquarie's IRR from the headlines.",
-   "link": "https://docs.google.com/document/d/1G8Mq3GTTb864XVdO5dRMu2SM9GqHhHGNbzgZ0xWTO8s/edit"
+   "explain": "Debt is cheaper, so a bigger share of it lowers WACC on paper. But owners are paid last, so more debt makes their result more volatile, which pushes their required return up.",
+   "link": "https://docs.google.com/document/d/1YQw9RNoE0xBeqRZR_BAgOeb2ud8HMKJiJ8WfzUtKPq0/edit"
   },
   {
    "cat": "review",
-   "topic": "Rates up, unit price down (new wording)",
-   "q": "An invented road InvIT pays ₹9 a unit each year and trades at ₹90, a 10% yield. Bond yields rise and investors now want 10.5% from it, with payouts unchanged. Roughly where does the unit trade?",
+   "topic": "Free cash flow (new wording)",
+   "q": "A transmission company reports net profit of ₹80 crore after ₹50 crore of depreciation. This year it spends ₹30 crore on maintaining existing lines and ₹200 crore building a new line. Ignoring working capital and tax timing, what is its free cash flow?",
    "options": [
-    "About ₹94.50",
-    "About ₹89.50",
-    "About ₹81",
-    "About ₹86"
+    "₹80 crore",
+    "₹100 crore positive",
+    "Minus ₹100 crore",
+    "Minus ₹150 crore"
    ],
-   "answer": 3,
-   "explain": "Price = payout ÷ required yield = 9 ÷ 0.105, about ₹85.70, a drop of nearly 5%. A half-point rise in yield cuts the price by about one-twentieth, not by half a point.",
-   "link": "https://www.investopedia.com/terms/y/yield.asp"
+   "answer": 2,
+   "explain": "Operating cash is 80 + 50 = ₹130 crore. All capex, maintenance and growth, is 30 + 200 = ₹230 crore. Free cash flow is 130 − 230 = minus ₹100 crore.",
+   "link": "https://www.investopedia.com/terms/f/freecashflow.asp"
   }
  ]
 }
