@@ -1,213 +1,210 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "week": 2,
  "questions": [
   {
    "cat": "study",
-   "topic": "Accruals at year-end",
-   "q": "A road contractor finishes and bills ₹80 crore of work for NHAI in March and is paid in June. The ₹30 crore of steel used on that work was delivered in March and paid for in May. For the year ending 31 March, what does the contractor report?",
+   "topic": "Depreciation schedule with salvage (calculation)",
+   "q": "You are building a depreciation schedule for a substation that cost ₹1,200 crore, with a 20-year life and an expected scrap value of ₹200 crore, depreciated straight-line. What is its net book value at the end of year 4?",
    "options": [
-    "Nothing until the cash moves in May and June",
-    "Profit up ₹80 crore and operating cash up ₹80 crore",
-    "Profit up ₹50 crore, operating cash unchanged, receivables up ₹80 crore and payables up ₹30 crore",
-    "Profit up ₹50 crore and operating cash up ₹50 crore"
-   ],
-   "answer": 2,
-   "explain": "Accrual accounting records revenue and the matching cost when the work is done, so profit rises by ₹50 crore. No cash has moved yet, so the gap sits in receivables and payables."
-  },
-  {
-   "cat": "study",
-   "topic": "Depreciation schedule (calculation)",
-   "q": "An invented pumped storage plant costs ₹1,200 crore, lasts 40 years and is expected to be worth ₹200 crore at the end. Using straight-line depreciation, what is its net book value after 10 years?",
-   "options": [
-    "₹950 crore",
-    "₹900 crore",
+    "₹960 crore",
+    "₹800 crore",
     "₹1,000 crore",
-    "₹750 crore"
-   ],
-   "answer": 0,
-   "explain": "Yearly depreciation is (1,200 − 200) ÷ 40 = ₹25 crore, so 10 years take off ₹250 crore. Ignoring the residual value gives ₹30 crore a year and the trap answer of ₹900 crore."
-  },
-  {
-   "cat": "study",
-   "topic": "Capex while building",
-   "q": "Greenko will spend about ₹11,400 crore on its Belagavi pumped storage plant before it earns anything, with completion due in 2028. Where does that spending show up during construction, and when does it start reducing profit?",
-   "options": [
-    "As an operating expense each year, cutting profit while it is being built",
-    "Only in the notes, until the plant is finished",
-    "In operating cash flow, then in profit as one charge on completion",
-    "As an investing cash outflow and a growing asset (capital work in progress); it reduces profit through depreciation once the plant starts running"
-   ],
-   "answer": 3,
-   "explain": "Building a long-lived asset is capex: the cash leaves through investing activities and the cost sits on the balance sheet. Profit only feels it slowly, through depreciation, from the year the plant is put to use.",
-   "link": "https://theprint.in/india/karnataka-to-begin-work-on-rs-11400-crore-pumped-storage-project-in-belagavi/3124348/"
-  },
-  {
-   "cat": "study",
-   "topic": "Working capital and a slow payer (calculation)",
-   "q": "An invented generator sells ₹1,200 crore of power a year, evenly. Its DISCOM used to pay after 60 days and now pays after 150 days. Using a 360-day year, what happens this year?",
-   "options": [
-    "Profit falls by about ₹300 crore",
-    "Operating cash flow falls by about ₹300 crore as receivables grow; profit is unchanged",
-    "Operating cash flow falls by about ₹500 crore every year from now on",
-    "Nothing, because the DISCOM still pays in full"
-   ],
-   "answer": 1,
-   "explain": "Daily sales are about ₹3.33 crore, so 90 extra days lock up about ₹300 crore in receivables. Revenue and profit are the same; the hit is to cash, and it is a one-off unless the delay keeps growing."
-  },
-  {
-   "cat": "study",
-   "topic": "Capex versus opex: same cash, different profit",
-   "q": "A toll road company spends ₹100 crore on a major resurfacing. Treated as opex, it is all expensed this year. Treated as capex, it is depreciated over 5 years. Ignoring tax, which is true for this year?",
-   "options": [
-    "Capex treatment means less cash leaves the company",
-    "Opex treatment gives higher profit and higher operating cash flow",
-    "Total cash out is ₹100 crore either way, but capex treatment cuts profit by only ₹20 crore and moves the outflow from operating to investing cash flow",
-    "Both treatments give the same profit; only the balance sheet differs"
+    "₹1,040 crore"
    ],
    "answer": 2,
-   "explain": "The choice changes the label, not the cash. Capitalising spreads the cost over 5 years and makes operating cash flow look stronger, which is why analysts watch free cash flow, not just operating cash flow.",
-   "link": "https://docs.google.com/document/d/1I-FjOAhiRBAQaWEtSNzZdXyIqD4krzti_z1jXvqOoVw/edit"
+   "explain": "Only cost minus scrap is depreciated: ₹1,000 crore over 20 years is ₹50 crore a year. After 4 years, ₹1,200 crore minus ₹200 crore of accumulated depreciation leaves ₹1,000 crore. ₹960 crore forgets the scrap value."
   },
   {
    "cat": "study",
-   "topic": "Why regulated utilities lean towards capex",
-   "q": "A regulator lets a power utility earn a return on its asset base and passes operating costs through at cost, with no return. The utility can fix a bottleneck with a ₹100 crore new line or with ₹12 crore a year of extra operating work. Why might it prefer the line even if the operating fix is cheaper overall?",
+   "topic": "Capex added mid-year (calculation)",
+   "q": "Your schedule has an opening gross block of ₹1,000 crore on a 10-year straight-line life. During the year the company adds ₹300 crore of new lines, also on a 10-year life, and your model uses a half-year convention for additions. What is this year's depreciation?",
    "options": [
-    "Capex is added to the asset base and earns a return; opex is only recovered, so building earns the owners more",
-    "Opex is not allowed under regulated tariffs",
-    "New lines have no depreciation",
-    "The operating fix would need shareholder approval"
-   ],
-   "answer": 0,
-   "explain": "This is the capex bias that 'totex' frameworks try to remove by treating total spending alike. It matters when you read a company like Power Grid, whose earnings grow with its asset base.",
-   "link": "https://www.aemc.gov.au/sites/default/files/content/2017-12-20-Totex-frameworks-Final-report-STC.pdf"
-  },
-  {
-   "cat": "infra",
-   "topic": "NDR InvIT's ₹750 crore issue",
-   "q": "NDR InvIT Trust's ₹750 crore issue has ₹450 crore of new units and ₹300 crore sold by Investcorp. About ₹382 crore of the new money buys two warehousing companies. A friend says the issue gives the trust ₹750 crore to grow with. What is the better reading?",
-   "options": [
-    "Right: all ₹750 crore goes to the trust",
-    "Only ₹300 crore reaches the trust; the rest goes to Investcorp",
-    "Only ₹382 crore reaches the trust, all of it for acquisitions",
-    "About ₹450 crore reaches the trust, most of it for the two acquisitions; Investcorp's ₹300 crore goes to Investcorp"
-   ],
-   "answer": 3,
-   "explain": "An offer for sale only changes who owns the units, so its money goes to the seller. Only the fresh issue adds to the trust, and here roughly ₹68 crore of it is left after the two purchases.",
-   "link": "https://www.theweek.in/wire-updates/business/2026/12/11/ndr-invit-trust-s-rs-750-cr-public-issue-to-open-on-dec-18.html"
-  },
-  {
-   "cat": "infra",
-   "topic": "Occupancy and payouts (calculation)",
-   "q": "An invented warehousing InvIT earns ₹100 crore of rent at 98% occupancy, with ₹20 crore of fixed running costs and ₹20 crore of interest, and pays out what is left. If occupancy falls to 88% and costs stay the same, roughly how much does the payout fall?",
-   "options": [
-    "About 10%",
-    "About 17%",
-    "About 2%",
-    "About 30%"
+    "₹100 crore",
+    "₹115 crore",
+    "₹130 crore",
+    "₹150 crore"
    ],
    "answer": 1,
-   "explain": "Rent falls to about ₹90 crore, but costs don't move, so the payout drops from ₹60 crore to about ₹50 crore, roughly 17%. Fixed costs magnify a fall in income, which is why NDR's 98% occupancy and 11-year leases matter.",
-   "link": "https://www.theweek.in/wire-updates/business/2026/12/11/ndr-invit-trust-s-rs-750-cr-public-issue-to-open-on-dec-18.html"
+   "explain": "The old block gives ₹100 crore. The new ₹300 crore would give ₹30 crore for a full year, but the half-year convention takes half, ₹15 crore. Total ₹115 crore; ₹130 crore treats the additions as if they were there all year."
   },
   {
-   "cat": "infra",
-   "topic": "What lenders want from Greenko",
-   "q": "Reports on Greenko's 1,600 MW Belagavi pumped storage plant name no buyer, contract or lender. Which revenue arrangement would make long-term project debt easiest to raise?",
+   "cat": "study",
+   "topic": "Working capital schedule: a slower DISCOM (calculation)",
+   "q": "A generator's revenue is ₹3,650 crore a year. Your working capital schedule drives receivables from receivable days. If the DISCOM's payment time stretches from 60 to 90 days with revenue unchanged, what happens to operating cash flow this year?",
    "options": [
-    "Selling all power on the exchange, buying cheap and selling at peak",
-    "Waiting until the plant is built and then choosing buyers",
-    "A long contract where a utility pays a fixed yearly fee for storage capacity",
-    "Relying on the attached solar and wind to sell power directly"
-   ],
-   "answer": 2,
-   "explain": "Lenders size debt on cash they can count on. A fixed capacity fee from a creditworthy utility behaves like rent, while earnings from price gaps swing with the market.",
-   "link": "https://theprint.in/india/karnataka-to-begin-work-on-rs-11400-crore-pumped-storage-project-in-belagavi/3124348/"
-  },
-  {
-   "cat": "infra",
-   "topic": "Texas data centres without customers (calculation)",
-   "q": "ERCOT found that 67% of 429 planned data centres asking for grid connections have no customer signed. Roughly how many do have one, and what is the main risk if the grid builds for all of them?",
-   "options": [
-    "About 140; lines and substations could sit underused, with the cost spread to other users",
-    "About 290; the grid could run short of power",
-    "About 140; data centres would pay too much",
-    "About 290; developers would lose their deposits"
+    "Falls by about ₹300 crore",
+    "Falls by about ₹900 crore",
+    "No change, because revenue is the same",
+    "Rises by about ₹300 crore, because receivables are an asset"
    ],
    "answer": 0,
-   "explain": "429 × 33% is about 140. Building grid capacity for projects that never arrive risks stranded assets, which is why the audit also disqualified 18 projects without site control or financing.",
-   "link": "https://tilt.now/news/story/2026-12-11-texas-data-centers-plan-167b-in-on-site-power-generation-to-f0ig0sbwa5aky6yat2d25kymw"
+   "explain": "Daily revenue is ₹10 crore, so receivables go from ₹600 crore to ₹900 crore. The ₹300 crore increase is cash the company earned but has not collected, so it is subtracted from operating cash flow."
   },
   {
-   "cat": "fin",
-   "topic": "Share deal or asset deal (calculation)",
-   "q": "An invented company owns roads worth ₹500 crore, has ₹150 crore of debt and faces a tax dispute that could cost ₹30 crore. Buying the shares means paying ₹350 crore and keeping the debt and the dispute. Buying the roads costs ₹500 crore plus 4% transfer costs and leaves the dispute behind. If the dispute is lost, which is cheaper all in?",
+   "cat": "study",
+   "topic": "Linking the working capital schedule",
+   "q": "In your model, receivables for each year sit in row 30, with FY26 in column D and FY27 in column E. In the FY27 cash flow statement, which formula correctly gives the cash effect of the change in receivables?",
    "options": [
-    "The share deal, about ₹500 crore against ₹520 crore",
-    "They cost exactly the same",
-    "The share deal, about ₹350 crore against ₹520 crore",
-    "The asset deal, about ₹520 crore against ₹530 crore"
+    "=E30-D30",
+    "=E30",
+    "=D30-E30",
+    "=SUM(D30:E30)"
+   ],
+   "answer": 2,
+   "explain": "A rise in an asset uses cash, so the cash effect is last year minus this year. If receivables grow, =D30-E30 is negative, which is right; =E30-D30 gets the sign backwards, a very common reason models fail to balance."
+  },
+  {
+   "cat": "study",
+   "topic": "Book versus tax depreciation",
+   "q": "A transmission company depreciates a new line straight-line in its books but claims faster written-down-value depreciation for tax. In the early years of the asset, what happens?",
+   "options": [
+    "Tax paid is higher than the tax shown in the income statement, creating a deferred tax asset",
+    "Both profit and tax paid fall by the same amount",
+    "Nothing differs, because depreciation is a non-cash item",
+    "Tax paid is lower than the tax shown in the income statement, building up a deferred tax liability"
    ],
    "answer": 3,
-   "explain": "Share deal: 350 + 150 of debt + 30 lost = ₹530 crore. Asset deal: 500 + 20 of transfer costs = ₹520 crore. If the dispute is won, the share deal becomes cheaper, so the buyer would push for an indemnity.",
-   "link": "https://docs.google.com/document/d/18ottEYHkcm8BUANf7J50LrM3jAvwUf1vdgUFYrYUOdQ/edit"
+   "explain": "Faster tax depreciation cuts taxable income early, so less cash tax goes out than the book tax charge. The gap is tax deferred, not avoided: it reverses in later years when tax depreciation falls below book depreciation."
   },
   {
-   "cat": "fin",
-   "topic": "Synergy breakeven (calculation)",
-   "q": "An invented buyer pays a 30% premium for a listed company worth ₹2,000 crore on the market. It values synergies as yearly savings ÷ 12%, with no growth. What yearly savings does it need just to break even on the premium?",
+   "cat": "study",
+   "topic": "Depreciating a metro (calculation)",
+   "q": "Take the Gurugram Cyber City metro's ₹10,266 crore cost and depreciate it straight-line over 30 years with no scrap value, ignoring tax. How does each year's depreciation show up?",
    "options": [
-    "₹60 crore",
-    "₹72 crore",
-    "₹600 crore",
-    "₹240 crore"
+    "About ₹342 crore lowers profit and lowers operating cash flow by the same amount",
+    "About ₹342 crore lowers profit; operating cash flow is unaffected because it is added back",
+    "About ₹10,266 crore lowers profit in the first year only",
+    "About ₹342 crore lowers operating cash flow but not profit"
    ],
    "answer": 1,
-   "explain": "The premium is ₹600 crore, and savings worth ₹600 crore at 12% are 600 × 0.12 = ₹72 crore a year. Below that, the sellers keep more value than the buyer creates.",
-   "link": "https://docs.google.com/document/d/18ottEYHkcm8BUANf7J50LrM3jAvwUf1vdgUFYrYUOdQ/edit"
+   "explain": "₹10,266 crore over 30 years is about ₹342 crore a year. The cash left when the line was built, as investing cash flow, so yearly depreciation lowers profit but is added back in operating cash flow.",
+   "link": "https://indianinfrastructure.com/news/dea-finance-ministry-and-kfw-sign-loan-agreement-under-millennium-city-centre-cyber-city-metro-rail-project-12906136"
   },
   {
-   "cat": "fin",
-   "topic": "When an open offer becomes a floor",
-   "q": "Adani's open offer for Ambuja was fixed at ₹385, and when it closed the share traded near ₹453, so almost nobody tendered. Suppose instead Ambuja had fallen to ₹330 by then. What would you expect?",
+   "cat": "infra",
+   "topic": "How a first-loss guarantee works (calculation)",
+   "q": "Imagine a NaBFID-style guarantee that covers the first ₹100 crore of losses on a ₹500 crore project bond. The project defaults and bondholders recover ₹350 crore from it. How much do bondholders lose in the end?",
    "options": [
-    "Many shareholders tender at ₹385, and Adani's spend moves towards the full ~₹19,900 crore it had lined up",
-    "Nobody tenders, because the offer price is reset to the market price",
-    "Adani can cancel the offer because the price fell",
-    "The same tiny take-up, because shareholders rarely respond to offers"
+    "Nothing",
+    "₹150 crore",
+    "₹100 crore",
+    "₹50 crore"
+   ],
+   "answer": 3,
+   "explain": "The total loss is ₹150 crore. The guarantee absorbs the first ₹100 crore, so bondholders bear the remaining ₹50 crore. That smaller, later loss is what can lift a BBB or A bond to AA.",
+   "link": "https://www.bankingfinance.in/nabfid-identifies-48-infrastructure-projects-for-partial-credit-enhancement-support.html"
+  },
+  {
+   "cat": "infra",
+   "topic": "Why NaBFID chose operating projects",
+   "q": "NaBFID's 48 shortlisted projects for its bond guarantee are all operating, mostly renewables and batteries, rather than projects still being built. What is the strongest reason for that choice?",
+   "options": [
+    "Construction risk is already gone, so the guarantee covers only fairly steady cash flows and is less likely to be used",
+    "Operating projects pay more tax, so the government gains",
+    "Pension funds are not allowed to buy any bond from a renewable project under construction",
+    "Projects under construction cannot issue bonds in India at all"
    ],
    "answer": 0,
-   "explain": "An open offer works like a floor for minority holders: when the market is below the offer price, selling to the buyer pays more. That is why the full amount had to be arranged even though under ₹1,000 crore was used.",
-   "link": "https://docs.google.com/document/d/18ottEYHkcm8BUANf7J50LrM3jAvwUf1vdgUFYrYUOdQ/edit"
+   "explain": "Delays and cost overruns are the riskiest phase. Guaranteeing finished assets keeps NaBFID's expected losses small, so its limited capital can support more bonds.",
+   "link": "https://www.bankingfinance.in/nabfid-identifies-48-infrastructure-projects-for-partial-credit-enhancement-support.html"
+  },
+  {
+   "cat": "infra",
+   "topic": "KfW's share of the Gurugram metro (calculation)",
+   "q": "KfW is lending ₹2,000 crore for Gurugram's ₹10,266 crore Cyber City metro, routed through India's finance ministry. Roughly what share still has to come from elsewhere, and from where mostly?",
+   "options": [
+    "About 50%, mostly from fare revenue during construction",
+    "About 20%, mostly from KfW's later tranches",
+    "About 80%, mostly from central and state government budgets",
+    "About 80%, mostly from private developers' equity"
+   ],
+   "answer": 2,
+   "explain": "₹10,266 crore minus ₹2,000 crore is about ₹8,266 crore, roughly 80%. In this kind of metro the centre and state put in equity and other budget money; the cheap, long KfW loan fills only a slice.",
+   "link": "https://indianinfrastructure.com/news/dea-finance-ministry-and-kfw-sign-loan-agreement-under-millennium-city-centre-cyber-city-metro-rail-project-12906136"
+  },
+  {
+   "cat": "infra",
+   "topic": "Expro's payment mix",
+   "q": "Expro pays Baker Hughes $3.5 billion as $1.7 billion cash, $1.225 billion of new shares, $350 million of preferred shares and a $225 million holdback. Compared with an all-cash carve-out, what does this mix mainly do?",
+   "options": [
+    "Removes all of Baker Hughes's exposure to the business on the day of closing",
+    "Lets Expro borrow less while Baker Hughes keeps an economic stake in what it sold",
+    "Makes the deal cheaper for Expro because shares are free to issue",
+    "Moves all financing risk from Expro to Baker Hughes"
+   ],
+   "answer": 1,
+   "explain": "About $1.6 billion of the price is shares and preferred shares, so Expro needs less new debt and Baker Hughes still gains or loses with the business. The higher termination fee if financing fails keeps funding risk on the buyer.",
+   "link": "https://www.sec.gov/Archives/edgar/data/2126198/000110465926137021/tm2631801d1_8k.htm"
   },
   {
    "cat": "fin",
-   "topic": "Buying the box, not the shares",
-   "q": "Adani's Mauritius company bought 100% of Holderind, which in turn held about 63% of Ambuja and 4.5% of ACC. How should you classify this?",
+   "topic": "Non-recourse: the most the parent can lose (calculation)",
+   "q": "An invented developer builds an ₹800 crore wind farm inside its own SPV, with 75% non-recourse debt. It also owns three other profitable plants. The wind farm fails completely. What is the most the developer can lose?",
    "options": [
-    "An asset deal, because no Indian shares changed hands directly",
-    "A merger of Adani's company with Ambuja",
-    "A share deal one level up; control of Ambuja and ACC changed indirectly, which still triggered India's open offer rules",
-    "A share deal that avoided open offers because the buyer was abroad"
+    "₹800 crore, the full project cost",
+    "₹600 crore, the amount of the loan",
+    "Its other three plants as well, if the bank is not repaid",
+    "₹200 crore, the equity it put in"
+   ],
+   "answer": 3,
+   "explain": "With non-recourse debt the bank can take only what is in the box: the plant, its contracts and the SPV's shares. The parent's exposure is limited to its 25% equity, ₹200 crore.",
+   "link": "https://docs.google.com/document/d/1ZP_dgEUSMcCR0DDae44Yzu0vslg8wiGo70hpioypOzM/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Deemed generation (calculation)",
+   "q": "An invented 50 MW solar plant sells power at ₹3 a unit. Its contract lets the grid be down for 50 sunny hours a year without payment, and pays deemed generation beyond that. This year the grid is down for 130 sunny hours. Roughly how much compensation does the plant receive?",
+   "options": [
+    "About ₹1.2 crore",
+    "About ₹1.95 crore",
+    "About ₹0.75 crore",
+    "About ₹2.4 crore"
+   ],
+   "answer": 0,
+   "explain": "50 MW for an hour is about 50,000 units, worth about ₹1.5 lakh. Only 80 of the 130 hours are paid, so 80 × ₹1.5 lakh is about ₹1.2 crore.",
+   "link": "https://docs.google.com/document/d/1ZP_dgEUSMcCR0DDae44Yzu0vslg8wiGo70hpioypOzM/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Why Rewa's bids came in so low",
+   "q": "Rewa's winning bids of about ₹2.97 a unit came in more than a rupee below the previous record, with no grant. Panels cost about the same as elsewhere. Which explanation fits the deal's design best?",
+   "options": [
+    "The developers were forced to sell at a loss by the state",
+    "Land, grid, late payment, outages and change in law each had a named owner, so lenders offered cheaper, longer loans",
+    "Delhi Metro paid a hidden subsidy on top of the tariff",
+    "Non-recourse debt is always cheaper than corporate debt, whatever the contracts say"
+   ],
+   "answer": 1,
+   "explain": "The park company handled land and the grid, a three-tier payment security covered late payment, and contracts compensated outages and law changes. Lower risk for lenders meant cheaper money, which fed into a lower tariff.",
+   "link": "https://docs.google.com/document/d/1ZP_dgEUSMcCR0DDae44Yzu0vslg8wiGo70hpioypOzM/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Modelling the Rewa tariff (calculation)",
+   "q": "A lender is modelling revenue from a Rewa unit for year 20 of its 25-year PPA. The tariff starts at about ₹2.97 and rises by 5 paise a year for the first 15 years, then stays flat. What tariff should the model use in year 20?",
+   "options": [
+    "About ₹3.30",
+    "About ₹3.92",
+    "About ₹3.72",
+    "About ₹2.97"
    ],
    "answer": 2,
-   "explain": "Buying the parent of the shares is still a share deal: Ambuja and ACC kept their plants, contracts and staff. SEBI's takeover rules look at who controls the company, so an indirect change of control still required open offers.",
-   "link": "https://docs.google.com/document/d/18ottEYHkcm8BUANf7J50LrM3jAvwUf1vdgUFYrYUOdQ/edit"
+   "explain": "Fifteen steps of 5 paise add 75 paise, taking the tariff to about ₹3.72, where it stays. ₹3.30 is the reported levelised tariff, an average in today's money, not a year's actual price.",
+   "link": "https://docs.google.com/document/d/1ZP_dgEUSMcCR0DDae44Yzu0vslg8wiGo70hpioypOzM/edit"
   },
   {
    "cat": "review",
-   "topic": "Interest coverage after more borrowing (new wording)",
-   "q": "An invented airport operator has EBIT of ₹900 crore and interest of ₹300 crore. It borrows 50% more at the same rate for a new terminal, and EBIT does not change (assume the extra interest is expensed). What is interest coverage now?",
+   "topic": "Rate rise and InvIT price (new wording)",
+   "q": "An invented road InvIT pays ₹12 a unit each year and trades at ₹120, a 10% yield. Government bond yields rise by half a point and buyers now want 10.5% from the InvIT. If the payout stays at ₹12, roughly where does the unit price settle?",
    "options": [
-    "3.0 times",
-    "2.0 times",
-    "1.5 times",
-    "4.5 times"
+    "About ₹126",
+    "About ₹119.40",
+    "About ₹108",
+    "About ₹114"
    ],
-   "answer": 1,
-   "explain": "Interest rises to ₹450 crore, so coverage is 900 ÷ 450 = 2.0 times. More debt at the same earnings lowers coverage in direct proportion.",
-   "link": "https://docs.google.com/document/d/1dVL9OqFc0gZxGiz19AqY8NSKBiNO6puEUbXJJRpjPic/edit"
+   "answer": 3,
+   "explain": "Price is payout divided by required yield: ₹12 / 0.105 is about ₹114, a fall of nearly 5%. A higher required yield always means a lower price when the cash stays the same."
   }
  ]
 }
