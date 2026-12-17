@@ -1,210 +1,210 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "week": 2,
  "questions": [
   {
    "cat": "study",
-   "topic": "Receivable days: tolls versus annuities (calculation)",
-   "q": "An invented toll road earns ₹3,650 crore a year, mostly through FASTag, and has ₹50 crore of receivables at year-end. An invented hybrid annuity road earns ₹1,825 crore a year from NHAI and has ₹300 crore of receivables. Roughly how many days of revenue does each have sitting in receivables?",
+   "topic": "Capex during construction",
+   "q": "An invented transmission company spends ₹3,000 crore over three years building a line that earns nothing until it is commissioned. During those three building years, where does that spending mainly show up?",
    "options": [
-    "Toll road about 14 days, annuity road about 6 days",
-    "Both about 30 days, since receivables scale with revenue",
-    "Toll road about 5 days, annuity road about 60 days",
-    "Toll road about 50 days, annuity road about 165 days"
+    "As an expense on the income statement each year, producing three years of large losses",
+    "Nowhere until the line opens, since nothing is recorded before an asset is in use",
+    "On the balance sheet as capital work in progress, and in investing cash outflows, with little on the income statement",
+    "As a reduction in revenue for the first three years after the line opens"
    ],
    "answer": 2,
-   "explain": "Daily revenue is ₹10 crore for the toll road (50/10 = 5 days) and ₹5 crore for the annuity road (300/5 = 60 days). Waiting on a government payer ties up far more cash in working capital than collecting tolls daily.",
+   "explain": "Building a long-lived asset is capex: the cost sits on the balance sheet (as capital work in progress until commissioning) and the cash leaves through investing activities. It reaches the income statement later, through depreciation.",
    "link": "https://dhruvavorkady.com/infradaily/"
   },
   {
    "cat": "study",
-   "topic": "Periodic resurfacing: profit versus cash",
-   "q": "An invented toll operator must resurface its road every five years at about ₹120 crore. It books a provision of ₹24 crore a year as an expense and pays the full ₹120 crore in year five. How do profit and cash compare in years one to four?",
+   "topic": "Profit versus operating cash (calculation)",
+   "q": "Once running, an invented line built for ₹3,600 crore is depreciated straight-line over 36 years. It earns ₹500 crore of charges a year, pays ₹40 crore to run, ₹180 crore of interest, and tax at 25%. Ignoring working capital, what are its net profit and operating cash flow?",
    "options": [
-    "Profit is ₹24 crore lower than cash each year, because the provision is an expense with no cash going out yet",
-    "Profit and cash are the same, because the provision is only a note to the accounts",
-    "Cash is ₹24 crore lower than profit each year, because the money is set aside in a bank account",
-    "Profit is ₹120 crore lower in year one, because the whole obligation is expensed at once"
+    "Profit ₹135 crore, operating cash ₹235 crore",
+    "Profit ₹235 crore, operating cash ₹135 crore",
+    "Profit ₹210 crore, operating cash ₹210 crore",
+    "Profit ₹135 crore, operating cash ₹135 crore"
    ],
    "answer": 0,
-   "explain": "The accrual spreads the cost evenly, so profit carries ₹24 crore a year of non-cash expense. In year five the reverse happens: ₹120 crore leaves while only ₹24 crore hits profit."
+   "explain": "Depreciation is ₹100 crore, so pre-tax profit is 500 − 40 − 100 − 180 = ₹180 crore and profit after 25% tax is ₹135 crore. Adding back the non-cash ₹100 crore of depreciation gives ₹235 crore of operating cash."
   },
   {
    "cat": "study",
-   "topic": "Revenue-based amortisation of a toll right (calculation)",
-   "q": "An invented company buys a 20-year toll right for ₹1,000 crore. It expects ₹5,000 crore of toll revenue over the life, of which ₹150 crore comes in year one. Under the revenue-based method Indian toll companies such as IRB use, what is year-one amortisation, and how does it compare with straight-line?",
+   "topic": "Capex or opex",
+   "q": "A transmission company spends money on four things this year. Which one should be capitalised rather than expensed?",
    "options": [
-    "₹50 crore, the same as straight-line",
-    "₹150 crore, because amortisation equals revenue",
-    "₹75 crore, higher than straight-line because early years carry more risk",
-    "₹30 crore, lower than straight-line's ₹50 crore, so early profit looks higher"
-   ],
-   "answer": 3,
-   "explain": "Revenue-based amortisation charges cost in proportion to revenue: 1,000 × 150/5,000 = ₹30 crore, against 1,000/20 = ₹50 crore straight-line. With traffic growing, the charge rises in later years; cash is unaffected either way."
-  },
-  {
-   "cat": "study",
-   "topic": "Hybrid annuity: revenue before cash",
-   "q": "An invented developer builds a ₹1,000 crore hybrid annuity road in one year. NHAI pays 40% during construction and the rest as annuities over 15 years after completion. Roughly what does the developer show for that construction year?",
-   "options": [
-    "Revenue and cash of about ₹400 crore each",
-    "Construction revenue of about ₹1,000 crore but only about ₹400 crore of cash in; the rest sits as a receivable from NHAI",
-    "No revenue until the road opens, since tolls have not started",
-    "Revenue of about ₹600 crore, the part paid later, since it is the developer's risk"
+    "Clearing vegetation under its lines, which it does every year",
+    "Adding a new 400 kV bay so a substation can connect another solar park",
+    "Repainting towers on its regular five-year cycle",
+    "Salaries of the crews who patrol the lines"
    ],
    "answer": 1,
-   "explain": "The work is booked as revenue as it is done, while NHAI's unpaid 60% becomes a financial asset to be collected through annuities. That is why annuity-heavy companies can show strong profit with weak operating cash flow."
+   "explain": "Capex creates or extends an asset's capacity or life beyond the current period; the new bay lets the substation do something it could not before. The other three keep existing assets running as they are, so they are operating costs."
   },
   {
    "cat": "study",
-   "topic": "Negative working capital as a source of cash (calculation)",
-   "q": "An invented toll company collects tolls almost daily but pays its contractors 60 days after work is done. Its yearly operating costs are ₹365 crore. If costs rise 20% and payment terms stay the same, roughly how much cash does the change in payables release this year?",
+   "topic": "Accruals: billed but not yet paid (calculation)",
+   "q": "An invented line starts earning ₹720 crore a year on 1 April, billed in equal monthly amounts, and its customers always pay two months after the bill. For its first full year, roughly how do revenue and cash collected compare?",
    "options": [
-    "None, because payables are not cash",
-    "About ₹73 crore, the full rise in costs",
-    "About ₹12 crore, as payables grow from about ₹60 crore to about ₹72 crore",
-    "About ₹60 crore, the whole payables balance"
+    "Both about ₹720 crore, since the contract fixes the charge",
+    "Revenue about ₹600 crore, cash about ₹720 crore",
+    "Revenue about ₹840 crore, cash about ₹720 crore",
+    "Revenue about ₹720 crore, cash about ₹600 crore"
+   ],
+   "answer": 3,
+   "explain": "Revenue is recognised as the service is delivered, so all ₹720 crore counts. February's and March's bills (₹60 crore each) are still unpaid at year-end, so about ₹120 crore sits in receivables and only about ₹600 crore arrives as cash."
+  },
+  {
+   "cat": "study",
+   "topic": "Mobilisation advance",
+   "q": "In March, NHAI pays an invented road contractor a ₹100 crore mobilisation advance on a new contract. No work has started by 31 March. What does the contractor report for that year?",
+   "options": [
+    "₹100 crore of revenue, since the cash has been received",
+    "₹100 crore of revenue and a matching ₹100 crore receivable",
+    "Cash up ₹100 crore and a ₹100 crore liability for the advance, with no revenue yet",
+    "No entry at all until work begins"
    ],
    "answer": 2,
-   "explain": "Payables equal 60 days of costs: ₹1 crore a day × 60 = ₹60 crore, rising to ₹1.2 crore × 60 = ₹72 crore. A business that is paid before it pays gains cash from working capital as it grows."
+   "explain": "Cash received before the work is done is owed back as work, so it is a liability (an advance from the customer), not revenue. This is working capital that helps the contractor: cash arrives before costs are incurred."
   },
   {
    "cat": "study",
-   "topic": "Same road, different amortisation (calculation)",
-   "q": "Two invented toll roads each make EBITDA of ₹150 crore and cost ₹900 crore. Road A was bought with 15 years of concession left; Road B was built with 30 years. Both amortise straight-line over the remaining concession. Ignoring interest and tax, what differs?",
+   "topic": "Interest during construction",
+   "q": "An invented developer borrowed heavily to build a transmission line over three years, yet its income statement showed almost no interest cost during that time. Once the line opened, its depreciation was higher than the construction contract price alone would suggest. What explains both?",
    "options": [
-    "Road A has more cash each year because its amortisation is larger",
-    "Road B has higher cash because it lasts longer each year",
-    "Both profit and cash are the same, because they cost the same",
-    "Road A's profit is ₹90 crore against Road B's ₹120 crore, while yearly cash is ₹150 crore for both"
-   ],
-   "answer": 3,
-   "explain": "Amortisation is ₹60 crore for A (900/15) and ₹30 crore for B (900/30), so profit differs by ₹30 crore. Amortisation is non-cash, so yearly cash is the same; the real difference is how many years that cash lasts."
-  },
-  {
-   "cat": "infra",
-   "topic": "MTNL Borivali land (calculation)",
-   "q": "Maharashtra agreed to pay ₹3,204 crore for MTNL's Borivali land and has paid ₹2,135 crore. Roughly what share is paid, and what made this sale quicker than a typical land monetisation?",
-   "options": [
-    "About half, because the state needs a loan to pay the rest",
-    "About two-thirds, with about ₹1,070 crore still due; selling to another government meant no auction was needed",
-    "About 90%, because the land was already in use by the state",
-    "About a third, because the payment is linked to construction milestones"
-   ],
-   "answer": 1,
-   "explain": "2,135/3,204 is about 67%, leaving roughly ₹1,069 crore. The National Land Monetisation Corporation arranged a government-to-government sale, which skips a public auction.",
-   "link": "https://indianinfrastructure.com/news/finance-ministry-gets-rs-2135-billion-from-maharashtra-government-as-first-payment-for-mtnls-borivali-land-12910698"
-  },
-  {
-   "cat": "infra",
-   "topic": "Battery cost per MWh (calculation)",
-   "q": "KSEB approved 250 MW / 500 MWh of batteries at 50 substations for about ₹771 crore, while Coal India's order to Pace Digitek is 187.5 MW / 750 MWh for about ₹1,074 crore including 15 years of maintenance. Roughly how do the costs per MWh of storage compare?",
-   "options": [
-    "KSEB about ₹1.5 crore per MWh against Coal India's about ₹1.4 crore; small units spread over 50 sites lose some scale",
-    "KSEB about ₹3.1 crore per MWh, more than double Coal India's",
-    "Both about ₹1 crore per MWh",
-    "KSEB is cheaper, at about ₹0.6 crore per MWh"
+    "Interest during construction was added to the asset's cost, so it is expensed later through depreciation",
+    "The lenders waived interest until the line opened",
+    "Interest was paid out of equity, so it bypassed the income statement",
+    "Depreciation is always set higher than cost to build a buffer for repairs"
    ],
    "answer": 0,
-   "explain": "771/500 ≈ ₹1.54 crore per MWh and 1,074/750 ≈ ₹1.43 crore per MWh. One large site usually costs less per unit than many small ones, though KSEB's siting also eases local congestion.",
-   "link": "https://indianinfrastructure.com/news/kseb-approves-rs-771-billion-bess-project-across-50-substations-12910723"
+   "explain": "Interest on money borrowed to build a qualifying asset is capitalised into its cost. It reaches the income statement only gradually, through depreciation over the asset's life, which is one more reason profit and cash diverge in building years."
   },
   {
    "cat": "infra",
-   "topic": "Buying the manager, not the assets",
-   "q": "HRTG is buying EIG, which manages about $29 billion in energy and infrastructure, for a reported $1 billion to $1.5 billion. Why is the price so much smaller than the assets, and why does the CEO's five-year commitment matter?",
+   "topic": "Toll-cum-annuity: what lenders lend against",
+   "q": "Under the road ministry's new toll-cum-annuity model, a developer earns both tolls and fixed quarterly annuities from the government after opening. When lenders decide how much to lend, how are they likely to treat the two income streams?",
    "options": [
-    "Because EIG's funds are losing money; the commitment is to wind them down",
-    "Because the price is only a deposit; the rest is paid when the assets are sold",
-    "HRTG buys the fees and profit share earned on investors' money, not the assets themselves, and those fees depend on the team staying and raising new funds",
-    "Because energy assets trade at a discount to book value; the commitment is a legal requirement"
-   ],
-   "answer": 2,
-   "explain": "An asset manager owns a stream of management fees and carry, not the $29 billion, which belongs to its fund investors. Keeping the people who raise and run the funds protects that fee stream.",
-   "link": "https://www.energyconnects.com/news/utilities/2026/december/hrtg-acquires-29-billion-energy-infrastructure-investor-eig/"
-  },
-  {
-   "cat": "infra",
-   "topic": "Cloudflare's contract and capex (calculation)",
-   "q": "Cloudflare signed a seven-year contract worth over $8.6 billion and plans about $2.3 billion of capex, paid from cash. Roughly how many years of contract revenue does the capex equal, and why does the contract matter for funding it?",
-   "options": [
-    "About seven years; the contract barely covers the build",
-    "About half a year; the capex is trivial",
-    "About four years; it will need new debt",
-    "About two years; contracted revenue makes the spend far less speculative than building on hope"
-   ],
-   "answer": 3,
-   "explain": "$8.6 billion over seven years is about $1.2 billion a year, so $2.3 billion is roughly two years of revenue. A long contract with a committed buyer is what makes large capex easier to justify, whether funded by cash or debt.",
-   "link": "https://journalarta.com/en/2026/12/15/cloudflare-net-signs-8-6-billion-ai-infrastructure/"
-  },
-  {
-   "cat": "fin",
-   "topic": "Sizing debt from cash (calculation)",
-   "q": "An invented wind farm has about ₹72 crore a year of cash available for debt service. The bank wants a DSCR of 1.2. What is the most the farm can pay the bank each year, and what happens if the bank asks for 1.44 instead?",
-   "options": [
-    "₹86 crore, falling to ₹72 crore",
-    "₹60 crore, falling to ₹50 crore, so the loan shrinks and the owners put in more",
-    "₹72 crore in both cases, because DSCR does not change the payment",
-    "₹60 crore, rising to ₹72 crore, because a higher ratio means a bigger loan"
+    "Equally, since both are paid by road users in the end",
+    "Lend mainly against the annuity, which does not depend on traffic, and treat toll income more cautiously",
+    "Lend mainly against tolls, since they grow with traffic over time",
+    "Ignore both and lend only against the viability gap funding grant"
    ],
    "answer": 1,
-   "explain": "Maximum debt service is cash divided by the cushion: 72/1.2 = 60 and 72/1.44 = 50. A bigger cushion means a smaller payment, so a smaller loan and more equity.",
-   "link": "https://docs.google.com/document/d/1O8N802KMI3WXtSVJ8QvX1tSbKh_rP-DZYCckIwdVD8E/edit"
+   "explain": "The annuity comes from the government budget whatever the traffic, so it is the certain part of the income and supports debt most comfortably; tolls carry traffic risk and get a bigger cushion. That is why Indian Infrastructure calls it risk-free annuity support.",
+   "link": "https://indianinfrastructure.com/news/morth-finalises-bot-toll-cum-annuity-model-with-additional-25-per-cent-risk-free-annuity-support-12913300"
   },
   {
-   "cat": "fin",
-   "topic": "Sculpting (calculation)",
-   "q": "An invented toll road has cash of ₹50 crore a year in years 1 to 5, ₹75 crore in years 6 to 10 and ₹100 crore in years 11 to 15. The bank wants a DSCR of 1.25 every year. Which is right?",
+   "cat": "infra",
+   "topic": "Toll-cum-annuity: funding the build (calculation)",
+   "q": "An invented toll-cum-annuity road costs ₹2,000 crore. It gets the maximum 40% viability gap funding and the maximum annuity support of 25% of project cost. How much must the developer raise from its own equity and loans to finish construction?",
    "options": [
-    "Equal payments of ₹60 crore work, since the average DSCR is above 1.25",
-    "Sculpted payments are ₹62.5, ₹94 and ₹125 crore",
-    "Sculpting gives the same payment every year, just a longer tenor",
-    "Sculpted payments are ₹40, ₹60 and ₹80 crore; equal payments of ₹60 crore would give a DSCR of about 0.83 in years 1 to 5"
+    "₹700 crore, since grants and annuities cover 65% of the cost",
+    "₹500 crore, since annuities are paid in advance",
+    "₹2,000 crore, since the government pays nothing until opening",
+    "₹1,200 crore, since only the viability gap funding arrives during construction"
    ],
    "answer": 3,
-   "explain": "Sculpted payment = cash/1.25, so 40, 60 and 80. An equal ₹60 crore payment fails the early years (50/60 ≈ 0.83), which is why lenders shape payments to the cash.",
-   "link": "https://docs.google.com/document/d/1O8N802KMI3WXtSVJ8QvX1tSbKh_rP-DZYCckIwdVD8E/edit"
+   "explain": "Viability gap funding is a grant paid during construction, covering ₹800 crore. The annuities are paid only after the road opens, so they help repay the loans but do not reduce what must be raised to build it: ₹2,000 − ₹800 = ₹1,200 crore.",
+   "link": "https://indianinfrastructure.com/news/morth-finalises-bot-toll-cum-annuity-model-with-additional-25-per-cent-risk-free-annuity-support-12913300"
   },
   {
-   "cat": "fin",
-   "topic": "Mundra: what would have protected the cushion",
-   "q": "At Tata Power's Mundra plant, the tariff was mostly fixed while imported Indonesian coal became more expensive, and the Supreme Court held that Indonesia's rule change was not a 'change in law' under the contract. Which contract feature would most directly have protected the DSCR?",
+   "cat": "infra",
+   "topic": "H.G. Infra: who bears the overrun",
+   "q": "H.G. Infra won the Bikaner V transmission line under tariff-based competitive bidding at ₹747 crore a year. Suppose it ends up costing 15% more to build than planned. What happens?",
    "options": [
-    "A fuel cost pass-through, so higher coal costs raise the tariff",
-    "A longer loan tenor with the same tariff",
-    "A larger debt service reserve account",
-    "A higher DSCR target at financial close"
+    "The ₹747 crore charge stays the same, so H.G. Infra's equity return falls",
+    "The regulator raises the yearly charge to keep its return at the set level",
+    "The extra cost is passed to the power plants in the Bikaner zone",
+    "The contract is rebid at the higher cost"
    ],
    "answer": 0,
-   "explain": "The squeeze came from a cost that moved while the price could not. A pass-through ties cash to fuel costs; reserves, tenor and a bigger starting cushion only delay or soften the shortfall.",
-   "link": "https://docs.google.com/document/d/1O8N802KMI3WXtSVJ8QvX1tSbKh_rP-DZYCckIwdVD8E/edit"
+   "explain": "Under competitive bidding the winner locks in the yearly charge and bears cost overruns. Under the cost-based route, as with POWERGRID's Leh line, an approved cost is recovered with a set return, so the risk sits with the users instead.",
+   "link": "https://indianinfrastructure.com/news/hg-infra-bags-bikaner-v-part-d-transmission-project-in-rajasthan-under-tbcb-12914928"
+  },
+  {
+   "cat": "infra",
+   "topic": "RWE's lease refund",
+   "q": "The US Interior Department agreed to pay RWE $1.22 billion to give up three offshore wind leases, including the return of the $1.1 billion RWE paid for one lease in 2022. Why does this differ from how a dead project usually ends for a developer?",
+   "options": [
+    "Developers usually get a refund plus interest, so RWE accepted less",
+    "Lease payments are normally refunded by the states, not the federal government",
+    "A lease fee is normally a sunk cost lost when the project dies; here most of it is being returned",
+    "Developers normally sell abandoned leases to rivals at a profit"
+   ],
+   "answer": 2,
+   "explain": "Development rights are usually written off when a project is cancelled. Here the government is buying them back to make the developer walk away, and the states suing argue the fund used is meant only for court judgments and settlements.",
+   "link": "https://www.offshorewind.biz/2026/12/15/nine-states-sue-trump-administration-over-rwe-offshore-wind-lease-buyouts"
   },
   {
    "cat": "fin",
-   "topic": "Lock-up test (calculation)",
-   "q": "An invented solar SPV has a lock-up at a DSCR of 1.1. This year it has ₹55 crore of cash available and owes the bank ₹52 crore. What happens?",
+   "topic": "Lock-up gate (calculation)",
+   "q": "An invented solar plant owes its bank ₹45 crore a year and has a lock-up gate at a DSCR of 1.1. This year it earns ₹58 crore, spends ₹6 crore to run, its debt service reserve is already full, and ₹1 crore goes to the maintenance reserve. What do the owners receive?",
    "options": [
-    "It defaults, because DSCR is below 1.1",
-    "It pays the bank and pays the remaining ₹3 crore as dividends",
-    "The bank is paid in full, but the ₹3 crore stays inside the SPV and no dividends go out",
-    "The bank takes over the plant immediately"
+    "Nothing, because the cushion is below 1.2",
+    "₹13 crore, everything after the bank is paid",
+    "₹7 crore, because the maintenance reserve comes after the owners",
+    "₹6 crore, because the cushion of about 1.16 clears the gate"
+   ],
+   "answer": 3,
+   "explain": "Cash before debt service is 58 − 6 = ₹52 crore, and 52 ÷ 45 ≈ 1.16, above the 1.1 gate. After the bank (₹45 crore) and the maintenance reserve (₹1 crore), ₹6 crore flows to the owners.",
+   "link": "https://docs.google.com/document/d/1NsvgaGC0GJhOk30JEHpQ5ZuIgOVHiJ6cLF4-5UJrEpw/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Refilling the reserve (calculation)",
+   "q": "Last year an invented plant fell ₹4 crore short of its ₹45 crore debt service and drew that from its reserve account. This year it has ₹54 crore after running costs, puts ₹1 crore into its maintenance reserve, and its lock-up gate is a DSCR of 1.1. What do the owners receive?",
+   "options": [
+    "₹8 crore, since the reserve refill can wait",
+    "₹4 crore, after the bank is paid and the reserve is refilled",
+    "Nothing, because a reserve draw always locks up cash for a full year",
+    "₹9 crore, since the maintenance reserve is optional"
+   ],
+   "answer": 1,
+   "explain": "The waterfall pays the bank ₹45 crore, then refills the reserve by ₹4 crore, then ₹1 crore to maintenance: 54 − 45 − 4 − 1 = ₹4 crore. The cushion of 54 ÷ 45 = 1.2 clears the gate, so that ₹4 crore goes to the owners.",
+   "link": "https://docs.google.com/document/d/1NsvgaGC0GJhOk30JEHpQ5ZuIgOVHiJ6cLF4-5UJrEpw/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "The depreciation trap",
+   "q": "A solar plant company owned by an InvIT has plenty of cash but shows an accounting loss because of heavy early depreciation. How can that cash still reach the trust?",
+   "options": [
+    "As interest and repayment on a loan the trust has made to the plant company",
+    "As a dividend, since dividends are paid from cash, not profit",
+    "It cannot leave until the company turns an accounting profit",
+    "By the plant company buying units of the trust"
+   ],
+   "answer": 0,
+   "explain": "In India a company can pay dividends only out of profits, so a book loss blocks them even when cash is plentiful. Interest and loan repayments are not blocked in the same way, which is why trusts often fund their plants partly with loans.",
+   "link": "https://docs.google.com/document/d/1NsvgaGC0GJhOk30JEHpQ5ZuIgOVHiJ6cLF4-5UJrEpw/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Minimum InvIT payout (calculation)",
+   "q": "An invented InvIT's plants send up ₹120 crore in a year. The trust spends ₹3 crore on its own costs and ₹9 crore on interest on its own loan. It has 12 crore units. What is the minimum it must pay out per unit?",
+   "options": [
+    "₹10.00, the full ₹120 crore spread across the units",
+    "₹9.00, the full net distributable cash flow",
+    "₹8.10, which is 90% of the ₹108 crore left after costs and interest",
+    "₹7.29, which is 90% of 90% of the cash sent up"
    ],
    "answer": 2,
-   "explain": "DSCR = 55/52 ≈ 1.06: above 1, so the bank is paid, but below the 1.1 lock-up, so the owners cannot take cash out. Default only becomes the issue below 1.",
-   "link": "https://docs.google.com/document/d/1O8N802KMI3WXtSVJ8QvX1tSbKh_rP-DZYCckIwdVD8E/edit"
+   "explain": "Net distributable cash flow is 120 − 3 − 9 = ₹108 crore, and at least 90% of it, ₹97.2 crore, must go out. Spread over 12 crore units, that is about ₹8.10 a unit.",
+   "link": "https://docs.google.com/document/d/1NsvgaGC0GJhOk30JEHpQ5ZuIgOVHiJ6cLF4-5UJrEpw/edit"
   },
   {
    "cat": "review",
-   "topic": "Free cash flow with growth capex (new wording)",
-   "q": "An invented transmission company reports net profit of ₹90 crore after ₹50 crore of depreciation. It spends ₹30 crore replacing worn equipment and ₹180 crore on a new line. Ignoring working capital, what is its free cash flow?",
+   "topic": "Leverage and equity value (new wording)",
+   "q": "An invented port company is bought for equity of ₹3,000 crore at an enterprise value of ₹10,000 crore. A year later its enterprise value falls 10%, and its net debt is unchanged. Roughly how much does the equity value fall?",
    "options": [
-    "₹110 crore",
-    "Minus ₹70 crore",
-    "Minus ₹120 crore",
-    "₹140 crore"
+    "About 10%, the same as the business",
+    "About 33%, because the whole ₹1,000 crore fall comes out of a ₹3,000 crore slice",
+    "About 70%, the share of the business funded by debt",
+    "About 3%, because debt absorbs most of the loss"
    ],
    "answer": 1,
-   "explain": "Add back depreciation and subtract all capex: 90 + 50 − 30 − 180 = −70. Growth capex is still cash out, so a profitable company building new assets can have negative free cash flow."
+   "explain": "Net debt is ₹7,000 crore and stays fixed, so equity drops from ₹3,000 crore to ₹2,000 crore, a fall of about one-third. Leverage magnifies moves in enterprise value, in both directions, for the equity holders."
   }
  ]
 }
