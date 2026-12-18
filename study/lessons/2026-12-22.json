@@ -1,0 +1,88 @@
+{
+ "week": 3,
+ "kind": "Excel drill",
+ "title": "Excel drill: a debt schedule with interest and repayments",
+ "titleHtml": "Excel drill: a <i>debt</i> schedule",
+ "lead": "Build a two-tranche debt schedule from a blank sheet. It's the engine that feeds interest to the income statement and debt to the balance sheet.",
+ "duration": "1 hour · Excel open",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–5",
+     "text": "Paste the inputs into a sheet named <strong>Inputs</strong>."
+    },
+    {
+     "min": "5–35",
+     "text": "For each tranche, build rows for opening balance, drawdown, repayment, closing balance and interest, across Y1 to Y5. Closing = opening + drawdown − repayment. Next year's opening = this year's closing. Repayments should never take the balance below zero: use <code>MIN(scheduled repayment, opening + drawdown)</code>."
+    },
+    {
+     "min": "35–50",
+     "text": "Add a total row for interest and closing debt. These are what the income statement and balance sheet will pick up."
+    },
+    {
+     "min": "50–60",
+     "text": "Check your answers. If you have time, add a switch for interest on average balance, and watch Excel warn about a circular reference."
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "text": "Input,Value\nInterest rate (on opening balance plus same-year drawdowns),9%\nTranche A: opening balance at start of Y1,1000\nTranche A: repayment per year from Y1,100\nTranche B: drawdown on first day of Y2,400\nTranche B: repayment per year from Y3,50\nYears to model,Y1 to Y5"
+  },
+  {
+   "type": "mcq",
+   "q": "What is total interest in Y2?",
+   "options": [
+    "81",
+    "90",
+    "117",
+    "126"
+   ],
+   "answer": 2,
+   "explain": "Tranche A opens Y2 at 900, so interest is 9% × 900 = 81. Tranche B is drawn on day one of Y2, so 9% × 400 = 36. Total 117."
+  },
+  {
+   "type": "mcq",
+   "q": "Tranche B has 400 outstanding and repays 50 a year from Y3. In which year is it fully repaid?",
+   "options": [
+    "Y9",
+    "Y10",
+    "Y11",
+    "Y12"
+   ],
+   "answer": 1,
+   "explain": "Eight repayments of 50, in Y3 to Y10."
+  },
+  {
+   "type": "reveal",
+   "summary": "Check all your answers",
+   "items": [
+    "Tranche A closing balance Y1 to Y5: 900, 800, 700, 600, 500. Interest: 90, 81, 72, 63, 54.",
+    "Tranche B closing balance Y1 to Y5: 0, 400, 350, 300, 250. Interest: 0, 36, 36, 31.5, 27.",
+    "Total interest Y1 to Y5: 90, 117, 108, 94.5, 81. Total closing debt: 900, 1,200, 1,050, 900, 750."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W03_debt_schedule.xlsx.",
+    "Optional: paste a screenshot in the study thread for a formula check."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "Debt Schedule",
+   "by": "Financial Edge Training",
+   "url": "https://www.fe.training/free-resources/financial-modeling/debt-schedule/",
+   "why": "How deal models stack tranches by seniority and sweep spare cash into repayments. Useful again in Week 10 (LBOs)."
+  }
+ ]
+}

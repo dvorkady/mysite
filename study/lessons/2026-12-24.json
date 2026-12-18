@@ -1,0 +1,99 @@
+{
+ "week": 3,
+ "kind": "Concept and quiz",
+ "title": "Why models fail to balance, then a quiz",
+ "titleHtml": "Why models fail to <i>balance</i>, then a quiz",
+ "lead": "Every modeller's balance sheet goes out of balance. The skill is finding the cause in minutes, from the pattern of the gap, instead of hunting cell by cell.",
+ "duration": "1 hour · 20 minutes of it is a quiz with Claude",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–20",
+     "text": "Read <a href=\"https://corporatefinanceinstitute.com/resources/financial-modeling/common-causes-imbalanced-3-statement-models\">10 Common Causes of Imbalance in 3-Statement Models</a> (CFI)."
+    },
+    {
+     "min": "20–25",
+     "text": "Do the three diagnosis questions below."
+    },
+    {
+     "min": "25–45",
+     "text": "Quiz. Post \"quiz\" in the study thread. Claude asks 12 questions on Monday to Wednesday, one at a time. No notes."
+    },
+    {
+     "min": "45–60",
+     "text": "Rework every miss and add it to your weak-spots list."
+    }
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Read the gap before you hunt"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Same gap every year:</strong> usually an opening balance or a one-off item in the first forecast year.",
+    "<strong>Gap that grows by the same amount each year:</strong> a recurring item hits the balance sheet but not the cash flow statement, or the other way round.",
+    "<strong>Gap equal to twice an item:</strong> a wrong sign. The item was added where it should be subtracted.",
+    "<strong>Never plug.</strong> A hard-coded balancing figure hides the error and every future one."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Your balance sheet is off by exactly 40 in every forecast year, and depreciation on new capex was 40 in the first forecast year. Where do you look first?",
+   "options": [
+    "The tax rate",
+    "The first forecast year's links, especially depreciation added back on the cash flow statement",
+    "The dividend policy",
+    "The font colours"
+   ],
+   "answer": 1,
+   "explain": "A constant gap points to the first forecast year. Depreciation of 40 matching the gap suggests it reduced fixed assets but wasn't added back in operating cash flow (or the reverse)."
+  },
+  {
+   "type": "mcq",
+   "q": "The gap is 20 in Year 1, 40 in Year 2, 60 in Year 3. Receivables rise by 20 each year. Most likely cause?",
+   "options": [
+    "The change in receivables is missing from the cash flow statement",
+    "Interest is circular",
+    "The opening cash balance is wrong",
+    "Equity is double counted"
+   ],
+   "answer": 0,
+   "explain": "A gap that grows by the same amount each year means a recurring flow is missing from one statement. Receivables rising by 20 a year, with no matching cash flow line, fits exactly."
+  },
+  {
+   "type": "mcq",
+   "q": "The gap is 300, and you see capex of 150 added to cash flow instead of subtracted. Is that the whole explanation?",
+   "options": [
+    "Yes: a sign error on 150 creates a gap of 300",
+    "No: a sign error on 150 creates a gap of 150",
+    "No: sign errors don't affect the balance sheet"
+   ],
+   "answer": 0,
+   "explain": "Adding 150 instead of subtracting it moves cash by 300 relative to where it should be. Twice the item is the signature of a sign error."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Quiz score out of 12.",
+    "Weak-spots list updated."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "Build an Error Free Model",
+   "by": "Financial Edge Training",
+   "url": "https://www.fe.training/free-resources/financial-modeling/build-an-error-free-model/",
+   "why": "Habits that stop errors getting in at all: one formula per row, checks built in from the start."
+  }
+ ]
+}

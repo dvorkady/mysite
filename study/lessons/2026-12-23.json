@@ -1,0 +1,106 @@
+{
+ "week": 3,
+ "kind": "Indian case",
+ "title": "Indus Towers: contracted revenue on a heavy asset base",
+ "titleHtml": "Indus Towers: contracted revenue on a <i>heavy</i> asset base",
+ "lead": "A tower costs the same whether one telecom operator rents it or three. Today you see how Indus Towers turns that fixed asset into contracted revenue, and what its balance sheet says about the risks.",
+ "duration": "1 hour · reports open in a second tab",
+ "blocks": [
+  {
+   "type": "box",
+   "items": [
+    "<strong>Sources:</strong> <a href=\"https://www.industowers.com/wp-content/uploads/2026/07/Indus-IR-fq-2026.pdf\">Indus Towers Annual Report 2025-26</a> and the <a href=\"https://nsearchives.nseindia.com/corporate/BHARTIINFRATEL_30042026221506_SEQuarterlyReport30042026.pdf\">Q4 FY26 quarterly report</a> (both listed on the company's <a href=\"https://www.industowers.com/investor/result/\">results page</a>).",
+    "<strong>Scale, FY26 (Apr 2025 to Mar 2026), consolidated:</strong> revenue ₹32,493 crore, EBITDA ₹17,976 crore, profit after tax ₹7,145 crore, capex ₹8,817 crore. At 31 March 2026: 2,64,514 towers and 4,28,014 co-locations, with an average sharing factor of 1.62 in Q4."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Quarterly report, opening pages: towers, co-locations and sharing factor. Note how the company defines each."
+    },
+    {
+     "min": "15–35",
+     "text": "Annual report: how revenue is contracted (master service agreements with telecom operators), and who the main customers are. Search for \"master service\" and \"customer\"."
+    },
+    {
+     "min": "35–50",
+     "text": "Balance sheet: trade receivables, lease liabilities and net debt. The Q4 report gives net debt both with and without lease liabilities."
+    },
+    {
+     "min": "50–60",
+     "text": "Answer the questions and write three observations."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "A tower has one tenant. A second operator adds its equipment to the same tower. What happens to the tower's economics?",
+   "options": [
+    "Revenue roughly doubles and costs rise a little, so the margin and return on the tower jump",
+    "Revenue and costs both double, so the return is unchanged",
+    "Revenue rises but the tower must be rebuilt",
+    "Nothing, since the asset is already depreciated"
+   ],
+   "answer": 0,
+   "explain": "The steel, land lease and power set-up are mostly fixed. A second tenant adds rent with only modest extra cost. That's why the sharing factor (tenants per tower) is the key number for a tower company."
+  },
+  {
+   "type": "mcq",
+   "q": "At 31 March 2026, Indus reported net debt of ₹15,274 crore including lease liabilities, and net cash of ₹4,932 crore excluding them. What explains the swing?",
+   "options": [
+    "A data error",
+    "Lease liabilities of about ₹20,200 crore, mainly for the land and rooftops its towers stand on",
+    "A large bond issue after year-end",
+    "Unpaid dividends"
+   ],
+   "answer": 1,
+   "explain": "Under Ind AS 116, long-term site leases sit on the balance sheet as lease liabilities (₹17,529 crore non-current plus ₹2,677 crore current). Whether you count them as debt changes the leverage story completely, so always check which definition a ratio uses."
+  },
+  {
+   "type": "h",
+   "text": "Answer as you read"
+  },
+  {
+   "type": "open",
+   "q": "Who are Indus's main customers, and what share of revenue comes from the largest? What happens to the business if one of them gets into trouble?",
+   "answer": [
+    "Find the customer concentration disclosure in the annual report. A tower company's contracts are only as good as its tenants' ability to pay: watch trade receivables and any provisions against a weak customer. Bring the figures to Friday's review."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Revenue is contracted for years ahead. Why, then, does Indus keep spending heavily on capex (₹8,817 crore in FY26)?",
+   "answer": [
+    "New towers and new tenancies need new steel, sites and equipment. Operators rolling out 5G and filling coverage gaps keep asking for sites. Contracted revenue makes growth capex easier to finance, but it doesn't remove the need for it."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Three observations in your learning log, each one sentence, each tied to a page number."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Report",
+   "title": "Indus Towers Q2 FY27 quarterly report",
+   "by": "Indus Towers",
+   "url": "https://www.industowers.com/wp-content/uploads/2026/10/Quarterly-Report_Q2FY27-1.pdf",
+   "why": "The latest quarter (to September 2026), to see how the numbers have moved since FY26."
+  },
+  {
+   "kind": "Transcript",
+   "title": "Q2 FY27 earnings call transcript",
+   "by": "Indus Towers",
+   "url": "https://www.industowers.com/wp-content/uploads/2026/10/Earnings-Call-Transcript_Q2-FY27-1.pdf",
+   "why": "Management answering analysts on tenancies, collections and capex. Good for hearing how investors question a tower company."
+  }
+ ]
+}

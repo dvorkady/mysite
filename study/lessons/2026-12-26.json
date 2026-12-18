@@ -1,0 +1,61 @@
+{
+ "week": 3,
+ "kind": "Saturday build",
+ "title": "Finish the three-statement model so it balances",
+ "titleHtml": "Build: a three-statement model that <i>balances</i>",
+ "lead": "Join last week's Power Grid income statement forecast to a balance sheet and cash flow statement, with Tuesday's debt schedule in the middle. The goal is a balance check of zero in every year, with no plug.",
+ "duration": "2.5 hours · build it yourself, audit afterwards",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Steps"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "text": "Add a balance sheet for FY26 (actual, from the <a href=\"https://www.powergrid.in/en/annual-reports\">annual report</a>) and FY27 to FY31 (forecast): cash, receivables, net fixed assets, other assets; debt, payables, other liabilities; equity."
+    },
+    {
+     "text": "Add a debt schedule for Power Grid: opening debt, new borrowing, repayments, closing debt, interest on opening balance. Feed interest to the income statement."
+    },
+    {
+     "text": "Build the cash flow statement from the income statement and the changes in the balance sheet. Dividends as a share of net income."
+    },
+    {
+     "text": "Link cash on the balance sheet to closing cash from the cash flow statement. Never type it."
+    },
+    {
+     "text": "Add a balance check row: total assets − total liabilities and equity. Format it red if it isn't zero."
+    },
+    {
+     "text": "If it doesn't balance, use Thursday's method: read the pattern of the gap first."
+    },
+    {
+     "text": "Post the file in the study thread. Claude audits it."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Your model balances, but forecast cash goes negative in FY29. What is the right fix?",
+   "options": [
+    "Type a positive cash number",
+    "Add a borrowing line, or a revolver, so the model raises debt when cash falls below a minimum",
+    "Delete FY29",
+    "Raise the dividend"
+   ],
+   "answer": 1,
+   "explain": "Negative cash means the company needs funding. A real model borrows to cover the shortfall, which then adds interest. Power Grid in practice funds much of its capex with debt."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W03_powergrid_3statement.xlsx.",
+    "Balance check is zero in every year, with no plug.",
+    "Sent to Claude for audit."
+   ]
+  }
+ ],
+ "later": []
+}

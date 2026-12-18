@@ -1,0 +1,111 @@
+{
+ "week": 3,
+ "kind": "Concept",
+ "title": "Linking the statements through debt, interest, tax and cash",
+ "titleHtml": "Linking the statements through <i>debt</i> and cash",
+ "lead": "This week turns your separate schedules into one model where every number has a single home. Today you trace debt, interest and tax through all three statements and see why cash must come out as a result, never typed in as a plug.",
+ "duration": "1 hour · first 15 minutes are the critique of last week's essay",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Essay critique. Paste your Week 2 essay in the study thread. Claude critiques the argument only. Fix it and publish."
+    },
+    {
+     "min": "15–25",
+     "text": "Recap video below: the same links you learned in Week 1, now with debt in the picture."
+    },
+    {
+     "min": "25–60",
+     "text": "Roll the Week 1 company forward one more year, by hand, then answer the questions."
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "CE9HnV3b_jY",
+   "title": "The 3 Financial Statements Explained: How They Connect",
+   "channel": "Ryan O'Connell, CFA, FRM",
+   "note": "recap from Week 1"
+  },
+  {
+   "type": "h",
+   "text": "Where debt, interest and tax go"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Interest</strong> is an expense on the income statement. It comes from the debt schedule: rate × balance.",
+    "<strong>Tax</strong> is charged on profit after interest, so more debt means lower tax. This is the interest tax shield.",
+    "<strong>Borrowing and repayments</strong> are financing cash flows. They change the debt balance on the balance sheet, not profit.",
+    "<strong>Cash</strong> on the balance sheet is the closing cash from the cash flow statement. If you type it in, the model can't tell you it's wrong."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Worked example: Year 2 of the Week 1 company (₹ crore, made-up numbers)"
+  },
+  {
+   "type": "box",
+   "items": [
+    "<strong>Opening balance sheet (end of Year 1):</strong> cash 150, receivables 250, net fixed assets 5,400, debt 3,300, equity 2,500.",
+    "<strong>Year 2:</strong> revenue 1,145; operating costs 170; depreciation 330; interest 5% on opening debt; tax 25%. Receivables rise to 270. Capex 400. The company repays 200 of debt, borrows nothing new, and pays a dividend of 100."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Build the three statements for Year 2. What are net income, closing cash and closing debt? Does it balance?",
+   "answer": [
+    "Interest = 5% × 3,300 = 165. EBITDA 975, EBIT 645, profit before tax 480, tax 120, <strong>net income 360</strong>.",
+    "Operating cash flow 360 + 330 − 20 = 670. Investing −400. Financing −200 − 100 = −300. Change in cash −30, so <strong>closing cash 120</strong>.",
+    "Closing debt 3,300 − 200 = <strong>3,100</strong>. Equity 2,500 + 360 − 100 = 2,760.",
+    "Assets: 120 + 270 + (5,400 + 400 − 330 = 5,470) = 5,860. Liabilities and equity: 3,100 + 2,760 = 5,860. It balances."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "You put the 200 repayment in the cash flow statement but forgot to reduce debt on the balance sheet. What does the balance check show?",
+   "options": [
+    "Assets exceed liabilities plus equity by 200",
+    "Liabilities plus equity exceed assets by 200",
+    "It still balances",
+    "It is off by 400"
+   ],
+   "answer": 1,
+   "explain": "Cash fell by 200, but debt still shows 3,300 instead of 3,100. The liabilities side is 200 too high. A gap equal to exactly one item is a strong hint about which link is missing."
+  },
+  {
+   "type": "mcq",
+   "q": "Why do many modellers charge interest on the <strong>opening</strong> debt balance rather than the average?",
+   "options": [
+    "Banks always charge on the opening balance",
+    "Average-balance interest depends on this year's repayment, which depends on cash after interest, so the model becomes circular",
+    "Opening balances are always larger",
+    "Tax rules require it"
+   ],
+   "answer": 1,
+   "explain": "Interest on average debt needs this year's closing debt, which depends on cash available, which depends on interest. That loop is a circular reference. Opening-balance interest avoids it at a small cost in accuracy."
+  },
+  {
+   "type": "open",
+   "q": "Interest rose by 100 in a year with a 25% tax rate. By how much did net income fall, and why not by 100?",
+   "answer": [
+    "Net income falls by 75. Profit before tax falls by 100, which cuts tax by 25. That 25 is the interest tax shield, one reason infrastructure assets carry a lot of debt."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Week 2 essay critiqued, fixed and published.",
+    "In your log: the one-line path of a rupee of interest through all three statements."
+   ]
+  }
+ ],
+ "later": []
+}

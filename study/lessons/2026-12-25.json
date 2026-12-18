@@ -1,0 +1,55 @@
+{
+ "week": 3,
+ "kind": "Review",
+ "title": "Review, essay outline, frontier watch",
+ "titleHtml": "Review, essay outline, <i>frontier</i> watch",
+ "lead": "It's Christmas Day. If you take it off, skip this session rather than doubling up tomorrow. If you're working, close the week with a review, an outline and a look at AI tools that build spreadsheets.",
+ "duration": "1 hour, or a day off",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–30",
+     "text": "Review with Claude. Post \"review\" in the study thread with your weak-spots list and your three Indus Towers observations."
+    },
+    {
+     "min": "30–45",
+     "text": "Essay outline. The angle: <strong>what a regulated utility's balance sheet tells you</strong>. Use Power Grid. A one-line thesis and three points. Write it yourself."
+    },
+    {
+     "min": "45–60",
+     "text": "Frontier watch. Read <a href=\"https://www.kroll.com/en/publications/valuation/ai-agents-in-excel-transforming-financial-modelling\">AI Agents in Excel</a> (Kroll, May 2026) and skim <a href=\"https://www.fm-magazine.com/news/2025/may/financial-modelling-with-ai-part-1/\">Financial modelling with AI: Part 1</a> (FM magazine). List what spreadsheet agents automate, and what a reviewer still has to check."
+    }
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Your essay thesis, in one sentence.",
+   "answer": [
+    "No model answer: this is yours. One angle: a regulated utility's balance sheet is its earnings engine, because the regulator pays a return on the asset base, so the asset base predicts profits."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Frontier watch: name three things an AI model builder can do for you, and three things you would still check yourself.",
+   "answer": [
+    "Can do: draft model structure, suggest formulas, run repetitive checks and scenarios.",
+    "Still check: that formulas, not hard-coded numbers, drive the outputs; that timing is right (which year a flow lands in, the depreciation error the FM article describes); and that the balance sheet balances for the right reason, not because of a plug."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Essay outline saved.",
+    "Frontier watch note in your log.",
+    "Week 3 hours logged in column M of the plan sheet."
+   ]
+  }
+ ],
+ "later": []
+}
