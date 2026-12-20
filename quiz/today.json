@@ -1,325 +1,357 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "week": 2,
  "questions": [
   {
    "cat": "study",
-   "topic": "Profit and cash in one year (calculation)",
-   "q": "An invented toll road earns ₹500 crore of tolls, spends ₹150 crore running the road, books ₹100 crore of depreciation and pays ₹80 crore of interest. Tax is 25% of pre-tax profit. It also spends ₹60 crore resurfacing (capitalised). Ignoring working capital and loan repayments, what are net profit and the cash left over?",
+   "topic": "Spending before the plant runs",
+   "q": "Greenko will spend about ₹11,400 crore on its Belagavi pumped storage plant before it produces any power in 2028. While it is being built, where does that spending show up?",
    "options": [
-    "Profit ₹170 crore; cash ₹210 crore",
-    "Profit ₹127.5 crore; cash ₹167.5 crore",
-    "Profit ₹127.5 crore; cash ₹67.5 crore",
-    "Profit ₹82.5 crore; cash ₹182.5 crore"
-   ],
-   "answer": 1,
-   "explain": "Pre-tax profit is 500 − 150 − 100 − 80 = ₹170 crore, so net profit is ₹127.5 crore after 25% tax. Cash adds back the ₹100 crore of non-cash depreciation and subtracts the ₹60 crore actually spent: 127.5 + 100 − 60 = ₹167.5 crore."
-  },
-  {
-   "cat": "study",
-   "topic": "A slower client and working capital (calculation)",
-   "q": "An invented EPC contractor bills ₹3,650 crore a year (₹10 crore a day). Its client, a state agency, starts paying in 150 days instead of 120. Its own suppliers' terms don't change. How much extra cash does the contractor need to fund the gap?",
-   "options": [
-    "₹30 crore",
-    "₹1,500 crore",
-    "₹300 crore",
-    "₹1,200 crore"
+    "As an operating expense each year, cutting profit during construction",
+    "As depreciation from the first rupee spent, spread over the plant's life",
+    "As capital work in progress on the balance sheet and an investing cash outflow; no depreciation until it starts operating",
+    "Nowhere until 2028, when the whole cost is booked at once"
    ],
    "answer": 2,
-   "explain": "Each extra day of receivables ties up a day of billing: 30 days × ₹10 crore = ₹300 crore. Profit is unchanged, but that cash has to come from a loan or from the owners."
+   "explain": "Construction spending is capitalised as work in progress and paid out as investing cash flow. Depreciation, which is what reduces profit, only starts once the asset is ready for use.",
+   "link": "https://theprint.in/india/karnataka-to-begin-work-on-rs-11400-crore-pumped-storage-project-in-belagavi/3124348/"
   },
   {
    "cat": "study",
-   "topic": "Capex or opex, and EBITDA",
-   "q": "A transmission company spends ₹80 crore this year: ₹50 crore replacing a substation transformer that will run another 15 years, and ₹30 crore on routine line patrols and clearing trees. How does this year's EBITDA change?",
+   "topic": "Straight-line depreciation (calculation)",
+   "q": "Gurugram's Cyber City metro is costed at ₹10,266 crore. Suppose it is depreciated straight-line over 30 years with no residual value, and ignore tax. Once running, what does depreciation do each year?",
    "options": [
-    "It falls by ₹80 crore",
-    "It falls by ₹50 crore",
-    "It doesn't change",
-    "It falls by ₹30 crore"
+    "Cuts profit by about ₹342 crore and cash by nothing that year",
+    "Cuts profit and cash by about ₹342 crore each",
+    "Cuts profit by ₹10,266 crore in year one only",
+    "Cuts cash by about ₹342 crore but leaves profit unchanged"
+   ],
+   "answer": 0,
+   "explain": "10,266 ÷ 30 ≈ ₹342 crore a year. The cash left when the metro was built; depreciation just spreads that cost over its life, so it is a non-cash charge (it only saves cash indirectly through lower tax).",
+   "link": "https://indianinfrastructure.com/news/dea-finance-ministry-and-kfw-sign-loan-agreement-under-millennium-city-centre-cyber-city-metro-rail-project-12906136"
+  },
+  {
+   "cat": "study",
+   "topic": "Two of APA's numbers",
+   "q": "APA Group committed A$684 million to buy gas turbines before their 2028-29 delivery, and wrote off A$67 million for cancelling another supplier's reservation. Which hits this year's profit?",
+   "options": [
+    "Both, A$751 million in total",
+    "Only the A$684 million turbine payment",
+    "Neither, since both relate to future turbines",
+    "Only the A$67 million write-off"
    ],
    "answer": 3,
-   "explain": "The transformer adds long-lived capacity, so it is capitalised and only reaches profit slowly through depreciation, below EBITDA. The patrols are routine upkeep, an operating expense that hits EBITDA in full."
+   "explain": "Turbine payments are an asset (prepayment, then plant) and are depreciated only once the turbines run. The cancelled reservation buys nothing, so it is written off as an expense now.",
+   "link": "https://kalkinemedia.com/au/news/announcements/apa-infrastructure-limited-highlighted-in-apa-groups-12-billion-equity-financing-and-gas-turbine-equipment-agreement"
   },
   {
    "cat": "study",
-   "topic": "Rent received in advance",
-   "q": "A warehousing trust like NDR collects a full year's rent of ₹12 crore in advance on 1 January. Its financial year ends on 31 March. What does it report for that financial year?",
+   "topic": "Tolls versus annuities in working capital (calculation)",
+   "q": "Two invented roads each earn ₹730 crore a year. Road A collects tolls through FASTag and is paid within about 2 days. Road B is a hybrid annuity road paid by NHAI in one lump every six months, at the end of each half-year. Roughly how much more cash does Road B have tied up in receivables on average?",
    "options": [
-    "Revenue ₹3 crore, cash in ₹12 crore, and a ₹9 crore liability for rent not yet earned",
-    "Revenue ₹12 crore and cash in ₹12 crore",
-    "Revenue ₹3 crore and cash in ₹3 crore",
-    "Revenue ₹12 crore, cash in ₹12 crore, and a ₹9 crore receivable"
-   ],
-   "answer": 0,
-   "explain": "Under accrual accounting, revenue is earned as the space is used: three months, or ₹3 crore. The other ₹9 crore is cash the trust holds but still owes as service, so it sits as deferred revenue, a liability."
-  },
-  {
-   "cat": "study",
-   "topic": "Two depreciation methods (calculation)",
-   "q": "Two identical companies each buy a ₹1,000 crore asset. A depreciates it straight-line over 10 years with no residual value; B uses 20% a year on the written-down value. Tax is worked out on a separate tax schedule that is the same for both. In year one, which statement is right?",
-   "options": [
-    "B shows higher profit, because it depreciates more",
-    "A books ₹100 crore and B ₹200 crore, so A shows higher profit, but both have the same cash",
-    "Both book ₹100 crore in year one",
-    "A books ₹100 crore and B ₹200 crore, and B has ₹100 crore more cash"
+    "About ₹4 crore",
+    "About ₹178 crore",
+    "About ₹365 crore",
+    "About ₹730 crore"
    ],
    "answer": 1,
-   "explain": "Straight-line gives 1,000 ÷ 10 = ₹100 crore; written-down value gives 20% × 1,000 = ₹200 crore. The method is a book choice: with the same tax schedule, cash is identical and only reported profit differs."
+   "explain": "Road A's receivables are about 2 days' revenue, roughly ₹4 crore. Road B's build from zero to ₹365 crore over six months before payment, averaging about ₹182.5 crore, so the gap is about ₹178 crore."
   },
   {
    "cat": "study",
-   "topic": "Forecasting depreciation for Power Grid",
-   "q": "In your five-year Power Grid forecast, you set depreciation each year at a fixed percentage of revenue. Why is that a weak driver?",
+   "topic": "Why regulated utilities like capex",
+   "q": "A regulator lets a power utility earn a fixed return on its asset base and simply passes its operating costs through to customers. Faced with a problem that could be fixed either by a ₹100 crore new asset or ₹100 crore of extra maintenance, which does the utility tend to prefer, and why?",
    "options": [
-    "Depreciation should be a fixed amount every year",
-    "Depreciation should follow net profit, not revenue",
-    "Depreciation comes from the asset base: last year's gross block plus new capex, divided by asset lives",
-    "Revenue for a utility is too volatile to drive anything"
+    "The maintenance, because it reduces profit and so lowers tax",
+    "Either, because both reach customers' bills in full",
+    "The new asset, because capex enters the asset base and earns a return while opex earns nothing",
+    "The maintenance, because capex has to be approved by the regulator"
    ],
    "answer": 2,
-   "explain": "Depreciation follows the assets, not sales. For a regulated utility, revenue itself is set by the asset base, so the right order is capex → gross block → depreciation, and the asset base then drives the tariff."
-  },
-  {
-   "cat": "study",
-   "topic": "Why regulated utilities like capex (calculation)",
-   "q": "Suppose a regulator lets a transmission company earn 15.5% a year on its equity in approved assets, and treats 30% of each asset's cost as equity. The company builds a ₹1,000 crore line. Roughly what yearly return on equity does the line add to the tariff, and what would ₹1,000 crore spent on operating costs add?",
-   "options": [
-    "₹46.5 crore from the line; nothing extra from operating spend beyond recovering it",
-    "₹155 crore from the line; the same from operating spend",
-    "₹46.5 crore from both",
-    "₹150 crore from the line; nothing from operating spend"
-   ],
-   "answer": 0,
-   "explain": "Equity is 30% × 1,000 = ₹300 crore, and 15.5% of that is ₹46.5 crore a year. Operating costs are passed through at cost with no return, which is the capex bias the Totex paper describes.",
+   "explain": "Opex is recovered at cost, but capex adds to the regulated asset base and earns a return for decades. That bias is why Britain moved to one 'totex' allowance, as Monday's paper explains.",
    "link": "https://www.aemc.gov.au/sites/default/files/content/2017-12-20-Totex-frameworks-Final-report-STC.pdf"
   },
   {
    "cat": "study",
-   "topic": "Checking an AI answer on depreciation",
-   "q": "An AI tool tells you: \"Depreciation is a non-cash charge, so raising it never changes a company's cash.\" When is that wrong?",
+   "topic": "Depreciation in a part year (calculation)",
+   "q": "In your depreciation schedule, a ₹600 crore substation goes into service on 1 October. The financial year ends on 31 March, the life is 10 years and depreciation is straight-line from the day it enters service. What is depreciation in this first year?",
    "options": [
-    "When the asset is sold at a loss",
-    "When depreciation is tax-deductible: a higher charge cuts tax paid, so cash rises",
-    "When the company has no debt",
-    "It is never wrong"
+    "₹30 crore",
+    "₹60 crore",
+    "₹15 crore",
+    "Nothing until next year"
    ],
-   "answer": 1,
-   "explain": "Depreciation itself moves no cash, but where the tax rules allow it as a deduction, more of it lowers tax, and tax is paid in cash. ₹100 crore more tax depreciation at 25% saves ₹25 crore of cash."
+   "answer": 0,
+   "explain": "A full year would be 600 ÷ 10 = ₹60 crore. The asset runs for six of the twelve months, so the charge is ₹30 crore."
   },
   {
    "cat": "study",
-   "topic": "Impairment of a toll road",
-   "q": "A new parallel expressway permanently cuts traffic on an IRB-style toll road by 30%, so its future tolls no longer cover its book value. What happens in this year's accounts?",
+   "topic": "Working capital schedule (calculation)",
+   "q": "Your working capital schedule forecasts revenue of ₹2,920 crore and receivable days of 45. Last year's closing receivables were ₹300 crore. What line does this produce in the forecast cash flow statement?",
    "options": [
-    "Nothing until the road's concession ends",
-    "Cash falls by the write-down",
-    "Depreciation is spread over the remaining years with no other change",
-    "The road is impaired: a one-off charge cuts profit and the asset's book value, with no cash going out"
+    "Increase in receivables: +₹60 crore",
+    "Increase in receivables: −₹360 crore",
+    "No effect, since receivables are not cash",
+    "Increase in receivables: −₹60 crore"
    ],
    "answer": 3,
-   "explain": "When an asset's recoverable amount falls below its book value, it is written down at once. The charge hits profit and the balance sheet, but no cash leaves; the cash damage is the lower tolls in future years."
+   "explain": "Closing receivables are 2,920 × 45 ÷ 365 = ₹360 crore, ₹60 crore up on last year. Money owed but not yet collected reduces operating cash flow, so the line is −₹60 crore."
+  },
+  {
+   "cat": "study",
+   "topic": "Forecasting Power Grid's revenue",
+   "q": "In your five-year Power Grid forecast, which single input should transmission revenue mainly grow with?",
+   "options": [
+    "The number of units of electricity carried each year",
+    "The value of new lines and substations commissioned into the regulated asset base",
+    "Growth in the number of electricity consumers",
+    "Inflation applied to last year's revenue"
+   ],
+   "answer": 1,
+   "explain": "CERC sets Power Grid's transmission charges on approved capital cost with a fixed return on equity, so revenue grows as assets are capitalised, not with traffic or power volumes.",
+   "link": "https://cercind.gov.in/2026/Orders/563-TT-2025.pdf"
+  },
+  {
+   "cat": "study",
+   "topic": "When depreciation starts",
+   "q": "Nvidia reportedly gives Amazon 364 days to pay for AI chips. Suppose chips arrive in January, are installed and running in March, and are paid for the following January. When does Amazon start depreciating them?",
+   "options": [
+    "From January, when they arrive",
+    "From next January, when they are paid for",
+    "Only once Amazon's own chips replace them",
+    "From March, when they are ready for use"
+   ],
+   "answer": 3,
+   "explain": "Depreciation follows use, not payment. The long credit only changes when cash leaves; until then Amazon shows a payable to Nvidia.",
+   "link": "https://www.benzinga.com/markets/tech/26/12/64152071/amazons-364-day-nvidia-ai-chip-deal-whats-going-on"
+  },
+  {
+   "cat": "study",
+   "topic": "Cash before revenue (calculation)",
+   "q": "An invented toll operator sells ₹12 crore of annual passes on 1 January. Its year ends on 31 March. What does it report for this year?",
+   "options": [
+    "Revenue ₹12 crore and cash in ₹12 crore",
+    "Revenue ₹3 crore, cash in ₹12 crore, and ₹9 crore of deferred revenue as a liability",
+    "Revenue ₹3 crore and cash in ₹3 crore",
+    "Revenue ₹12 crore, cash in ₹12 crore, and ₹9 crore of receivables"
+   ],
+   "answer": 1,
+   "explain": "Revenue is earned as the road is used, three of twelve months here. The cash for the other nine months is owed back as service, so it sits as deferred revenue."
   },
   {
    "cat": "infra",
-   "topic": "NDR InvIT: new units (calculation)",
-   "q": "NDR InvIT's ₹750 crore issue is ₹450 crore of new units and ₹300 crore of Investcorp selling, at up to ₹145 a unit. At the top of the band, roughly how many new units does the trust create, and which money reaches the trust?",
+   "topic": "NDR InvIT's two kinds of units (calculation)",
+   "q": "NDR InvIT's ₹750 crore issue is ₹450 crore of new units and ₹300 crore sold by Investcorp. How much of the issue money can the trust itself use, and for what?",
    "options": [
-    "About 5.2 crore units; all ₹750 crore",
-    "About 2.1 crore units; the ₹300 crore",
-    "None; the issue only lists existing units",
-    "About 3.1 crore units; only the ₹450 crore"
+    "All ₹750 crore, to buy warehouses and pay down debt",
+    "₹300 crore, because Investcorp's sale is a secondary placement",
+    "About ₹450 crore, most of it (about ₹382 crore) to buy two more warehousing companies",
+    "Nothing, because an InvIT must pay all cash to unitholders"
    ],
-   "answer": 3,
-   "explain": "₹450 crore ÷ ₹145 ≈ 3.1 crore new units, and that money goes to the trust. Investcorp's ₹300 crore is existing units changing hands, so the cash goes to Investcorp.",
+   "answer": 2,
+   "explain": "Only new units bring money into the trust. Investcorp's ₹300 crore goes to Investcorp as an exit.",
+   "link": "https://www.theweek.in/wire-updates/business/2026/12/11/ndr-invit-trust-s-rs-750-cr-public-issue-to-open-on-dec-18.html"
+  },
+  {
+   "cat": "infra",
+   "topic": "Yield at the price band (calculation)",
+   "q": "NDR InvIT's price band is ₹144 to ₹145. If you expected it to distribute ₹11.60 a unit next year, what yield would you be buying at the top of the band?",
+   "options": [
+    "About 8.0%",
+    "About 11.6%",
+    "About 12.5%",
+    "About 7.2%"
+   ],
+   "answer": 0,
+   "explain": "Yield is distribution ÷ price: 11.60 ÷ 145 ≈ 8.0%. Compare that with a government bond yield to see the premium you are paid for vacancy and lease risk.",
    "link": "https://indianopinion.org/ndr-invit-trust-sets-rs-144-to-145-price-band-for-rs-750-crore-ipo"
   },
   {
    "cat": "infra",
-   "topic": "Value of a NaBFID guarantee (calculation)",
-   "q": "Suppose an operating solar project could borrow ₹500 crore through a BBB bond at 9.5%, or at 8.0% once NaBFID's partial guarantee lifts it to AA. What is the yearly saving, and what must the sponsor weigh against it?",
+   "topic": "Why NaBFID picked operating projects",
+   "q": "NaBFID's new guarantee facility targets 48 BBB and A rated projects that are already operating, mostly renewables and batteries. Why does choosing operating projects matter for the bond buyers?",
    "options": [
-    "₹7.5 crore, less the fee NaBFID charges for the guarantee",
-    "₹47.5 crore, less the guarantee fee",
-    "₹7.5 crore, with no cost because NaBFID is a public body",
-    "₹40 crore, less NaBFID's share of the project"
+    "Operating projects pay no tax, so more cash reaches bondholders",
+    "Operating projects are already rated AAA",
+    "Pension funds are barred from lending to projects under construction",
+    "Construction risk is gone, so the guarantee only has to cover steady operating cash flows"
    ],
-   "answer": 0,
-   "explain": "1.5 points × ₹500 crore = ₹7.5 crore a year in interest. The guarantee is not free, so the net saving is that figure minus NaBFID's fee.",
+   "answer": 3,
+   "explain": "Once built, a solar plant's main risks are output and payment, which are far easier to size. A partial first-loss guarantee can then plausibly lift the bond to AA, where pension funds and insurers can buy.",
    "link": "https://www.bankingfinance.in/nabfid-identifies-48-infrastructure-projects-for-partial-credit-enhancement-support.html"
   },
   {
    "cat": "infra",
-   "topic": "MTNL land sold to a state",
-   "q": "The centre sold MTNL's Borivali land to the Maharashtra government for ₹3,204 crore. From the view of India's public finances as a whole, why is this weaker than selling the same land to a private developer?",
+   "topic": "Foreign loans for two metros (calculation)",
+   "q": "Japan is lending about ₹6,624 crore for Delhi Metro Phase 5A, costing about ₹12,015 crore, and KfW ₹2,000 crore for Gurugram's ₹10,266 crore line. Roughly what share of each does the foreign loan cover, and who carries the currency risk?",
    "options": [
-    "The price was below market value",
-    "The money moves from one government budget to another, so no outside capital comes in",
-    "The centre must pay tax on the sale",
-    "Land sales cannot fund new assets"
+    "About 55% and 19%; the metro companies carry it",
+    "About 55% and 19%; the central government carries the currency risk",
+    "About 45% and 81%; the lenders carry it",
+    "About 81% and 55%; the states carry it"
    ],
    "answer": 1,
-   "explain": "The centre gains cash, but Maharashtra spends the same amount. A sale to a private buyer would bring in new money to the public sector as a whole.",
-   "link": "https://indianinfrastructure.com/news/finance-ministry-gets-rs-2135-billion-from-maharashtra-government-as-first-payment-for-mtnls-borivali-land-12910698"
+   "explain": "6,624 ÷ 12,015 ≈ 55% and 2,000 ÷ 10,266 ≈ 19%. These loans come through the central government, which borrows in yen or euros and bears the exchange risk.",
+   "link": "https://www.angelone.in/news/economy/japan-commits-6-624-crore-loan-for-delhi-metro-expansion-under-phase-5a-i"
   },
   {
    "cat": "infra",
-   "topic": "KSEB batteries and the evening peak (calculation)",
-   "q": "KSEB's plan is 250 MW and 500 MWh of batteries. If Kerala's evening peak runs from 6 PM to 10 PM and the batteries discharge at full power, how much of the peak do they cover?",
+   "topic": "Toll-cum-annuity and lenders",
+   "q": "Under MoRTH's final toll-cum-annuity model, a developer gets up to 40% of cost as a construction grant plus a fixed quarterly annuity of up to 25% of cost, and keeps the tolls. How will lenders most likely size their loans?",
    "options": [
-    "All four hours",
-    "One hour",
-    "About two hours, half the peak",
-    "Eight hours"
-   ],
-   "answer": 2,
-   "explain": "500 MWh ÷ 250 MW = 2 hours at full power. To cover four hours they would have to discharge at half power, about 125 MW, or KSEB would need more storage.",
-   "link": "https://indianinfrastructure.com/news/kseb-approves-rs-771-billion-bess-project-across-50-substations-12910723"
-  },
-  {
-   "cat": "infra",
-   "topic": "Pricing an asset manager (calculation)",
-   "q": "EIG manages about $29 billion and is valued at $1 to $1.5 billion. If it earns about 1% a year in management fees, roughly what multiple of yearly fee income is the buyer paying at the midpoint?",
-   "options": [
-    "About 4.3 times",
-    "About 43 times",
-    "About 0.4 times",
-    "About 23 times"
+    "Mainly on the annuity, which arrives whatever the traffic, with toll income given less weight",
+    "Mainly on toll forecasts, since tolls are the larger income",
+    "On the 40% grant, which repays the loan at completion",
+    "Equally on tolls and annuity, since both are contracted"
    ],
    "answer": 0,
-   "explain": "Fees are about 1% × $29 billion = $290 million. $1.25 billion ÷ $290 million ≈ 4.3 times, before counting any carry, which is why managers sell for a small fraction of the money they run.",
-   "link": "https://www.energyconnects.com/news/utilities/2026/december/hrtg-acquires-29-billion-energy-infrastructure-investor-eig/"
-  },
-  {
-   "cat": "infra",
-   "topic": "Bidding in toll-cum-annuity",
-   "q": "Under MoRTH's toll-cum-annuity model, bidders compete on the lowest annuity they will accept and keep the tolls. A bidder expects much more traffic than its rivals do. What should it do?",
-   "options": [
-    "Bid a higher annuity, because more traffic means more upkeep",
-    "Ask for more viability gap funding instead",
-    "Bid a lower annuity, since tolls will cover more of its return",
-    "Bid the same as rivals, because the annuity is fixed by MoRTH"
-   ],
-   "answer": 2,
-   "explain": "The annuity and the tolls together must repay the cost and give a return. A bidder that expects more toll income needs less annuity and can win by asking for less, but it then carries the risk that its traffic forecast is wrong.",
+   "explain": "The annuity comes from the government budget regardless of traffic, so it supports debt at a lower risk margin. Tolls remain uncertain, which is why bidders compete on the lowest annuity.",
    "link": "https://indianinfrastructure.com/news/morth-finalises-bot-toll-cum-annuity-model-with-additional-25-per-cent-risk-free-annuity-support-12913300"
   },
   {
    "cat": "infra",
-   "topic": "Roadis and Interise: paying in units",
-   "q": "If Interise InvIT buys Roadis's roads and pays PSP in new units, when does that most clearly help Interise's existing unitholders?",
+   "topic": "Cost overruns under competitive bidding",
+   "q": "H.G. Infra won a Rajasthan transmission line by quoting ₹747 crore a year under tariff-based bidding. If its construction cost runs 15% over, what happens?",
    "options": [
-    "When the units trade below their net asset value",
-    "When the units trade above their net asset value, so each new unit buys more than a unit's worth of roads",
-    "When PSP sells all its new units at once",
-    "When the roads have more debt than Interise's"
+    "CERC raises the charge to cover the approved overrun",
+    "The overrun is split equally with the state utility",
+    "H.G. Infra absorbs it; the yearly charge stays at ₹747 crore, so its return falls",
+    "The charge rises 15% automatically"
    ],
-   "answer": 1,
-   "explain": "Issuing units priced above what each unit's share of assets is worth lets the trust buy assets cheaply in its own currency. Below net asset value, the issue would hand value to the seller.",
+   "answer": 2,
+   "explain": "Under tariff-based bidding the winner bids a fixed charge and bears cost risk. Under the cost-plus route POWERGRID used for Leh, approved costs feed into the tariff instead.",
+   "link": "https://indianinfrastructure.com/news/hg-infra-bags-bikaner-v-part-d-transmission-project-in-rajasthan-under-tbcb-12914928"
+  },
+  {
+   "cat": "infra",
+   "topic": "Paying for roads with units",
+   "q": "If the Interise InvIT takes over Roadis's highways and pays PSP Investments in new InvIT units rather than cash, what becomes the hardest point to agree?",
+   "options": [
+    "Which bank lends the cash for the purchase",
+    "Whether PSP pays tax on a cash gain",
+    "How NHAI will reset toll rates after the merger",
+    "The value of Roadis's roads relative to the price of Interise's units, which sets how much of the trust PSP ends up owning"
+   ],
+   "answer": 3,
+   "explain": "With no cash changing hands, the deal is a swap. Every rupee of overvaluation on either side shifts ownership between PSP and the existing unitholders.",
    "link": "https://indianinfrastructure.com/news/roadis-and-interise-explore-merger-to-combine-indian-highway-portfolios-valued-at-35-billion-12920383"
   },
   {
    "cat": "infra",
-   "topic": "How much InvITs borrow (calculation)",
-   "q": "India's InvITs hold ₹7.6 lakh crore of assets against ₹3.65 lakh crore of gross borrowing. Roughly what share of assets is debt, and what does it mean for a unitholder?",
+   "topic": "InvIT leverage (calculation)",
+   "q": "India's InvITs hold ₹7.6 lakh crore of assets against gross borrowing of ₹3.65 lakh crore. Roughly what is debt as a share of assets, and what does that tell a buyer of units?",
    "options": [
-    "About 48%: almost half the assets are funded by lenders, who are paid before any distribution",
-    "About 21%: InvITs are mostly equity-funded",
-    "About 48%, but InvIT debt sits outside the trust and doesn't affect payouts",
-    "About 92%: InvITs are almost all debt"
+    "About 21%, so the trusts are mostly equity",
+    "About 48%, so close to half the asset value is owed to lenders ahead of unitholders",
+    "About 208%, so the trusts owe more than they own",
+    "About 48%, so unitholders own 148% of the assets"
    ],
-   "answer": 0,
-   "explain": "3.65 ÷ 7.6 ≈ 48%. Interest and repayments come out of asset cash before distributions, so a fall in tolls or rents hits payouts harder than it hits the assets.",
+   "answer": 1,
+   "explain": "3.65 ÷ 7.6 ≈ 48%. Lenders are paid before distributions, so a fall in toll or rent income hits unitholders' payouts proportionally harder.",
    "link": "https://thereader.ai/news/market/invit-payouts-cross-1-lakh-crore-as-assets-reach-76-lakh-crore-6b2552b427a2652e9753b0e5"
   },
   {
    "cat": "infra",
    "topic": "TeraWulf's interest support (calculation)",
-   "q": "TeraWulf's $5.25 billion of notes may yield about 11%, with Anthropic covering any interest above 8.6%. If the yield is exactly 11%, roughly how much interest a year does Anthropic cover?",
+   "q": "TeraWulf's $5.25 billion notes may yield about 11%, and its tenant has agreed to cover any interest above 8.6%. Roughly how much a year would that support be worth at 11%?",
    "options": [
+    "About $126 million",
     "About $578 million",
     "About $452 million",
-    "About $126 million",
-    "About $240 million"
+    "About $26 million"
    ],
-   "answer": 2,
-   "explain": "The gap is 11% − 8.6% = 2.4 points. 2.4% × $5.25 billion ≈ $126 million a year; TeraWulf pays the other 8.6%, about $452 million.",
+   "answer": 0,
+   "explain": "The gap is 11% − 8.6% = 2.4%, and 2.4% × $5.25 billion ≈ $126 million a year. With Google also guaranteeing the rent, lenders are mainly taking big-tech credit risk.",
    "link": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/"
   },
   {
    "cat": "fin",
-   "topic": "Who keeps the synergies (calculation)",
-   "q": "An invented cement buyer pays a ₹2,000 crore premium over market value for a rival. It expects ₹250 crore a year of pre-tax savings, taxed at 25%, and values after-tax savings at 10 times. How much value is left for the buyer's own shareholders?",
+   "topic": "Share deal or asset deal",
+   "q": "A buyer wants three cement plants from a company with unresolved tax disputes and old environmental claims. It doesn't want those liabilities. Which structure fits, and what does it cost the buyer?",
    "options": [
-    "₹500 crore",
-    "Minus ₹125 crore: it overpaid",
-    "₹1,875 crore",
-    "Nothing, because synergies always go to the seller"
+    "A share deal, since buying the company leaves its liabilities with the seller",
+    "A share deal with an open offer, which cancels the old claims",
+    "An asset deal for the plants, at the cost of re-doing licences, land transfers and contracts plant by plant",
+    "An asset deal, which is always faster because no regulator is involved"
    ],
-   "answer": 1,
-   "explain": "After tax the savings are ₹187.5 crore a year, worth ₹1,875 crore at 10 times. Paying ₹2,000 crore of premium gives the seller more than the whole synergy, so the buyer loses about ₹125 crore.",
+   "answer": 2,
+   "explain": "Buying shares means inheriting the whole company, liabilities included, as Adani did with Ambuja and ACC. Buying plants, as UltraTech did from Jaypee, leaves old claims behind but makes every permit and contract move separately.",
    "link": "https://docs.google.com/document/d/18ottEYHkcm8BUANf7J50LrM3jAvwUf1vdgUFYrYUOdQ/edit"
   },
   {
    "cat": "fin",
-   "topic": "Payment security: which tier first",
-   "q": "A project like Rewa sells power to a state DISCOM, with a letter of credit, a state government guarantee and, behind that, the RBI's power to deduct from the state's account. The DISCOM pays a monthly bill late. What does the developer use first?",
+   "topic": "Non-recourse project debt",
+   "q": "A solar SPV like those at Rewa borrows ₹750 crore on a non-recourse basis. The plant underperforms and can't repay. What can lenders claim?",
    "options": [
-    "The RBI deduction",
-    "The state government guarantee",
-    "A claim in court",
-    "The letter of credit, drawn on the DISCOM's bank"
+    "The SPV's assets, contracts and cash flows, but not the sponsor's other businesses",
+    "Any asset of the sponsor group, since it owns the SPV",
+    "Only the sponsor's equity cheque, refunded to them",
+    "Nothing, because the state guarantee pays them in full"
    ],
-   "answer": 3,
-   "explain": "The letter of credit is the fast, routine tool: the bank pays the bill and recovers it from the DISCOM. The state guarantee and RBI deduction are slower backstops for when the LC itself fails.",
+   "answer": 0,
+   "explain": "Non-recourse debt is ringfenced to the project. That is why lenders insist on the contract web (PPA, payment security, land, EPC) before lending.",
    "link": "https://docs.google.com/document/d/1ZP_dgEUSMcCR0DDae44Yzu0vslg8wiGo70hpioypOzM/edit"
   },
   {
    "cat": "fin",
-   "topic": "Sizing debt from DSCR (calculation)",
-   "q": "An invented project produces ₹130 crore a year of cash available for debt service for 15 years. Lenders require a DSCR of 1.3. If the loan is at 10% repaid in equal yearly instalments over 15 years (an annuity factor of about 7.6), roughly how big can the loan be?",
+   "topic": "Sizing debt on DSCR (calculation)",
+   "q": "An invented project produces ₹130 crore a year of cash available for debt service for 15 years. Lenders want a DSCR of 1.30 and charge 10%. Roughly how much can it borrow with level repayments? (The 15-year 10% annuity factor is about 7.6.)",
    "options": [
-    "₹760 crore",
-    "₹990 crore",
-    "₹1,300 crore",
-    "₹585 crore"
+    "About ₹990 crore",
+    "About ₹1,300 crore",
+    "About ₹1,950 crore",
+    "About ₹760 crore"
    ],
-   "answer": 0,
-   "explain": "Debt service can be at most 130 ÷ 1.3 = ₹100 crore a year. At 10% over 15 years, ₹100 crore a year supports about 100 × 7.6 = ₹760 crore of debt.",
+   "answer": 3,
+   "explain": "Maximum debt service is 130 ÷ 1.30 = ₹100 crore a year. Its present value at 10% over 15 years is 100 × 7.6 ≈ ₹760 crore.",
    "link": "https://docs.google.com/document/d/1O8N802KMI3WXtSVJ8QvX1tSbKh_rP-DZYCckIwdVD8E/edit"
   },
   {
    "cat": "fin",
-   "topic": "Reading an LLCR (calculation)",
-   "q": "A project loan has ₹1,000 crore outstanding. The present value of cash available for debt service over the remaining loan life, at the loan rate, is ₹1,200 crore. What is the LLCR, and what does it say?",
+   "topic": "Why Mundra lost money",
+   "q": "Tata Power won Mundra with a low levelised tariff in 2006, planning to burn Indonesian coal. After Indonesia's 2010 pricing rule, it piled up losses. What was the core flaw in how risk was shared?",
    "options": [
-    "0.83: the loan can't be repaid",
-    "1.2: over the loan's life, cash covers the debt with a 20% cushion",
-    "1.2: the project earns 20% a year",
-    "120: the loan is very safe"
+    "The plant was financed only with equity",
+    "The tariff didn't pass changes in imported coal prices through, so the developer carried fuel-price risk it couldn't control",
+    "The buyer states stopped paying for power",
+    "The tariff was set by CERC on cost plus a return"
    ],
    "answer": 1,
-   "explain": "LLCR = 1,200 ÷ 1,000 = 1.2. It is a whole-life version of DSCR: the project's remaining cash is worth 20% more than the debt, even if some single years are tight.",
+   "explain": "A fixed bid tariff left Tata Power holding fuel-price risk. When coal costs jumped, revenue did not, which is why it later offered 51% for Re 1.",
    "link": "https://docs.google.com/document/d/1O8N802KMI3WXtSVJ8QvX1tSbKh_rP-DZYCckIwdVD8E/edit"
   },
   {
    "cat": "fin",
-   "topic": "A short month in the waterfall",
-   "q": "In a renewable InvIT SPV, cash this month covers operating costs and senior debt service but not the reserve top-up or the planned distribution. What gets cut?",
+   "topic": "Lock-up test (calculation)",
+   "q": "An invented SPV earns ₹120 crore of cash available for debt service and owes ₹100 crore of debt service this year. Its loan has a distribution lock-up at a DSCR below 1.25. What can it pay to its InvIT?",
    "options": [
-    "Operating costs, to protect payouts",
-    "Senior interest, which can be deferred",
-    "The distribution: the reserve top-up comes first, and payouts get what is left",
-    "Both the reserve top-up and senior debt service, equally"
+    "Nothing; the ₹20 crore left after debt service stays trapped in the SPV",
+    "₹20 crore, since debt service has been paid",
+    "₹18 crore, after the 90% distribution rule",
+    "₹120 crore, since the InvIT ranks above lenders"
    ],
-   "answer": 2,
-   "explain": "A waterfall pays in a fixed order: costs, senior debt, reserves, then equity. Unitholders are last, so any shortfall reaches them first.",
+   "answer": 0,
+   "explain": "DSCR is 120 ÷ 100 = 1.20, below the 1.25 lock-up, so surplus cash is held back until the ratio recovers.",
    "link": "https://docs.google.com/document/d/1NsvgaGC0GJhOk30JEHpQ5ZuIgOVHiJ6cLF4-5UJrEpw/edit"
   },
   {
    "cat": "fin",
-   "topic": "AT&C losses (calculation)",
-   "q": "An invented DISCOM buys 100 units of power. It bills customers for 85 units and collects 90% of what it bills. What are its AT&C losses?",
+   "topic": "A yield that includes your capital back",
+   "q": "A road InvIT with 10 years left on its only concession yields 12%, while a 10-year government bond yields about 7%. Why isn't the InvIT simply 5 points better?",
+   "options": [
+    "The InvIT must hold back 10% of its cash",
+    "InvIT payouts are taxed at double the rate of bond interest",
+    "The bond's price will rise as the InvIT's falls",
+    "Part of each payout is your capital coming back, because the road's value runs down to zero when the concession ends"
+   ],
+   "answer": 3,
+   "explain": "Distributions are driven by cash, which includes the non-cash depreciation of a wasting asset. Unlike a bond, there is no principal to repay at the end, so the true return is well below 12%.",
+   "link": "https://docs.google.com/document/d/1NsvgaGC0GJhOk30JEHpQ5ZuIgOVHiJ6cLF4-5UJrEpw/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "AT&C loss (calculation)",
+   "q": "An invented DISCOM buys 100 units of power, bills customers for 85 units, and collects 90% of what it bills. What is its aggregate technical and commercial (AT&C) loss?",
    "options": [
     "15%",
     "10%",
@@ -327,89 +359,63 @@
     "25%"
    ],
    "answer": 2,
-   "explain": "Units paid for are 85 × 0.9 = 76.5 out of 100, so 23.5% of the power earned nothing. AT&C combines the technical and theft loss (15%) with the collection loss.",
+   "explain": "Units effectively paid for are 85 × 0.90 = 76.5 out of 100, so the AT&C loss is 23.5%. That shortfall is a big reason DISCOMs pay generators late.",
    "link": "https://docs.google.com/document/d/1gcL81Uyh8kyoy9-TRM6ZVJxMARMqVWyu3eDpRE6hROg/edit"
   },
   {
    "cat": "fin",
-   "topic": "The ACS-ARR gap (calculation)",
-   "q": "An invented DISCOM's average cost of supply is ₹7.50 a unit and its average realisable revenue is ₹7.00 a unit. It sells 2,000 million units a year. Roughly what yearly loss does the gap create?",
+   "topic": "Why HAM revived road bidding",
+   "q": "After the 2012-14 BOT drought, why did the hybrid annuity model draw bidders back?",
    "options": [
-    "₹10 crore",
-    "₹1,000 crore",
-    "₹50 crore",
-    "₹100 crore"
-   ],
-   "answer": 3,
-   "explain": "The gap is ₹0.50 a unit. 2,000 million units × ₹0.50 = ₹1,000 million, which is ₹100 crore. Unless a subsidy covers it, it shows up as late payments to generators.",
-   "link": "https://docs.google.com/document/d/1gcL81Uyh8kyoy9-TRM6ZVJxMARMqVWyu3eDpRE6hROg/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Who carries traffic risk",
-   "q": "A developer is sure it can build a road on time but fears traffic will come in 30% below forecast. Which model it might bid under shields it from that risk while still letting it own and run the road?",
-   "options": [
-    "Hybrid annuity: the government pays fixed annuities and collects the tolls itself",
-    "BOT toll",
-    "TOT: it pays upfront for the right to toll",
-    "BOT toll with a premium paid to NHAI"
-   ],
-   "answer": 0,
-   "explain": "Under HAM, the government pays 40% of the cost during construction and then fixed half-yearly annuities, so the developer's income does not depend on traffic. BOT and TOT both leave the developer living off tolls.",
-   "link": "https://docs.google.com/document/d/1NRkgIkMYSDB8LpHOQW91ZOqfgnMlSY7tky6n8EOWIi8/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "A premium that grows faster than tolls (calculation)",
-   "q": "In an invented BOT bid like GMR's Kishangarh-Udaipur-Ahmedabad road, the developer owes NHAI a premium of ₹636 crore in year one, rising 5% a year. Toll revenue starts at ₹660 crore but grows only 3% a year. Roughly what happens by year five?",
-   "options": [
-    "Revenue still exceeds the premium by about ₹24 crore",
-    "The premium (about ₹773 crore) exceeds revenue (about ₹743 crore), before any running or debt costs",
-    "Both have grown equally, so the margin is unchanged",
-    "Revenue is about ₹773 crore and the premium about ₹743 crore"
+    "Developers could keep all toll income for 30 years",
+    "The government pays 40% of cost during construction and later pays fixed annuities, so developers no longer bear traffic risk",
+    "NHAI took on all construction cost overruns",
+    "Banks were required to lend to highway projects at fixed rates"
    ],
    "answer": 1,
-   "explain": "636 × 1.05⁴ ≈ ₹773 crore, while 660 × 1.03⁴ ≈ ₹743 crore. A premium that grows faster than traffic eats the whole margin within a few years, the squeeze GMR faced before it exited.",
+   "explain": "Under HAM the developer carries building and financing risk on 60% of cost but is paid fixed half-yearly annuities, not tolls. Traffic risk, which had sunk the BOT bids, stays with NHAI.",
    "link": "https://docs.google.com/document/d/1NRkgIkMYSDB8LpHOQW91ZOqfgnMlSY7tky6n8EOWIi8/edit"
   },
   {
-   "cat": "review",
-   "topic": "Tenancy ratio (new wording, calculation)",
-   "q": "An invented tower costs ₹40 lakh to build and ₹2 lakh a year to run. Each tenant pays ₹3.5 lakh a year. What is the yearly return on build cost once a second tenant signs?",
+   "cat": "fin",
+   "topic": "Single till versus dual till",
+   "q": "A regulator moves an airport from single till to dual till. What happens to aeronautical charges such as landing and user fees, all else equal?",
    "options": [
-    "8.75%",
-    "17.5%",
-    "3.75%",
-    "12.5%"
-   ],
-   "answer": 3,
-   "explain": "Two tenants pay ₹7 lakh; after ₹2 lakh of running costs, ₹5 lakh is left. ₹5 lakh ÷ ₹40 lakh = 12.5%, up from 3.75% with one tenant, because the second tenant adds income but almost no cost."
-  },
-  {
-   "cat": "review",
-   "topic": "Cash return on equity (new wording, calculation)",
-   "q": "An invented fund buys a road for ₹5,000 crore, 60% with a loan at 8%. The road brings in ₹550 crore a year after running costs, and tax and upkeep take another ₹30 crore. What is the yearly cash return on the fund's equity?",
-   "options": [
-    "About 11%",
-    "About 26%",
-    "About 14%",
-    "About 5.6%"
-   ],
-   "answer": 2,
-   "explain": "Debt is ₹3,000 crore, so interest is ₹240 crore, and equity is ₹2,000 crore. Cash to equity is 550 − 240 − 30 = ₹280 crore, and 280 ÷ 2,000 = 14%."
-  },
-  {
-   "cat": "review",
-   "topic": "Coverage after a bad year (new wording, calculation)",
-   "q": "An invented port has EBITDA of ₹800 crore and interest of ₹320 crore. A trade slump cuts EBITDA by 25%; the debt is unchanged. How many times does EBITDA now cover interest?",
-   "options": [
-    "About 1.9 times",
-    "2.5 times",
-    "About 1.25 times",
-    "About 3.3 times"
+    "They rise, because shop and parking profits no longer subsidise them",
+    "They fall, because the airport earns more from shops",
+    "They stay the same; tills only change the revenue-share fee",
+    "They fall, because dual till caps the airport's return"
    ],
    "answer": 0,
-   "explain": "EBITDA falls to ₹600 crore while interest stays at ₹320 crore, so cover drops from 2.5 to about 1.9 times. Fixed interest makes cover fall faster than profit when income drops."
+   "explain": "Under single till, non-aero profits are counted when setting aero charges, keeping them low. Dual till sets aero charges on the aero business alone, so they go up and the airport keeps more retail upside.",
+   "link": "https://docs.google.com/document/d/1dEx-IoKTnxiZFFn-L86SPmqWvCf4VTobgTVMwujTpLY/edit"
+  },
+  {
+   "cat": "review",
+   "topic": "Leverage cuts both ways (earlier miss, new wording)",
+   "q": "An invented infrastructure company is bought at an enterprise value of ₹10,000 crore, with ₹7,000 crore of net debt. A year later its enterprise value has fallen 10% and debt is unchanged. Roughly what has happened to the equity value?",
+   "options": [
+    "It has fallen 10%",
+    "It has fallen about 14%",
+    "It has fallen about 33%",
+    "It has fallen 70%"
+   ],
+   "answer": 2,
+   "explain": "Equity goes from 10,000 − 7,000 = ₹3,000 crore to 9,000 − 7,000 = ₹2,000 crore, a third lower. Debt doesn't move, so equity takes the whole ₹1,000 crore fall."
+  },
+  {
+   "cat": "review",
+   "topic": "A second tenant on a tower (earlier miss, new wording)",
+   "q": "An invented tower costs ₹40 lakh to build and ₹2 lakh a year to run, whatever the number of tenants. Each tenant pays ₹3.2 lakh a year. What is the yearly return on the build cost with two tenants?",
+   "options": [
+    "3%",
+    "16%",
+    "8%",
+    "11%"
+   ],
+   "answer": 3,
+   "explain": "With two tenants income is ₹6.4 lakh, less ₹2 lakh of running cost leaves ₹4.4 lakh, or 11% of ₹40 lakh. One tenant earns only 3%, which is why tenancy ratio drives tower value.",
+   "link": "https://docs.google.com/document/d/1kVaZudBdKluOVxYyd1S5eT2eJuM-oS1e8zJnbSt5L8k/edit"
   }
  ]
 }
