@@ -1,210 +1,213 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "week": 3,
  "questions": [
   {
    "cat": "study",
-   "topic": "Interest in a later year (calculation)",
-   "q": "A company borrows ₹350 crore at 8% and repays it in seven equal instalments, one at the end of each year. Your debt schedule charges interest on the opening balance. What interest should it show in year 4?",
+   "topic": "When a tenant leaves (calculation)",
+   "q": "An invented tower has two tenants, each paying ₹3 lakh a year, and costs ₹2 lakh a year to run however many tenants it has. One tenant leaves. How far does the tower's EBITDA fall?",
    "options": [
-    "₹28 crore",
-    "₹12 crore",
-    "₹16 crore",
-    "₹14 crore"
+    "50%",
+    "25%",
+    "75%",
+    "100%"
    ],
    "answer": 2,
-   "explain": "Each instalment is ₹50 crore, so three have been paid before year 4 starts, leaving ₹200 crore. 8% of that is ₹16 crore; ₹12 crore would come from wrongly using the closing balance.",
-   "link": "https://dhruvavorkady.com/infradaily/"
+   "explain": "EBITDA drops from ₹4 lakh to ₹1 lakh, a 75% fall on a 50% drop in revenue. Fixed costs make a second tenant very profitable to add and very painful to lose.",
+   "link": "https://www.industowers.com/wp-content/uploads/2026/07/Indus-IR-fq-2026.pdf"
   },
   {
    "cat": "study",
-   "topic": "A repayment formula that survives the last year",
-   "q": "A ₹250 crore loan is repaid at ₹100 crore a year until it is cleared. The yearly amount is in $B$3 and each year's opening balance is in row 5. Which repayment formula works in every year when copied across from D?",
+   "topic": "Net cash or net debt?",
+   "q": "At 31 March 2026 Indus Towers had net cash of about ₹4,900 crore if you leave out leases, and net debt of about ₹15,300 crore if you include them. An analyst uses the net cash figure alongside reported EBITDA. What is the problem?",
    "options": [
-    "=MIN(D5,$B$3)",
-    "=IF(D5>0,$B$3,0)",
-    "=MAX(D5,$B$3)",
-    "=$B$3"
+    "EBITDA leaves out most site rent under lease accounting, so ignoring the lease debt counts the benefit but not the cost",
+    "Reported EBITDA already deducts all site rent, so the analyst is being too harsh on the company",
+    "Net cash can never be compared with EBITDA, because one is a balance and the other is a yearly flow",
+    "Lease liabilities are owed to the telecom tenants, so they should be deducted from revenue instead"
    ],
    "answer": 0,
-   "explain": "Year 3 opens with only ₹50 crore owed. MIN repays the smaller of the balance and the instalment; the IF version still pays ₹100 crore and pushes the loan to minus ₹50 crore."
+   "explain": "Under Ind AS 116, long site leases show up as depreciation and interest, which sit below EBITDA. Either include the lease debt, or deduct the rent from EBITDA; mixing the two flatters the company.",
+   "link": "https://nsearchives.nseindia.com/corporate/BHARTIINFRATEL_30042026221506_SEQuarterlyReport30042026.pdf"
   },
   {
    "cat": "study",
-   "topic": "Breaking a circular reference",
-   "q": "Your model charges interest on the average debt balance and uses all spare cash to repay debt. Excel warns of a circular reference. What is going on, and what is a sensible fix?",
+   "topic": "Signing a site lease",
+   "q": "A tower company signs a ten-year lease for a plot of land. The present value of the rent is ₹20 crore, and nothing is paid on day one. What does your model show that day?",
    "options": [
-    "The balance sheet is out by the interest; add a plug line to equity",
-    "Interest has been typed in as a number; link it to the debt schedule",
-    "Tax is calculated before interest; move the tax line above interest",
-    "Interest sets spare cash, which sets repayment, which sets interest; charge interest on the opening balance instead"
+    "Nothing until the first rent is paid, because no cash has moved",
+    "A ₹20 crore expense in the income statement and a ₹20 crore payable",
+    "₹20 crore of capex under investing cash flows, funded by ₹20 crore of new debt",
+    "A ₹20 crore right-of-use asset and a ₹20 crore lease liability, with no cash movement"
    ],
    "answer": 3,
-   "explain": "The loop is logical, not an error in the accounts. Using the opening balance cuts it at a small cost in accuracy; the other common choice is iterative calculation with an on/off switch."
+   "explain": "Both sides of the balance sheet rise together, so it still balances. Profit is hit later, through depreciation of the asset and interest on the liability.",
+   "link": "https://www.industowers.com/wp-content/uploads/2026/07/Indus-IR-fq-2026.pdf"
   },
   {
    "cat": "study",
-   "topic": "Shaping repayments to flat income",
-   "q": "A transmission company earns the same cash every year. It can repay a loan in equal slices of principal, or in level payments where interest plus principal is the same each year. Same loan, rate and term. How do they compare?",
+   "topic": "Contracted but not yet earned",
+   "q": "In March, a tower company signs a ten-year contract worth ₹1,000 crore in total rent. The equipment goes up and rent starts next financial year. What does the contract add to this year's three statements?",
    "options": [
-    "Level payments cost less interest in total, because more principal is repaid early",
-    "Level payments keep debt coverage steady but cost more interest in total, because principal falls more slowly",
-    "Equal principal keeps debt coverage steady, because the principal never changes",
-    "Both cost the same interest in total, because the rate and term match"
+    "₹1,000 crore of revenue and ₹1,000 crore of receivables",
+    "Nothing, since the service has not been provided",
+    "₹100 crore of revenue, one tenth of the total",
+    "₹1,000 crore of deferred revenue under liabilities"
    ],
    "answer": 1,
-   "explain": "With equal principal, total payments start high and fall, so coverage is tightest in year one. Level payments match flat income, but debt stays higher for longer and so earns the lender more interest."
+   "explain": "Revenue is recorded as the service is provided, not when the contract is signed. Deferred revenue would appear only if the tenant had paid in advance.",
+   "link": "https://www.industowers.com/wp-content/uploads/2026/07/Indus-IR-fq-2026.pdf"
   },
   {
    "cat": "study",
-   "topic": "Current portion of debt",
-   "q": "Your balance sheet shows loan instalments due within a year under current liabilities. A colleague's working capital formula is simply current assets minus current liabilities. Next year the instalments due rise from ₹80 crore to ₹100 crore. What goes wrong in the cash flow statement?",
+   "topic": "Closing cash in a linked model (calculation)",
+   "q": "A company opens the year with ₹200 crore of cash. Net profit is ₹500 crore after ₹300 crore of depreciation. Receivables rise by ₹100 crore, capex is ₹600 crore, it repays ₹150 crore of debt and pays ₹50 crore of dividends. What cash should the balance sheet show at year end?",
    "options": [
-    "Nothing, because the instalments really are a current liability",
-    "Net profit is overstated by ₹20 crore",
-    "Operating cash flow shows a false ₹20 crore inflow, as if suppliers had given more credit",
-    "Total debt is understated by ₹100 crore"
+    "₹300 crore",
+    "₹400 crore",
+    "₹100 crore",
+    "₹200 crore"
    ],
    "answer": 2,
-   "explain": "Debt moving from long-term to current brings in no cash. Leave borrowings out of working capital and show them only under financing, or the model invents operating cash."
+   "explain": "Operating cash is 500 + 300 − 100 = ₹700 crore. Taking off 600, 150 and 50 leaves a ₹100 crore outflow, so ₹200 crore becomes ₹100 crore; adding the receivables instead of deducting them gives the wrong answer of ₹300 crore."
   },
   {
    "cat": "study",
-   "topic": "Refinancing in the three statements",
-   "q": "On the first day of the year, a tower company takes a new ₹400 crore loan at 8% and uses all of it to repay an old ₹400 crore loan at 9.5%. There are no fees. What should your model show?",
+   "topic": "A doubtful tenant finally pays",
+   "q": "Last year a tower company was owed ₹600 crore by a struggling telecom tenant and made a ₹200 crore provision against it. This year the tenant pays the full ₹600 crore. Ignoring tax, what does the payment do to this year's profit and cash?",
    "options": [
-    "Financing cash flows that net to zero, unchanged debt, and profit that rises only through lower interest",
-    "A ₹400 crore gain in profit from settling the old loan",
-    "A ₹400 crore operating outflow and a ₹400 crore financing inflow",
-    "Lower debt on the balance sheet, because the new loan is cheaper"
+    "Profit rises by ₹200 crore and cash by ₹600 crore",
+    "Profit and cash both rise by ₹600 crore",
+    "Profit is unchanged and cash rises by ₹600 crore",
+    "Profit and cash both rise by ₹200 crore"
    ],
    "answer": 0,
-   "explain": "Drawing and repaying principal both sit under financing and cancel out. The benefit arrives over time: ₹6 crore less interest a year before tax."
+   "explain": "The revenue was booked earlier, so only the provision is reversed through profit. When profit jumps this way, strip it out before you forecast, because it won't repeat."
   },
   {
    "cat": "infra",
-   "topic": "The bond incentive has a ceiling (calculation)",
-   "q": "The centre pays cities ₹13 crore for every ₹100 crore of municipal bonds raised, up to ₹26 crore. Suppose a city with a ₹200 crore bond decides to raise ₹400 crore instead, at the same interest rate and maturity. What happens to its effective cost of borrowing?",
+   "topic": "What the price cap cost a power plant (calculation)",
+   "q": "The largest US grid's auction for 2029 to 2030 cleared at its cap of about $338 per MW-day. Without the cap the price would have been $594. Roughly how much capacity income does the cap take from a plant that sold 500 MW, over the full year?",
    "options": [
-    "It falls, because the incentive doubles to ₹52 crore",
-    "It stays the same, because the incentive is always 13% of the issue",
-    "It cannot be worked out, because incentives do not affect borrowing cost",
-    "It rises, because ₹26 crore is now spread over twice the debt: 6.5% of the issue, not 13%"
+    "About $128,000",
+    "About $47 million",
+    "About $62 million",
+    "About $108 million"
+   ],
+   "answer": 1,
+   "explain": "The gap is about $256 a day for each MW: 256 × 500 × 365 is about $47 million. The $62 million is what the plant still earns at the cap, and $128,000 is one day's gap.",
+   "link": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+  },
+  {
+   "cat": "infra",
+   "topic": "Why a high price may not bring new plants",
+   "q": "The auction hit its cap and still came up 16,313 MW short. You are asked to lend to a new gas plant in this market on the strength of that price. What is your main worry?",
+   "options": [
+    "Capacity income rises and falls with how many hours the plant runs that year",
+    "A shortage means customers will need less power by the time it opens",
+    "Hitting the cap means that plants already in the market will not be paid",
+    "The price is fixed for one year, while the loan needs many years of income"
    ],
    "answer": 3,
-   "explain": "The incentive tops out at ₹200 crore of bonds. Every rupee beyond that is borrowed at the full rate, so the average cost climbs towards the coupon.",
-   "link": "https://www.newsminimalist.com/articles/bengalurus-rs-200-crore-bond-issue-raises-questions-on-urban-spending-priorities-2c38c14d"
+   "explain": "The auction sets the price for a single delivery year, and the cap limits the upside. Lenders prefer long contracts, which is one reason a high price can be slow to bring new supply.",
+   "link": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
   },
   {
    "cat": "infra",
-   "topic": "Who feels weak tolls first",
-   "q": "Bengaluru North's bond money goes in as viability gap funding for two elevated corridors that private operators will build and toll. Assume the bonds are repaid from the city's own escrowed revenue, as is usual. If tolls come in 20% below forecast, who is hurt first?",
+   "topic": "Equity in a hybrid annuity road (calculation)",
+   "q": "PNC Infratech's second Barabanki road package costs ₹1,987 crore under the hybrid annuity model, with the government paying 40% during construction. Suppose lenders fund 80% of the rest. Roughly how much equity must PNC put in?",
    "options": [
-    "The bondholders, because tolls repay the bonds",
-    "The private operators' shareholders, whose return depends on the tolls",
-    "The central government, which must top up its incentive",
-    "The rating agency, which must cover the shortfall"
-   ],
-   "answer": 1,
-   "explain": "The city's money is a contribution to building cost, not a claim on tolls. Traffic risk sits with the operators, equity first and then their lenders, while the city owes its bondholders whatever the traffic does.",
-   "link": "https://www.newsminimalist.com/articles/bengalurus-rs-200-crore-bond-issue-raises-questions-on-urban-spending-priorities-2c38c14d"
-  },
-  {
-   "cat": "infra",
-   "topic": "Leverage on a 7% yield (calculation)",
-   "q": "Blackstone's trust and Amazon hold $5 billion of data centres at a 7.0% initial yield, with $2.5 billion of debt. Suppose the all-in interest rate is 5.75%. Ignoring fees and tax, roughly what cash yield does the equity earn?",
-   "options": [
-    "About 7.0%",
-    "About 1.25%",
-    "About 8.25%",
-    "About 14%"
-   ],
-   "answer": 2,
-   "explain": "Rent of $350 million less interest of about $144 million leaves about $206 million on $2.5 billion of equity, or 8.25%. The lift is modest because debt costs only 1.25 points less than the assets earn.",
-   "link": "https://kalkine.com/news/announcements/blackstone-digital-infrastructure-closes-5b-data-center-deal"
-  },
-  {
-   "cat": "infra",
-   "topic": "What Amazon's guarantee leaves out",
-   "q": "The 13 data centres are on 12-year triple-net leases guaranteed by Amazon. Which risk is still mostly the owners' to carry?",
-   "options": [
-    "What the buildings are worth, and who rents them, if Amazon leaves after year 12",
-    "A rise in property tax and insurance in year 3",
-    "Repair bills during the lease",
-    "An Amazon subsidiary missing rent in year 5"
+    "₹238 crore",
+    "₹397 crore",
+    "₹159 crore",
+    "₹1,192 crore"
    ],
    "answer": 0,
-   "explain": "Triple-net means the tenant pays tax, insurance and upkeep, and the guarantee covers missed rent. Neither says anything about demand for ageing data centres once the lease ends.",
-   "link": "https://kalkine.com/news/announcements/blackstone-digital-infrastructure-closes-5b-data-center-deal"
+   "explain": "The developer's 60% share is about ₹1,192 crore, and 20% of that is about ₹238 crore. That is only 12% of the project cost, which is how one builder can carry several of these roads at once.",
+   "link": "https://indianinfrastructure.com/news/pnc-infratech-achieves-financial-closure-for-implementation-of-package-ii-of-barabanki-mustafabad-biswariya-road-project-12935476"
+  },
+  {
+   "cat": "infra",
+   "topic": "How much of a bid gets filled (calculation)",
+   "q": "In NDR InvIT's issue, institutions bid for 1.69 times the units set aside for them. Suppose units are shared in proportion to bids and nothing spills over from other investors. A pension fund bids for ₹50 crore. Roughly how much does it get?",
+   "options": [
+    "₹39 crore",
+    "₹50 crore",
+    "₹30 crore",
+    "₹85 crore"
+   ],
+   "answer": 2,
+   "explain": "₹50 crore ÷ 1.69 is about ₹30 crore. Big investors know this and may bid for more than they want, so a subscription figure can overstate real demand; ₹39 crore wrongly uses the overall 1.29 times.",
+   "link": "https://ipogyani.com/ipo/ndr-invit-trust-not-for-retails-ipo/subscription"
   },
   {
    "cat": "fin",
-   "topic": "What costlier concrete does to land (calculation)",
-   "q": "A made-up plot allows 1.5 lakh sq ft of flats that sell at ₹10,000 a sq ft. Building costs ₹5,000 a sq ft, other costs are ₹1,000, and the builder wants 20% of sales as profit. That leaves ₹30 crore for the land. If building costs rise 10%, what is the most the builder can now pay?",
+   "topic": "The cheap loan in yen (calculation)",
+   "q": "A made-up metro can borrow ₹1,000 crore for one year in rupees at 8%, or the same amount in yen at 2%. It picks yen without hedging. Over the year the yen gains 10% against the rupee. What did the yen loan really cost in rupees?",
    "options": [
-    "₹27 crore",
-    "₹30 crore, because the seller sets the price",
-    "₹15 crore",
-    "₹22.5 crore"
+    "2%",
+    "About 8%",
+    "About 10%",
+    "About 12.2%"
    ],
    "answer": 3,
-   "explain": "An extra ₹500 on 1.5 lakh sq ft is ₹7.5 crore, and it all comes off the land. A 10% cost rise cuts land value by 25% because land gets only what is left over.",
-   "link": "https://docs.google.com/document/d/1s5WHtG19Z40DMO_pu-n6jjGP2nWA_fGA_lVNWTf3rCU/edit"
+   "explain": "It owes 1,000 × 1.02 × 1.10 = ₹1,122 crore, so the cost is 12.2%, well above the 8% rupee loan. A low foreign interest rate is only cheap if the currency stays kind or the risk is hedged.",
+   "link": "https://docs.google.com/document/d/1YdoinvtbL0c138PlmHFDPEHLgR8GC8ik1AZSnNRgFgY/edit"
   },
   {
    "cat": "fin",
-   "topic": "Holding a TDR when the city opens a counter (calculation)",
-   "q": "An invented owner holds a certificate for 30,000 sq ft of transferable development rights, which builders would buy at ₹1,500 a sq ft. The city then starts selling the same extra floor space directly at ₹1,100. What is the certificate worth now?",
+   "topic": "Flats above the depot, with costlier building (calculation)",
+   "q": "Malnad Nagar's made-up metro buys the right to build 10 lakh sq ft at the pre-metro price of ₹1,400 a sq ft. The metro lifts flat prices 10% to ₹8,800, but building costs also rise 10%, from ₹4,000 to ₹4,400. Other costs stay at ₹1,000 and the builder still wants 20% of sales. What does the metro gain by selling the rights?",
    "options": [
-    "Still ₹4.5 crore, because it was issued before the new policy",
-    "At most ₹3.3 crore, a loss of at least ₹1.2 crore",
-    "Nothing, because premium FSI cancels existing certificates",
-    "More than ₹4.5 crore, because the city has confirmed that floor space is valuable"
+    "₹64 crore",
+    "₹24 crore",
+    "₹104 crore",
+    "Nothing, because the two rises cancel out"
    ],
    "answer": 1,
-   "explain": "No builder pays more than the city's own price for the same thing, so ₹1,100 becomes the ceiling. The issuer of the certificate also controls how scarce it is.",
-   "link": "https://docs.google.com/document/d/1s5WHtG19Z40DMO_pu-n6jjGP2nWA_fGA_lVNWTf3rCU/edit"
+   "explain": "The rights are now worth 8,800 − 4,400 − 1,000 − 1,760 = ₹1,640 a sq ft, a gain of ₹240, or ₹24 crore. Costlier building takes ₹40 crore out of the ₹64 crore gain in the episode.",
+   "link": "https://docs.google.com/document/d/1YdoinvtbL0c138PlmHFDPEHLgR8GC8ik1AZSnNRgFgY/edit"
   },
   {
    "cat": "fin",
-   "topic": "Pay now or in slices? (calculation)",
-   "q": "GIFT City lets a builder pay for rights in four slices of 25%: at the start, then at 12, 18 and 24 months. Paying everything upfront earns a 10% discount. On a ₹100 crore bill, a builder's money costs 13% a year. What should it do?",
+   "topic": "Reading Namma Metro's loss (calculation)",
+   "q": "Namma Metro's ₹1,710 crore loss included about ₹1,793 crore of finance costs, of which about ₹1,444 crore came from the rupee weakening against its foreign loans. Treat that part as a restatement of loans not yet due. How should a lender read the year?",
    "options": [
-    "Pay upfront, because a 10% discount beats any instalment plan",
-    "Pay upfront, because ₹90 crore is less than ₹100 crore",
-    "Pay in slices: the ₹65 crore extra paid today saves ₹75 crore later, a return of only about 10% a year",
-    "It makes no difference, because the total rights are the same"
-   ],
-   "answer": 2,
-   "explain": "Upfront costs ₹90 crore now instead of ₹25 crore, so ₹65 crore more today avoids ₹75 crore paid about 18 months later on average. That earns roughly 10% a year, less than the builder's 13% cost of money.",
-   "link": "https://docs.google.com/document/d/1s5WHtG19Z40DMO_pu-n6jjGP2nWA_fGA_lVNWTf3rCU/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Tunnels first, land sales later (calculation)",
-   "q": "A made-up new city borrows ₹800 crore at 10% to build its utility tunnels. It expects to sell ₹100 crore of development rights at the end of each year for ten years, ₹1,000 crore in all, and to use it all for the loan. Does the plan work?",
-   "options": [
-    "No: first-year interest alone is ₹80 crore, so the loan barely shrinks and about ₹480 crore is still owed after year ten",
-    "Yes: ₹1,000 crore of sales covers ₹800 crore of cost with ₹200 crore to spare",
-    "Yes: it clears the loan exactly in year eight",
-    "No: the city can never borrow against development rights"
+    "Without it the loss is about ₹266 crore; little of it is cash today, but future repayments are now bigger",
+    "Without it the metro makes a profit of about ₹266 crore, so the currency move can be ignored",
+    "The full ₹1,793 crore left the bank this year, so the metro could not pay for running its trains",
+    "The ₹1,444 crore is like depreciation: it is not cash now and never will be"
    ],
    "answer": 0,
-   "explain": "Adding up sales ignores when they arrive. Only ₹20 crore of the first ₹100 crore reduces the loan, which is why slow sales are so dangerous when the pipes have to come first.",
-   "link": "https://docs.google.com/document/d/1s5WHtG19Z40DMO_pu-n6jjGP2nWA_fGA_lVNWTf3rCU/edit"
+   "explain": "1,710 − 1,444 is about ₹266 crore. Unlike depreciation, this charge does turn into cash later: if the rupee doesn't recover, each foreign repayment costs more rupees.",
+   "link": "https://docs.google.com/document/d/1YdoinvtbL0c138PlmHFDPEHLgR8GC8ik1AZSnNRgFgY/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "A place for private money in a metro",
+   "q": "The planning report for Namma Metro's Phase 3 shows a return of about 4.7% from fares, against about 17% for the city as a whole. A private investor wants 14%. Which structure suits both sides best?",
+   "options": [
+    "The investor funds the whole line and lives on fares, since the 17% return is above 14%",
+    "The investor funds the whole line on fares, using enough debt at 8% to lift 4.7% to 14%",
+    "The investor supplies the trains for a fixed government fee, and the state keeps the passenger risk",
+    "The investor buys the city's bonds, whose coupon will match the 17% return"
+   ],
+   "answer": 2,
+   "explain": "The 17% includes time saved and other gains that never reach the metro's bank account. A fixed fee turns part of that public benefit into income an investor can count on; debt at 8% on a 4.7% asset would only make returns worse.",
+   "link": "https://docs.google.com/document/d/1YdoinvtbL0c138PlmHFDPEHLgR8GC8ik1AZSnNRgFgY/edit"
   },
   {
    "cat": "review",
-   "topic": "Coverage after borrowing more (earlier miss, new wording)",
-   "q": "A road operator has EBIT of ₹450 crore and interest of ₹150 crore. It borrows 50% more at the same rate to buy another road, which lifts EBIT by 20%. What is its interest coverage now?",
+   "topic": "When yields fall (earlier miss, new wording)",
+   "q": "An invented transmission InvIT pays ₹9 a unit each year and trades at ₹100. The RBI cuts rates, and buyers now accept a yield of 8% instead of 9%. If the payout stays the same, roughly where does the unit price settle?",
    "options": [
-    "3.0 times, because both profit and debt grew",
-    "3.6 times",
-    "2.0 times",
-    "2.4 times"
+    "₹101",
+    "₹89",
+    "₹108",
+    "₹112.50"
    ],
    "answer": 3,
-   "explain": "Interest rises to ₹225 crore and EBIT to ₹540 crore, so coverage falls from 3.0 to 2.4 times. Coverage drops whenever interest grows faster than profit, even if the purchase adds profit."
+   "explain": "Price is payout divided by yield: 9 ÷ 0.08 = ₹112.50. A one-point move in yield changes the price by far more than 1%, and in the opposite direction."
   }
  ]
 }
