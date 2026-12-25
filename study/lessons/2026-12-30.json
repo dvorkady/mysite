@@ -1,0 +1,95 @@
+{
+ "week": 4,
+ "kind": "Indian case",
+ "title": "Power Grid, IRB and Indus Towers on six ratios",
+ "titleHtml": "Power Grid, IRB and Indus Towers on <i>six</i> ratios",
+ "lead": "Three businesses you've already read, side by side. The ratios show how a regulated transmission company, a toll road developer and a tower company differ in risk and return.",
+ "duration": "1 hour · the three companies' reports open",
+ "blocks": [
+  {
+   "type": "box",
+   "items": [
+    "<strong>Sources:</strong> Power Grid <a href=\"https://www.powergrid.in/en/annual-reports\">annual reports</a> and <a href=\"https://www.powergrid.in/sites/default/files/press_document/Press%20release%20Q4%20FY26%20%20FY26_%20FINAL_0.pdf\">Q4 FY26 press release</a>; <a href=\"https://www.irb.co.in/home/wp-content/uploads/2026/08/2.-IRBIDL-IR-2026_Final-Web.pdf\">IRB Annual Report 2025-26</a>; Indus Towers <a href=\"https://nsearchives.nseindia.com/corporate/BHARTIINFRATEL_30042026221506_SEQuarterlyReport30042026.pdf\">Q4 FY26 quarterly report</a> and <a href=\"https://www.industowers.com/wp-content/uploads/2026/07/Indus-IR-fq-2026.pdf\">Annual Report 2025-26</a>.",
+    "<strong>Use FY26 (Apr 2025 to Mar 2026), consolidated, for all three.</strong> Write down the page for every figure."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–35",
+     "text": "For each company, collect revenue, EBITDA, EBIT, interest, net income, net debt, equity and capex. Indus reports net debt with and without leases: use both."
+    },
+    {
+     "min": "35–50",
+     "text": "Work out six ratios for each: EBITDA margin, net debt to EBITDA, interest cover, ROCE, ROE and capex ÷ revenue (capital intensity)."
+    },
+    {
+     "min": "50–60",
+     "text": "Answer the questions below."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Before you calculate: which company would you expect to have the highest EBITDA margin?",
+   "options": [
+    "Power Grid",
+    "IRB",
+    "Indus Towers"
+   ],
+   "answer": 0,
+   "explain": "Transmission lines cost little to run once built. Power Grid's FY25 highlights show EBITDA of ₹40,531 crore on revenue of ₹45,792 crore, about 89%. Indus's FY26 margin is about 55% (₹17,976 crore on ₹32,493 crore), because it pays for land leases, power and maintenance at each site."
+  },
+  {
+   "type": "mcq",
+   "q": "Indus's FY26 capex was ₹8,817 crore on revenue of ₹32,493 crore. What is its capital intensity?",
+   "options": [
+    "About 12%",
+    "About 27%",
+    "About 55%",
+    "About 85%"
+   ],
+   "answer": 1,
+   "explain": "8,817 ÷ 32,493 = 27%. Compare that with Power Grid's FY25 capex of ₹26,255 crore on revenue of ₹45,792 crore, about 57%."
+  },
+  {
+   "type": "h",
+   "text": "Answer as you go"
+  },
+  {
+   "type": "open",
+   "q": "IRB's FY26 net margin looks low next to its FY25 margin. Why should you be careful comparing those two years?",
+   "answer": [
+    "FY25 profit included a large one-off gain (you found it in Week 2). A ratio built on a one-off year says nothing about the recurring business. Use FY26, or strip the exceptional item out of FY25 first."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Which company carries the most leverage, and does that make it the riskiest? Use at least two of your ratios.",
+   "answer": [
+    "No single answer: it depends on your numbers. A strong answer links leverage to how certain the cash flows are. Power Grid's regulated returns support more debt than a business with traffic risk or one big weak customer can."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "A six-by-three ratio table in your log, with a page reference for every input.",
+    "One sentence per company on what its ratios say."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "POWERGRID FY 2024-25 performance highlights",
+   "by": "Power Grid Corporation",
+   "url": "https://www.powergrid.in/IntegratedAnnualReportFY2024-25/IntegratedAnnualReportFY2024-25.html",
+   "why": "One page of headline numbers to cross-check your inputs."
+  }
+ ]
+}

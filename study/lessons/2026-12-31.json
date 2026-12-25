@@ -1,0 +1,76 @@
+{
+ "week": 4,
+ "kind": "Concept and quiz",
+ "title": "Free cash flow and capital intensity, then a quiz",
+ "titleHtml": "Free cash flow and capital <i>intensity</i>, then a quiz",
+ "lead": "Profit ratios tell you how good a business is. Free cash flow tells you how much of that is actually available to lenders and shareholders after the assets are kept and grown.",
+ "duration": "1 hour · 20 minutes of it is a quiz with Claude",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–20",
+     "text": "Read the notes below and answer the two questions."
+    },
+    {
+     "min": "20–25",
+     "text": "Take Wednesday's capex numbers and work out free cash flow for each company (operating cash flow − capex, from their cash flow statements)."
+    },
+    {
+     "min": "25–45",
+     "text": "Quiz. Post \"quiz\" in the study thread. Claude asks 12 questions on Monday to Wednesday, one at a time. No notes."
+    },
+    {
+     "min": "45–60",
+     "text": "Rework every miss. It's New Year's Eve, so stop on time."
+    }
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Notes"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Free cash flow (FCF)</strong> = operating cash flow − capex. The cash left after the business keeps and grows its assets.",
+    "<strong>Capital intensity</strong> = capex ÷ revenue. High intensity means a lot of each rupee of revenue goes straight back into assets.",
+    "Split capex into <strong>maintenance</strong> (keeping today's assets running) and <strong>growth</strong> (new assets). Negative FCF from growth capex can be healthy; negative FCF from maintenance alone is a warning.",
+    "<strong>FCF to EBITDA</strong> shows how much operating profit turns into free cash. In growth phases it can be low or negative for years."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "A transmission company has EBITDA of 900, operating cash flow of 750 and capex of 1,100, almost all for new lines. What should an investor conclude first?",
+   "options": [
+    "The company is failing",
+    "FCF is −350 because of growth capex. Check that the new lines earn a regulated return and how the gap is funded",
+    "Ignore capex, because EBITDA is high",
+    "Capex is too low"
+   ],
+   "answer": 1,
+   "explain": "Negative FCF in a build-out is normal for infrastructure. The questions are whether the new assets will earn a return and whether the funding (debt or equity) is sustainable."
+  },
+  {
+   "type": "open",
+   "q": "Why might Indus Towers report higher FCF relative to EBITDA than Power Grid?",
+   "answer": [
+    "Indus's capex is lower relative to revenue (about 27% against roughly 57% at Power Grid in FY25), so more of its operating cash is left after capex. Power Grid is in a heavy build-out of new transmission lines. Check both against the cash flow statements."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Quiz score out of 12.",
+    "FCF for all three companies in your ratio table.",
+    "Weak-spots list updated."
+   ]
+  }
+ ],
+ "later": []
+}

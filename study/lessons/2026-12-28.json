@@ -1,0 +1,96 @@
+{
+ "week": 4,
+ "kind": "Concept",
+ "title": "Leverage, coverage and return on capital",
+ "titleHtml": "Leverage, coverage and <i>return</i> on capital",
+ "lead": "Ratios turn a model into a judgement. This week you learn the six that infrastructure investors and lenders check first, starting today with how much debt a company carries, whether it can pay the interest, and what it earns on the capital it ties up.",
+ "duration": "1 hour · first 15 minutes are the critique of last week's essay",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Essay critique. Paste your Week 3 essay in the study thread. Claude critiques the argument only. Fix it and publish."
+    },
+    {
+     "min": "15–35",
+     "text": "Read the notes below and learn each ratio's formula and what a lender reads into it."
+    },
+    {
+     "min": "35–60",
+     "text": "Work the example by hand, then answer the questions."
+    }
+   ]
+  },
+  {
+   "type": "h",
+   "text": "The ratios"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Net debt to EBITDA</strong> (leverage): how many years of operating cash profit it would take to repay debt. Regulated utilities and contracted assets often run 4 to 6x; a merchant business would worry lenders at that level.",
+    "<strong>Interest cover</strong> = EBITDA ÷ interest (or EBIT ÷ interest, which is stricter). How many times over the company can pay its interest bill.",
+    "<strong>Return on capital employed (ROCE)</strong> = EBIT ÷ (equity + net debt). What the business earns on all the money tied up in it, before financing choices.",
+    "<strong>Return on equity (ROE)</strong> = net income ÷ equity. What shareholders earn. Debt pushes ROE above ROCE when the business earns more than its borrowing costs."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Worked example (₹ crore, the Year 2 company from Week 3)"
+  },
+  {
+   "type": "box",
+   "items": [
+    "EBITDA 975, EBIT 645, interest 165, net income 360. Closing debt 3,100, closing cash 120, closing equity 2,760."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Work out net debt to EBITDA, interest cover (EBITDA basis), ROCE and ROE.",
+   "answer": [
+    "Net debt = 3,100 − 120 = 2,980. Net debt to EBITDA = 2,980 ÷ 975 = <strong>3.1x</strong>.",
+    "Interest cover = 975 ÷ 165 = <strong>5.9x</strong>.",
+    "ROCE = 645 ÷ (2,760 + 2,980) = 645 ÷ 5,740 = <strong>11.2%</strong>.",
+    "ROE = 360 ÷ 2,760 = <strong>13.0%</strong>. ROE is above ROCE because the debt costs about 5% while the business earns about 11% on it."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "A company's ROCE is 8% and it borrows at 10%. What happens to ROE as it adds more debt?",
+   "options": [
+    "ROE rises",
+    "ROE falls",
+    "ROE is unchanged",
+    "ROE becomes negative straight away"
+   ],
+   "answer": 1,
+   "explain": "Each extra rupee of debt costs 10% but earns only 8%, so the shortfall comes out of shareholders' returns. Leverage helps ROE only when the business earns more than debt costs."
+  },
+  {
+   "type": "mcq",
+   "q": "Interest cover on an EBITDA basis is 5.9x. On an EBIT basis it is 3.9x. Which does a cautious lender prefer, and why?",
+   "options": [
+    "EBITDA basis, because it is higher",
+    "EBIT basis, because depreciation stands in for the money needed to keep the assets running",
+    "Neither, only net income matters",
+    "They mean the same thing"
+   ],
+   "answer": 1,
+   "explain": "EBITDA ignores the cost of wearing out the assets. For capital-heavy businesses, EBIT cover is the more conservative test."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Week 3 essay critiqued, fixed and published.",
+    "The four ratios and their formulas written from memory in your log."
+   ]
+  }
+ ],
+ "later": []
+}

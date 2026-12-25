@@ -1,0 +1,38 @@
+{
+ "week": 4,
+ "kind": "Sunday essay",
+ "title": "Essay: three infrastructure companies, three business models",
+ "titleHtml": "Essay: three companies, three <i>business models</i>",
+ "lead": "Write 600 to 800 words from Friday's outline. Write alone, with no AI drafting.",
+ "duration": "2 hours",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "How to approach it"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Open with your thesis in the first two sentences.",
+    "Give each company a paragraph: who pays it, how the price is set, and the ratio that best shows its risk.",
+    "Compare them directly in at least one paragraph, using your table.",
+    "End with which one you would lend to, and which you would own equity in, and why."
+   ]
+  },
+  {
+   "type": "box",
+   "items": [
+    "On Monday 4 January, the first 15 minutes are Claude's critique of the <strong>argument</strong> only. Week 5 starts the Valuation phase."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Draft essay saved.",
+    "Word count between 600 and 800.",
+    "Week 4 total: 5 weekday hours + 4.5 weekend hours = 9.5."
+   ]
+  }
+ ],
+ "later": []
+}

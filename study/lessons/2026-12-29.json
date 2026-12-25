@@ -1,0 +1,87 @@
+{
+ "week": 4,
+ "kind": "Excel drill",
+ "title": "Excel drill: a ratio dashboard with a scenario switch",
+ "titleHtml": "Excel drill: a ratio dashboard with a <i>scenario</i> switch",
+ "lead": "One drop-down cell should flip the whole model between base, upside and downside cases. Today you build that switch with data validation and CHOOSE.",
+ "duration": "1 hour · Excel open",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–10",
+     "text": "Read Microsoft's pages on <a href=\"https://support.microsoft.com/en-us/excel/get-started/create-a-drop-down-list\">creating a drop-down list</a> and the <a href=\"https://support.microsoft.com/en-us/excel/functions/choose-function\">CHOOSE function</a>."
+    },
+    {
+     "min": "10–20",
+     "text": "Paste the inputs below. Turn the \"Scenario chosen\" cell into a drop-down allowing only 1, 2 or 3."
+    },
+    {
+     "min": "20–40",
+     "text": "Add a \"live\" column: <code>=CHOOSE($B$5, B2, C2, D2)</code> for each assumption. Every formula in the model reads the live column, never the scenario columns directly."
+    },
+    {
+     "min": "40–60",
+     "text": "Project revenue and EBITDA for FY27 to FY29 from the live inputs, then add a small dashboard: EBITDA margin, revenue growth and EBITDA for each year. Flip the switch and watch it change."
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "text": "Input,Base,Upside,Downside\nRevenue growth,8%,12%,4%\nEBITDA margin,85%,87%,80%\nStarting revenue (FY26),1120,,\nScenario chosen (1 = Base 2 = Upside 3 = Downside),1,,"
+  },
+  {
+   "type": "mcq",
+   "q": "With the switch on Downside (3), what is FY27 EBITDA?",
+   "options": [
+    "1,028",
+    "932",
+    "1,091",
+    "896"
+   ],
+   "answer": 1,
+   "explain": "Revenue 1,120 × 1.04 = 1,164.8. EBITDA at 80% = 931.8, so about 932."
+  },
+  {
+   "type": "mcq",
+   "q": "Why should every formula read the live column instead of pointing at the Base column directly?",
+   "options": [
+    "It makes the file smaller",
+    "So one switch changes the whole model and no formula is left stuck on one case",
+    "Excel requires it",
+    "It's only a style preference"
+   ],
+   "answer": 1,
+   "explain": "A formula that points at the Base column ignores the switch. That's a classic audit finding: the downside case looks fine because half the model never moved."
+  },
+  {
+   "type": "reveal",
+   "summary": "Check all your answers",
+   "items": [
+    "Base: FY27 revenue 1,209.6, EBITDA 1,028.2. FY28 revenue 1,306.4, EBITDA 1,110.4. FY29 revenue 1,410.9, EBITDA 1,199.3.",
+    "Upside: FY27 revenue 1,254.4, EBITDA 1,091.3. Downside: FY27 revenue 1,164.8, EBITDA 931.8."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W04_scenario_dashboard.xlsx.",
+    "Optional: paste a screenshot in the study thread for a formula check."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "CHOOSE function",
+   "by": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/excel/functions/choose-function",
+   "why": "The index-and-list syntax, with examples."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "week": 4,
+ "kind": "Review",
+ "title": "Review, essay outline, frontier watch",
+ "titleHtml": "Review, essay outline, <i>frontier</i> watch",
+ "lead": "New Year's Day. Take it off if you like and skip the session rather than doubling up. If you're working, review the week, outline Sunday's essay and set an AI reviewer loose on your model.",
+ "duration": "1 hour, or a day off",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–20",
+     "text": "Review with Claude. Post \"review\" in the study thread with your ratio table and weak-spots list."
+    },
+    {
+     "min": "20–35",
+     "text": "Essay outline. The angle: <strong>three infrastructure companies, three business models</strong>. A one-line thesis and three points, one per company, built on your ratios. Write it yourself."
+    },
+    {
+     "min": "35–60",
+     "text": "Frontier watch. Upload last Saturday's Power Grid model to an AI tool and ask it to audit the model for errors. Save its list. You'll compare it with your own audit tomorrow."
+    }
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Your essay thesis, in one sentence.",
+   "answer": [
+    "No model answer: this is yours. A strong thesis says what drives each company's risk (regulation, traffic, tenants), not just that they differ."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Essay outline saved.",
+    "AI reviewer's findings saved for tomorrow.",
+    "Week 4 hours logged in column M of the plan sheet."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "Financial modelling with AI: Part 1",
+   "by": "Liam Bastick, FM magazine",
+   "url": "https://www.fm-magazine.com/news/2025/may/financial-modelling-with-ai-part-1/",
+   "why": "The kinds of mistakes AI makes in models, to watch for in its audit of yours."
+  }
+ ]
+}

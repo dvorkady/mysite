@@ -1,0 +1,63 @@
+{
+ "week": 4,
+ "kind": "Saturday build",
+ "title": "Audit the model with Claude and write down your assumptions",
+ "titleHtml": "Build: audit the model and write the <i>assumptions</i>",
+ "lead": "The first month ends with a model you can defend. Audit it yourself, compare with the AI reviewer and Claude, fix every error, and write down every assumption.",
+ "duration": "2.5 hours · audit it yourself first",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Steps"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "text": "Your own audit first, using the <a href=\"https://corporatefinanceinstitute.com/resources/financial-modeling/common-causes-imbalanced-3-statement-models\">10 common causes of imbalance</a> as a checklist: hard-coded numbers in forecasts, wrong signs, broken links, totals that miss a row."
+    },
+    {
+     "text": "Add checks to the model: balance check, cash at or above zero, debt never negative. Each one shows TRUE or FALSE at the top of the Outputs sheet."
+    },
+    {
+     "text": "Compare your list with yesterday's AI findings. Log what it caught that you missed, and what it got wrong."
+    },
+    {
+     "text": "Post the model in the study thread for Claude's audit. Fix every error found."
+    },
+    {
+     "text": "Write an assumptions sheet: each input, its value, its source or reason, and how confident you are (high, medium, low)."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "The AI reviewer flags 10 issues. You confirm 4 are real, 3 are wrong and 3 are matters of style. What goes in your log?",
+   "options": [
+    "Only the 4 real ones",
+    "All 10, each marked real, wrong or style, plus anything you found that it missed",
+    "Nothing: the model is fixed",
+    "Only the 3 wrong ones"
+   ],
+   "answer": 1,
+   "explain": "The point of the exercise is to learn where AI review helps and where it misleads. You'll repeat this in Week 15 and compare."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Model saved as W04_powergrid_audited.xlsx, with all checks TRUE.",
+    "Assumptions sheet complete.",
+    "AI-versus-own audit log written."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "Build an Error Free Model",
+   "by": "Financial Edge Training",
+   "url": "https://www.fe.training/free-resources/financial-modeling/build-an-error-free-model/",
+   "why": "Habits that stop errors getting in: one formula per row, checks built in from the start."
+  }
+ ]
+}
