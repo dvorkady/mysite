@@ -1,211 +1,419 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "week": 3,
  "questions": [
   {
    "cat": "study",
-   "topic": "An input that stops halfway",
-   "q": "An AI tool builds a toll road model in which all spare cash goes to repaying the loan early. You cut traffic growth from 6% to 3%. Revenue, EBITDA and tax fall, but the closing loan balance is the same in every year. What is the most likely fault?",
+   "topic": "One year, start to finish (calculation)",
+   "q": "A made-up road company opens the year with ₹100 crore of cash and a ₹1,000 crore loan at 8%, charged on the opening balance. Revenue is ₹600 crore, running costs ₹200 crore, depreciation ₹120 crore and tax 25%. It spends ₹150 crore on capex, repays ₹100 crore of the loan and pays ₹50 crore of dividends. What is closing cash?",
    "options": [
-    "Nothing, because a loan follows its own fixed repayment timetable",
-    "The debt schedule holds typed-in numbers instead of formulas",
-    "Depreciation should have been cut in line with the lower traffic",
-    "The tax line should have stayed the same as before the change"
-   ],
-   "answer": 1,
-   "explain": "With a cash sweep, less cash must mean slower repayment and a higher loan balance. If the balance does not move, the link from cash to debt has been broken by pasted values.",
-   "link": "https://arxiv.org/pdf/2610.31711"
-  },
-  {
-   "cat": "study",
-   "topic": "A check that says OK",
-   "q": "An AI-built model has one balance check: it adds up the yearly differences between assets and liabilities plus equity, and shows OK if the total is below ₹1 crore. Year 2 is out by +₹40 crore and year 5 by −₹40 crore. What happens, and what is the fix?",
-   "options": [
-    "It shows an error; delete the check until years 2 and 5 are fixed",
-    "It shows OK, rightly, because the two errors have corrected each other",
-    "It shows an error; raise the limit from ₹1 crore to ₹50 crore",
-    "It shows OK, wrongly; test the size of the gap in each year separately"
-   ],
-   "answer": 3,
-   "explain": "The two gaps cancel in the total, so the check passes on a broken model. Test the absolute difference year by year, and break the model on purpose once to see the check fail.",
-   "link": "https://arxiv.org/pdf/2610.31711"
-  },
-  {
-   "cat": "study",
-   "topic": "Depreciation a year too early (calculation)",
-   "q": "A ₹1,200 crore power line starts work at the end of year 2 and lasts 30 years, straight-line. An AI tool wrongly starts depreciation in year 2 instead of year 3. Tax is 25%, paid in cash, and the company has other taxable profit. How are the model's year 2 figures wrong?",
-   "options": [
-    "Profit is ₹30 crore too low and cash is ₹10 crore too high",
-    "Profit is ₹40 crore too low and cash is ₹40 crore too low",
-    "Profit is ₹30 crore too low and cash is ₹30 crore too low",
-    "Profit is ₹40 crore too low and cash is unchanged"
+    "₹70 crore",
+    "₹120 crore",
+    "₹50 crore",
+    "₹170 crore"
    ],
    "answer": 0,
-   "explain": "The extra depreciation is 1,200 ÷ 30 = ₹40 crore. It cuts tax by ₹10 crore, so profit falls by ₹30 crore while cash looks ₹10 crore better than it should."
+   "explain": "Pre-tax profit is 600 − 200 − 120 − 80 = 200, so net profit is 150. Then 100 + 150 + 120 − 150 − 100 − 50 = ₹70 crore. ₹50 crore comes from forgetting that interest lowers tax."
   },
   {
    "cat": "study",
-   "topic": "The asset base drives the profit (calculation)",
-   "q": "An invented regulator lets a power utility earn 15% on equity, with equity set at 30% of the net asset base at the start of each year. The base is ₹10,000 crore. This year the utility adds ₹2,400 crore of new lines and charges ₹400 crore of depreciation. How much does its allowed profit rise next year?",
+   "topic": "A credit line that fills and empties (calculation)",
+   "q": "Your model must always hold at least ₹40 crore of cash, using a credit line to fill any gap. In year 1, cash before the credit line is −₹60 crore. In year 2, cash before repaying the credit line is ₹130 crore, after all interest. How much of the credit line is still drawn at the end of year 2?",
    "options": [
-    "₹108 crore",
+    "₹30 crore",
+    "₹60 crore",
+    "₹10 crore",
+    "Nothing"
+   ],
+   "answer": 2,
+   "explain": "Year 1 needs ₹100 crore to get from −60 to the ₹40 crore minimum. In year 2 only 130 − 40 = ₹90 crore is free to repay it, so ₹10 crore stays drawn."
+  },
+  {
+   "cat": "study",
+   "topic": "Paid in stages (calculation)",
+   "q": "A contractor like KCC gets ₹300 crore of work certified this year. The work cost ₹240 crore, all paid in cash, and the client has paid only ₹210 crore so far. Ignoring tax, how does your model's year-end balance sheet change?",
+   "options": [
+    "Cash −₹30 crore, receivables +₹90 crore, equity −₹30 crore",
+    "Cash +₹60 crore, receivables unchanged, equity +₹60 crore",
+    "Cash −₹30 crore, receivables +₹90 crore, equity +₹60 crore",
+    "Cash −₹30 crore, receivables +₹30 crore, equity unchanged"
+   ],
+   "answer": 2,
+   "explain": "Profit is 300 − 240 = ₹60 crore, although cash fell by 240 − 210 = ₹30 crore. The unpaid ₹90 crore is an asset, so both sides rise by ₹60 crore.",
+   "link": "https://indianinfrastructure.com/news/kcc-buildcon-receives-loas-for-packages-c-6a-c-5a-under-haryana-palwal-sonipat-orbital-rail-corridor-project-in-haryana-12943156"
+  },
+  {
+   "cat": "study",
+   "topic": "Reading the pattern and the direction",
+   "q": "Your model's assets exceed liabilities plus equity by ₹25 crore in year 1, ₹50 crore in year 2 and ₹75 crore in year 3. The company pays a ₹25 crore dividend every year. Which single mistake fits?",
+   "options": [
+    "Opening cash was typed in ₹25 crore too high in the first year",
+    "The dividend reduces retained earnings but is missing from cash flow",
+    "The dividend reduces cash but is never taken off retained earnings",
+    "The dividend is wrongly charged as an expense and also paid in cash"
+   ],
+   "answer": 1,
+   "explain": "A steadily growing gap means a yearly item is missing from one place. Assets are too high, so it is cash that has not fallen. The reverse mistake gives a gap in the other direction, and a wrong opening balance gives a constant gap.",
+   "link": "https://corporatefinanceinstitute.com/resources/financial-modeling/common-causes-imbalanced-3-statement-models"
+  },
+  {
+   "cat": "study",
+   "topic": "When the opening balance misleads (calculation)",
+   "q": "A company with no debt draws a ₹600 crore loan at 10% on 1 October. Its year ends on 31 March and tax is 25%. Your schedule charges interest only on the opening balance for the year. How wrong is this year's net profit?",
+   "options": [
+    "₹45 crore too high",
+    "₹22.5 crore too high",
+    "₹30 crore too high",
+    "Correct, as interest starts next year"
+   ],
+   "answer": 1,
+   "explain": "Opening debt is zero, so the model charges nothing. Six months of interest is ₹30 crore, or ₹22.5 crore after tax. The opening-balance shortcut needs a fix in years with large new loans.",
+   "link": "https://www.fe.training/free-resources/financial-modeling/debt-schedule/"
+  },
+  {
+   "cat": "study",
+   "topic": "A falling average (calculation)",
+   "q": "A tower company has 100 towers and 162 tenants, close to Indus Towers' average of 1.62 tenants a tower. It builds 20 more towers with one tenant each, and nobody leaves the old ones. What happens to the average, and how should you read it?",
+   "options": [
+    "Falls to about 1.52; tenants are leaving, so contracted revenue is shrinking",
+    "Stays at 1.62; every new tower arrived with a tenant already signed up",
+    "Falls to 1.35; the new towers are splitting the same tenants between them",
+    "Falls to about 1.52; new towers dilute it, and the old ones earn the same"
+   ],
+   "answer": 3,
+   "explain": "The new average is 182 ÷ 120 = 1.52. It falls although no tenant left and total rent rose, so check tenants per tower alongside the number of towers.",
+   "link": "https://nsearchives.nseindia.com/corporate/BHARTIINFRATEL_30042026221506_SEQuarterlyReport30042026.pdf"
+  },
+  {
+   "cat": "study",
+   "topic": "Interest while building (calculation)",
+   "q": "A company borrows ₹1,000 crore at 9% to build a power line and pays the first year's interest in cash. The line is not finished. Interest should be added to the cost of the line, but your model charges it as an expense. Ignoring tax, what is wrong at the end of year 1?",
+   "options": [
+    "Profit and assets are both ₹90 crore too low; cash is right",
+    "Profit and cash are both ₹90 crore too low; assets are right",
+    "Nothing is wrong, because the interest was really paid in cash",
+    "Profit is ₹90 crore too low; assets are ₹90 crore too high"
+   ],
+   "answer": 0,
+   "explain": "The cash left either way. Adding interest to the asset moves the cost into later years as depreciation, so expensing it now understates both profit and the value of the line."
+  },
+  {
+   "cat": "study",
+   "topic": "What an unfinished asset base tells you",
+   "q": "Two regulated power utilities each have ₹50,000 crore of assets. At A, ₹5,000 crore is still under construction; at B, ₹20,000 crore is. The regulator pays a return only on lines in service. What does this suggest, if their lines and funding are otherwise similar?",
+   "options": [
+    "B earns less today, with more growth to come if its lines finish on time",
+    "A will grow faster, because it has less construction left to pay for",
+    "B earns more today, because it has the larger investment programme",
+    "Both earn the same today, because their total assets are equal"
+   ],
+   "answer": 0,
+   "explain": "Only ₹30,000 crore of B's assets earn a return now, against ₹45,000 crore at A. B's unfinished lines are future profit, but it carries the risk of delay and funding cost until then."
+  },
+  {
+   "cat": "study",
+   "topic": "A dividend the cash cannot support (calculation)",
+   "q": "Your model pays out 70% of net profit. This year net profit is ₹100 crore, depreciation is ₹50 crore, and a ₹120 crore loan repayment falls due. There is no capex, no change in working capital and no spare cash at the start. What does the model have to do?",
+   "options": [
+    "Borrow ₹20 crore, to top up the loan repayment",
+    "Borrow ₹90 crore, as profit cannot cover the repayment",
+    "Borrow ₹40 crore, in effect to help pay the dividend",
+    "Nothing, because ₹30 crore of profit is left over"
+   ],
+   "answer": 2,
+   "explain": "Cash is 100 + 50 − 120 = ₹30 crore, but the dividend is ₹70 crore. A payout set as a share of profit ignores repayments, which is why lenders and InvITs look at cash instead."
+  },
+  {
+   "cat": "infra",
+   "topic": "What the contractor really earns (calculation)",
+   "q": "KCC Buildcon's larger package on the Haryana Orbital Rail Corridor is worth ₹947 crore including GST. Suppose GST is 18%. Roughly how much of that should your model show as KCC's revenue over the contract?",
+   "options": [
+    "About ₹803 crore",
+    "About ₹1,117 crore",
+    "₹947 crore",
+    "About ₹777 crore"
+   ],
+   "answer": 0,
+   "explain": "GST is collected for the government, so it is not revenue: 947 ÷ 1.18 = about ₹803 crore. Taking 18% off ₹947 crore gives ₹777 crore, which is too low because the tax was added to the smaller number.",
+   "link": "https://indianinfrastructure.com/news/kcc-buildcon-receives-loas-for-packages-c-6a-c-5a-under-haryana-palwal-sonipat-orbital-rail-corridor-project-in-haryana-12943156"
+  },
+  {
+   "cat": "infra",
+   "topic": "If the freight trains stay away",
+   "q": "Suppose the Haryana Orbital Rail Corridor opens on time, but freight traffic is 40% below forecast. KCC built two sections under a construction contract, paid in stages. Who takes the hit?",
+   "options": [
+    "The rail company that owns the line, and whoever funds it",
+    "Nobody, because the cost was fixed when the contracts were awarded",
+    "KCC, whose final payments depend on trains using its sections",
+    "KCC and the owner equally, as both signed the contract"
+   ],
+   "answer": 0,
+   "explain": "A construction contractor is paid for the work and takes cost and delay risk. Traffic risk stays with the owner. Under a toll-type concession, the developer could have carried it.",
+   "link": "https://indianinfrastructure.com/news/kcc-buildcon-receives-loas-for-packages-c-6a-c-5a-under-haryana-palwal-sonipat-orbital-rail-corridor-project-in-haryana-12943156"
+  },
+  {
+   "cat": "infra",
+   "topic": "What a price change is worth (calculation)",
+   "q": "Amazon will buy 1,872 MW from Vistra's Beaver Valley nuclear plant for 20 years. The price is undisclosed. Suppose the plant delivers 90% of its maximum output over a year. At full volume, roughly how much is each extra $10 per MWh worth to Vistra a year?",
+   "options": [
+    "About $15 million",
+    "About $1.5 billion",
+    "About $164 million",
+    "About $148 million"
+   ],
+   "answer": 3,
+   "explain": "1,872 MW × 8,760 hours × 90% is about 14.8 million MWh, and $10 on each is about $148 million. $164 million assumes the plant never stops.",
+   "link": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+  },
+  {
+   "cat": "infra",
+   "topic": "What Vistra gives up",
+   "q": "Most corporate power deals pay for new wind or solar farms. Here Amazon contracts for the output of a nuclear plant that already runs, for 20 years. If the contract price is largely fixed, what trade has Vistra made?",
+   "options": [
+    "A higher market price, because the deal adds new supply to the grid",
+    "A one-off sale of the plant, with Amazon taking over how it is run",
+    "Steadier income for 20 years, giving up gains if market prices soar",
+    "Steadier income for 20 years, passing breakdown risk on to Amazon"
+   ],
+   "answer": 2,
+   "explain": "A long contract swaps uncertain market prices for predictable income, which usually helps with borrowing. Vistra still has to run the plant, and the deal itself adds no new supply.",
+   "link": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+  },
+  {
+   "cat": "infra",
+   "topic": "Two hours or eight? (calculation)",
+   "q": "NHPC's planned 1,000 MW pumped storage plant in Odisha costs ₹7,732 crore. Suppose it can run for 8 hours, and that batteries cost ₹1.2 crore per MWh. A state needs 1,000 MW of storage. On upfront cost alone, which is cheaper?",
+   "options": [
+    "Batteries for both, as they can be built in small blocks",
+    "Pumped storage for both, as it costs under ₹1 crore per MWh",
+    "Batteries for a 2-hour need, pumped storage for an 8-hour need",
+    "Pumped storage for a 2-hour need, batteries for an 8-hour need"
+   ],
+   "answer": 2,
+   "explain": "Batteries cost about ₹2,400 crore for 2 hours and ₹9,600 crore for 8. Pumped storage costs ₹7,732 crore whichever you use, so it needs long hours to pay off.",
+   "link": "https://indianinfrastructure.com/news/odisha-clears-rs-84614-billion-investment-proposals-across-sectors-12943219"
+  },
+  {
+   "cat": "infra",
+   "topic": "When buyers want a higher yield (calculation)",
+   "q": "Blackstone's trust and Amazon hold $5 billion of data centres at a 7.0% initial yield, with $2.5 billion of debt. Suppose rents and debt stay the same, but buyers of such buildings start asking for an 8.0% yield. What happens to the value of the equity?",
+   "options": [
+    "It is unchanged, as the rent is fixed",
+    "It falls by about 1%",
+    "It falls by about 12.5%",
+    "It falls by about 25%"
+   ],
+   "answer": 3,
+   "explain": "Rent of $350 million at 8% is worth about $4.375 billion. The $625 million fall lands entirely on $2.5 billion of equity. A guaranteed rent does not guarantee the building's price.",
+   "link": "https://kalkine.com/news/announcements/blackstone-digital-infrastructure-closes-5b-data-center-deal"
+  },
+  {
+   "cat": "infra",
+   "topic": "Paid to switch off (calculation)",
+   "q": "In the largest US grid's latest auction, capacity cost about $338 per MW-day. Suppose a data centre could avoid 100 MW of that charge by cutting its grid use on the hottest days, running backup power that costs it $8 million a year. Is it worth doing?",
+   "options": [
+    "Yes, it saves about $12 million a year after the backup cost",
+    "No, it avoids about $1 million a year in charges",
+    "No, it avoids only about $34,000 a year in charges",
+    "Yes, it saves about $4 million a year after the backup cost"
+   ],
+   "answer": 3,
+   "explain": "100 × 338 × 365 is about $12.3 million of charges avoided, less $8 million. High capacity prices reward customers who can cut use, as well as anyone who builds plants.",
+   "link": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+  },
+  {
+   "cat": "infra",
+   "topic": "Room for a deal (calculation)",
+   "q": "Western Australia is buying the Arc freight rail network from Brookfield for A$3.1 billion. Suppose it earns a flat A$250 million a year for ever, Brookfield's fund needs 9% and the state is content with 5%. What does this say about the price?",
+   "options": [
+    "It suits only the state: worth about A$5 billion to either side",
+    "It suits both: worth about A$2.8 billion to the fund and A$5 billion to the state",
+    "It suits only the fund: worth about A$2.8 billion to either side",
+    "It suits neither: worth about A$2.3 billion to the fund and A$1.3 billion to the state"
+   ],
+   "answer": 1,
+   "explain": "250 ÷ 9% is about A$2.8 billion and 250 ÷ 5% is A$5 billion, so any price in between leaves both better off. The state's lower rate is partly taxpayers carrying the risk.",
+   "link": "https://thedcn.com.au/news/wa-government-strikes-3.1-billion-deal-to-buy-back-arc-infrastructure"
+  },
+  {
+   "cat": "infra",
+   "topic": "Two packages, two boxes",
+   "q": "PNC Infratech is building the Barabanki to Biswariya highway in two packages, each with its own project company and loan. Suppose package II runs a year late and over budget, while package I is on track. Assume no guarantees between the two. What is the main way package I's lenders could still be hurt?",
+   "options": [
+    "Package II's lenders can seize package I's annuity payments",
+    "PNC itself runs short of cash to put into package I",
+    "The government stops package I's payments until both are done",
+    "Package II's losses appear directly in package I's accounts"
+   ],
+   "answer": 1,
+   "explain": "Separate companies stop one loan reaching the other's cash. But both rely on the same parent for equity and construction, so trouble there can still spread.",
+   "link": "https://indianinfrastructure.com/news/pnc-infratech-achieves-financial-closure-for-implementation-of-package-ii-of-barabanki-mustafabad-biswariya-road-project-12935476"
+  },
+  {
+   "cat": "fin",
+   "topic": "A gentler bad case (calculation)",
+   "q": "Take Kavya's made-up Coorg Expressway: ₹400 crore of the fund's money and a ₹600 crore loan at 9%. Tolls are ₹150 crore a year and upkeep ₹30 crore. She sells after 5 years at 10 times yearly cash and then repays the loan. In the base case she gets back ₹930 crore. What if traffic is 10% lower throughout?",
+   "options": [
+    "₹705 crore",
+    "₹480 crore",
+    "₹855 crore",
+    "₹837 crore"
+   ],
+   "answer": 0,
+   "explain": "Yearly cash is 135 − 30 = 105, or 51 after interest: ₹255 crore in five years. The sale leaves 1,050 − 600 = ₹450 crore. Traffic fell 10% but her money back fell 24%, because upkeep and debt did not move.",
+   "link": "https://docs.google.com/document/d/1DhnoafIJre0dnwbwywqIJFosraXXCg0B7vvDePz2QD8/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Same road, less borrowing (calculation)",
+   "q": "The committee tells Kavya to borrow ₹400 crore, not ₹600 crore, and put in ₹600 crore. With ₹600 crore borrowed, she got back 2.3 times her money in the base case and 1.2 times with 20% less traffic. The loan still costs 9%, and yearly cash is ₹120 crore or ₹90 crore. She sells after 5 years at 10 times cash. What are the new multiples?",
+   "options": [
+    "About 2.7 times and 1.1 times",
+    "About 2.0 times and 1.0 times",
+    "About 2.0 times and 1.3 times",
+    "About 2.3 times and 1.3 times"
+   ],
+   "answer": 2,
+   "explain": "Base: 84 × 5 + 800 = 1,220 on 600. Low traffic: 54 × 5 + 500 = 770 on 600. Less debt trims the good outcome and softens the bad one.",
+   "link": "https://docs.google.com/document/d/1DhnoafIJre0dnwbwywqIJFosraXXCg0B7vvDePz2QD8/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Is the discount enough? (calculation)",
+   "q": "A buyer is putting ₹300 crore of its own money into a road. There is a 1 in 5 chance that a bridge needs a ₹150 crore repair. The seller offers ₹30 crore off the price and refuses any other protection. How should the buyer see the offer?",
+   "options": [
+    "Generous, because the repair will most likely never be needed",
+    "Too low, because the average cost of the repair is ₹150 crore",
+    "Complete, because ₹30 crore covers the repair if it happens",
+    "Fair on average, but a bad result still costs a net ₹120 crore"
+   ],
+   "answer": 3,
+   "explain": "One fifth of 150 is ₹30 crore, so the average is covered. But the real bill is either zero or ₹150 crore, and the bad case takes 40% of the buyer's equity. Holding part of the price in escrow would cover that.",
+   "link": "https://docs.google.com/document/d/1DhnoafIJre0dnwbwywqIJFosraXXCg0B7vvDePz2QD8/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "A gain that is a loss (calculation)",
+   "q": "A made-up drug company buys a rival for ₹1,000 crore and sells it seven years later for ₹1,300 crore, with no dividends in between. A tribunal measures the result in money of the purchase date, using 8% a year (1.08 multiplied by itself seven times is about 1.71). What does it find?",
+   "options": [
+    "A loss of about ₹240 crore",
+    "A loss of about ₹410 crore",
+    "A gain of ₹300 crore",
+    "A gain of about ₹175 crore"
+   ],
+   "answer": 0,
+   "explain": "1,300 ÷ 1.71 is about ₹760 crore, which is ₹240 crore less than was paid. The ₹410 crore figure is the same shortfall measured seven years later. The Ranbaxy tribunal used this method with a rate of about 4.4%.",
+   "link": "https://docs.google.com/document/d/1DhnoafIJre0dnwbwywqIJFosraXXCg0B7vvDePz2QD8/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "More bidders in the room",
+   "q": "You are bidding for a power line. The lowest yearly charge wins, and every bidder has to estimate the same uncertain building cost. You expected 4 bidders, but 12 turn up, all equally skilled. What should a disciplined bidder do with its cushion for estimating errors?",
+   "options": [
+    "Drop it, since twelve estimates will average out to the true cost",
+    "Make it bigger, since beating 11 others suggests a low estimate",
+    "Leave it alone, since your own cost estimate has not changed",
+    "Make it smaller, since more rivals means the price must be lower"
+   ],
+   "answer": 1,
+   "explain": "The lowest of 12 guesses is usually further below the truth than the lowest of 4. More rivals tempt you to cut the cushion just when winning is more likely to mean you were wrong.",
+   "link": "https://docs.google.com/document/d/10SAQpDTi8376u34IawXCFEx2zAXTwzh6Gaw_R384Y5k/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Same price, three years late (calculation)",
+   "q": "A made-up developer borrows ₹1,000 crore at 12% to prepare land. Interest is added to the loan, and everything is repaid from one land sale of ₹2,000 crore. The sale was due in year 5 but happens in year 8. (₹1 at 12% grows to about ₹1.76 in 5 years and ₹2.48 in 8.) What does the delay do?",
+   "options": [
+    "Cuts a gain of about ₹240 crore to roughly nothing",
+    "Turns a gain of about ₹240 crore into a loss of about ₹480 crore",
+    "Leaves the gain unchanged, as the sale price is the same",
+    "Cuts a gain of about ₹1,000 crore to about ₹640 crore"
+   ],
+   "answer": 1,
+   "explain": "The loan grows to ₹1,760 crore by year 5 and ₹2,480 crore by year 8, against a fixed ₹2,000 crore sale. Delay alone can sink land funded by costly debt.",
+   "link": "https://docs.google.com/document/d/1iTZAAqUDeuz9yHBv__UVToMwkD1ScFSIKMOic4r_34s/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Value capture that arrives late (calculation)",
+   "q": "A made-up city borrows for a metro at 6%, paying interest every year. It expects ₹300 crore of value capture fees from new buildings near the stations and will use them to repay part of the loan. The fees arrive at the end of year 8, not at the start. How much extra interest does it pay?",
+   "options": [
     "₹300 crore",
-    "₹90 crore",
-    "₹360 crore"
-   ],
-   "answer": 2,
-   "explain": "The base grows by 2,400 − 400 = ₹2,000 crore, equity by 30% of that, ₹600 crore, and 15% of ₹600 crore is ₹90 crore. ₹108 crore forgets depreciation, and ₹300 crore pays the equity return on the debt share too."
-  },
-  {
-   "cat": "study",
-   "topic": "An asset that outlives its contract (calculation)",
-   "q": "A company pays ₹2,200 crore for the right to collect tolls for 22 years, after which the road goes back to the government for nothing. An AI tool writes the cost off over 40 years because roads last that long. What is wrong with the model?",
-   "options": [
-    "Yearly cost is ₹45 crore too high, and the asset reaches zero too soon",
-    "Nothing, because the write-off should follow the road's physical life",
-    "Yearly cost is ₹55 crore too low, and ₹1,210 crore is left at handover",
-    "Yearly cost is ₹45 crore too low, and ₹990 crore is left as an asset at handover"
+    "₹48 crore",
+    "₹18 crore",
+    "₹144 crore"
    ],
    "answer": 3,
-   "explain": "The cost should be spread over the 22-year right: ₹100 crore a year, not ₹55 crore. After 22 years the model has written off only ₹1,210 crore, leaving ₹990 crore of an asset the company no longer owns."
+   "explain": "6% of ₹300 crore is ₹18 crore a year, for 8 years. Nearly half the value of the fees goes on waiting, so the timing of value capture matters as much as the amount.",
+   "link": "https://docs.google.com/document/d/1YdoinvtbL0c138PlmHFDPEHLgR8GC8ik1AZSnNRgFgY/edit"
   },
   {
-   "cat": "study",
-   "topic": "Negative cash in a balanced model",
-   "q": "Your three-statement model balances in every year, but closing cash in year 3 is −₹80 crore. All the formulas are correct. What is the model telling you?",
+   "cat": "fin",
+   "topic": "More floors, cheaper flats (calculation)",
+   "q": "A made-up one lakh sq ft plot has an FSI of 2. Flats sell at ₹8,000 a sq ft, costs are ₹5,000 and the builder keeps 20% of sales, so the land is worth ₹28 crore. The city raises the FSI to 2.5 everywhere, and the extra supply cuts flat prices by 5%. What is the land worth now?",
    "options": [
-    "The balance check must be broken, since a balanced model has positive cash",
-    "The plan is short of money in year 3 and needs funding or lower payouts",
-    "The company makes a loss of ₹80 crore in year 3 and should cut costs",
-    "Depreciation has been counted as a cash payment, so it should be removed"
+    "₹35 crore",
+    "₹27 crore",
+    "₹33.25 crore",
+    "₹26.6 crore"
    ],
    "answer": 1,
-   "explain": "Balancing only shows the statements agree with each other. Negative cash means the plan spends money it does not have, so it needs a credit line, more equity, or lower dividends or capex."
+   "explain": "At ₹7,600, the builder keeps 1,520 and 1,080 is left for land. On 2.5 lakh sq ft that is ₹27 crore. A 5% price fall wiped out the gain from 25% more building, because land takes whatever is left.",
+   "link": "https://docs.google.com/document/d/1s5WHtG19Z40DMO_pu-n6jjGP2nWA_fGA_lVNWTf3rCU/edit"
   },
   {
-   "cat": "infra",
-   "topic": "A price for something that runs out (calculation)",
-   "q": "VINCI paid about €1.5 billion for nine Indian toll roads earning roughly €100 million of EBITDA a year. Suppose EBITDA never grew and every contract ended after 22 years. Ignoring tax and upkeep, roughly what yearly return would the price give?",
+   "cat": "fin",
+   "topic": "Can fixed leaks repay a loan? (calculation)",
+   "q": "A made-up city pumps 100 million litres of water a day and bills only 60% of it. A ₹120 crore loan at 8% would pay for new pipes and meters that raise this to 75%. Water sells at ₹20 per 1,000 litres and everyone pays. Can the extra income carry the loan?",
    "options": [
-    "About 3.6%",
-    "About 6.7%",
-    "About 15%",
-    "About 9.1%"
+    "It covers the interest, with little left to repay the loan itself",
+    "It covers interest and repays the whole loan in about three years",
+    "It adds no income, as the city is not pumping any more water",
+    "It cannot cover even half of the yearly interest on the loan"
    ],
    "answer": 0,
-   "explain": "Paying 1.5 billion for 22 payments of 100 million returns 2.2 billion in all, or about 3.6% a year. The 6.7% figure is just 100 ÷ 1,500, which would hold only if the income lasted for ever. In reality contracts run to between 2048 and 2058, so growth and the longer roads matter a great deal.",
-   "link": "https://www.webdisclosure.com/press-release/vinci-completes-the-acquisition-of-nine-highway-concessions-in-india-g8kaTaHMKIb"
-  },
-  {
-   "cat": "infra",
-   "topic": "Why both sides can be happy",
-   "q": "Macquarie's fund sold the nine toll roads to VINCI, a long-term road operator, at 15 times EBITDA. Assuming both have the same traffic forecast, what best explains why the same price can suit the seller and the buyer?",
-   "options": [
-    "The fund keeps the traffic risk after the sale, so VINCI is buying a fixed income",
-    "VINCI can extend the contracts past 2058 at no cost because it now owns the roads",
-    "The fund must return money to investors on a timetable, while VINCI can hold for decades and accept a lower return",
-    "The price is a multiple of EBITDA, so the return is the same for any owner"
-   ],
-   "answer": 2,
-   "explain": "A fund usually has a set life and a higher target return, so a finished, steady asset is worth more to a patient owner. VINCI does take on the traffic risk, and the roads still go back when the contracts end.",
-   "link": "https://www.webdisclosure.com/press-release/vinci-completes-the-acquisition-of-nine-highway-concessions-in-india-g8kaTaHMKIb"
-  },
-  {
-   "cat": "infra",
-   "topic": "What the data centre forecast needs (calculation)",
-   "q": "India has about 1.8 GW of data centre capacity. One official projection puts demand at 26.3 GW in about five years; an estimate from March said 13.56 GW. Treating the figures as comparable, roughly what yearly growth does each one need?",
-   "options": [
-    "About 100% for the new figure and 50% for the old one",
-    "About 70% for the new figure and 50% for the old one",
-    "About 270% for the new figure and 130% for the old one",
-    "About 30% for the new figure and 15% for the old one"
-   ],
-   "answer": 1,
-   "explain": "26.3 is about 14.6 times 1.8, and 1.71 multiplied by itself five times gives 14.6. The older figure is 7.5 times, or about 50% a year. Doubling the end point adds only about 20 points of yearly growth, and both are very fast.",
-   "link": "https://indianinfrastructure.com/news/indias-data-centre-capacity-passes-1800-mw-still-under-1-per-cent-of-installed-power-says-meity-12943225"
-  },
-  {
-   "cat": "infra",
-   "topic": "Using an AI agent on a live bid",
-   "q": "In the BlueFin benchmark, AI agents were weakest at keeping a financial model correct after an input changed. Your team is bidding for a road, and the interest rate and toll assumptions change daily. Which use of an agent fits that evidence best?",
-   "options": [
-    "Let it update the inputs daily, and have a person check only the first version",
-    "Avoid it for drafting, but let it make the late changes when time is short",
-    "Let it run alone as long as the balance sheet still balances after each change",
-    "Let it draft the model, then have a person trace and retest the links after each change"
-   ],
-   "answer": 3,
-   "explain": "The weak point is change, so that is where human checking should go. A balance sheet can balance while the inputs no longer reach the debt or the returns.",
-   "link": "https://neurips.cc/virtual/2026/160095"
-  },
-  {
-   "cat": "fin",
-   "topic": "Knowing when to stop bidding (calculation)",
-   "q": "Kavya is bidding for a made-up ₹2,000 crore power line over 35 years. Upkeep is ₹30 crore a year and she will not accept less than 7%, which needs about ₹77 crore a year for each ₹1,000 crore spent. Mid-auction, her engineers raise the cost to ₹2,100 crore. The lowest bid is now ₹188 crore a year. What should she do?",
-   "options": [
-    "Bid lower, because her floor is still about ₹184 crore",
-    "Bid lower, because her floor is about ₹162 crore",
-    "Stop, because her floor is now about ₹192 crore",
-    "Stop, because her floor is now about ₹222 crore"
-   ],
-   "answer": 2,
-   "explain": "At ₹2,100 crore she needs 2.1 × 77 = about ₹162 crore, plus ₹30 crore of upkeep, or ₹192 crore. Her old floor was ₹184 crore, so using the stale cost would have led her into a bid below 7%.",
-   "link": "https://docs.google.com/document/d/10SAQpDTi8376u34IawXCFEx2zAXTwzh6Gaw_R384Y5k/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "How big a cushion? (calculation)",
-   "q": "Ten companies estimate the cost of a line that will truly cost ₹1,000 crore. Their guesses average out right, but the lowest is ₹850 crore, and the lowest bid wins. What percentage should that company have added to its own guess just to cover the true cost?",
-   "options": [
-    "About 18%",
-    "About 15%",
-    "About 10%",
-    "Nothing, as the average guess was right"
-   ],
-   "answer": 0,
-   "explain": "It needs 1,000 ÷ 850 = 1.176, so nearly 18%. Adding 15% gives only about ₹978 crore, because the percentage is taken on the smaller number. The auction picks the lowest guess, not the average.",
-   "link": "https://docs.google.com/document/d/10SAQpDTi8376u34IawXCFEx2zAXTwzh6Gaw_R384Y5k/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "When the patient buyer wants more (calculation)",
-   "q": "Kavya's finished line cost ₹1,000 crore and leaves ₹85 crore a year after upkeep for 35 years. She planned to sell it to a pension fund that accepts 7%. Rates rise and the fund now wants 8%. ₹1 a year for 35 years is worth about ₹12.95 at 7% and ₹11.65 at 8%. What happens to her gain?",
-   "options": [
-    "It shrinks from about ₹100 crore to ₹85 crore",
-    "It stays at about ₹100 crore, as the yearly income is fixed",
-    "It shrinks from about ₹100 crore to ₹50 crore",
-    "It turns into a loss of about ₹10 crore"
-   ],
-   "answer": 3,
-   "explain": "At 7% the line is worth about ₹1,100 crore, and at 8% about ₹990 crore. One point on the buyer's required return wipes out the whole building profit, even though the line itself has not changed.",
-   "link": "https://docs.google.com/document/d/10SAQpDTi8376u34IawXCFEx2zAXTwzh6Gaw_R384Y5k/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Paid for being ready (calculation)",
-   "q": "A made-up power line and a made-up toll road each bring in ₹100 crore a year, cost ₹15 crore to run and owe lenders ₹65 crore. The line is paid for being available; the road is paid per vehicle. In a slow year, power flow and traffic both fall 20%, and the line stays available. How many times does each cover its loan payments?",
-   "options": [
-    "Both 1.0 times, as usage fell equally",
-    "The line about 1.3 times, the road 1.0 times",
-    "The line 1.0 times, the road about 1.3 times",
-    "Both about 1.3 times, as the running costs are fixed"
-   ],
-   "answer": 1,
-   "explain": "The line still has 100 − 15 = ₹85 crore, or 1.3 times ₹65 crore. The road has 80 − 15 = ₹65 crore, with nothing to spare, which is why lenders usually lend more against availability payments.",
-   "link": "https://docs.google.com/document/d/10SAQpDTi8376u34IawXCFEx2zAXTwzh6Gaw_R384Y5k/edit"
+   "explain": "15 million more litres a day at ₹20 per 1,000 is ₹3 lakh a day, or about ₹11 crore a year. Interest is ₹9.6 crore. That is why Pune's bond leaned on property tax.",
+   "link": "https://docs.google.com/document/d/1htd99m0TOCOGGiFz-eBVKsmO9fwvS-AEDJ4YC3vURqU/edit"
   },
   {
    "cat": "review",
-   "topic": "Cash from operations (earlier miss, new wording)",
-   "q": "An invented port operator reports net profit of ₹140 crore after ₹60 crore of depreciation. Over the year, shipping lines came to owe it ₹30 crore more, and it cut what it owes its own suppliers by ₹15 crore. What is its operating cash flow?",
+   "topic": "Free cash flow (earlier miss, new wording)",
+   "q": "An invented port operator reports profit of ₹90 crore after ₹70 crore of depreciation. It spends ₹50 crore replacing worn-out cranes and ₹200 crore on a new berth. Ignoring working capital, what is its free cash flow, and what does it tell you?",
    "options": [
-    "₹185 crore",
-    "₹245 crore",
-    "₹155 crore",
-    "₹200 crore"
+    "₹110 crore: only replacement spending counts, as the berth is growth",
+    "−₹90 crore: existing business makes cash, but the new berth needs outside funding",
+    "₹160 crore: capex is left out because it goes on the balance sheet",
+    "−₹160 crore: depreciation and both kinds of spending come off profit"
+   ],
+   "answer": 1,
+   "explain": "90 + 70 − 50 − 200 = −₹90 crore. Before the new berth it was +₹110 crore, so a negative figure here comes from growth and not from a weak port."
+  },
+  {
+   "cat": "review",
+   "topic": "A gap the size of depreciation (earlier miss, new wording)",
+   "q": "Your model's assets exceed liabilities plus equity by exactly this year's depreciation. Depreciation is charged in the income statement and added back in the cash flow statement. Where should you look?",
+   "options": [
+    "Retained earnings, which should not fall because of depreciation",
+    "Closing cash, which should fall by the amount of depreciation",
+    "Net fixed assets, which were probably rolled forward without it",
+    "The loan balance, which should be reduced by the depreciation"
    ],
    "answer": 2,
-   "explain": "Add back depreciation, then subtract both movements: 140 + 60 − 30 − 15 = ₹155 crore. Customers owing you more and paying suppliers down both use up cash."
+   "explain": "Depreciation must also lower the asset: opening net fixed assets plus capex minus depreciation. If that last step is missing, assets stay too high by exactly that amount.",
+   "link": "https://corporatefinanceinstitute.com/resources/financial-modeling/common-causes-imbalanced-3-statement-models"
+  },
+  {
+   "cat": "review",
+   "topic": "How far can earnings fall? (earlier miss, new wording)",
+   "q": "An invented airport has EBITDA of ₹600 crore and interest of ₹200 crore. Its lenders can block dividends if EBITDA covers interest less than 2.4 times. How far can EBITDA fall before that happens, if interest stays the same?",
+   "options": [
+    "25%",
+    "60%",
+    "67%",
+    "20%"
+   ],
+   "answer": 3,
+   "explain": "The limit is 2.4 × 200 = ₹480 crore, which is ₹120 crore or 20% below ₹600 crore. Interest would still be covered in full until EBITDA fell 67%, but owners lose their dividends long before that."
   }
  ]
 }
