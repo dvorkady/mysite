@@ -1,416 +1,211 @@
 {
- "date": "2026-12-27",
- "week": 3,
+ "date": "2026-12-28",
+ "week": 4,
  "questions": [
   {
    "cat": "study",
-   "topic": "A utility that stands still",
-   "q": "A regulated utility's net fixed assets have stayed at ₹20,000 crore for four years, although it spends ₹1,000 crore on capex every year. The regulator pays a fixed percentage return on the asset base. What does the balance sheet tell you?",
+   "topic": "Debt in good years and bad (calculation)",
+   "q": "An invented port has ₹1,000 crore of capital and borrows at 8%. It moves from 50% debt to 70% debt. Return on capital (EBIT ÷ capital) is 11% in a normal year and 7% in a weak one. Ignoring tax, what is return on equity at 70% debt?",
    "options": [
-    "Its capex only replaces what wears out, so profit is probably flat",
-    "Its capex must be going through the income statement as an expense",
-    "Its assets are not being depreciated, so reported profit is too high",
-    "Its profit is probably rising by the return on ₹1,000 crore each year"
+    "18% normal, 6% weak",
+    "14% normal, about 4.7% weak",
+    "18% normal, about 4.7% weak",
+    "About 15.7% normal, 10% weak"
    ],
-   "answer": 0,
-   "explain": "If capex adds ₹1,000 crore and the base does not move, depreciation must be about ₹1,000 crore too. A utility paid on its asset base grows profit only when capex runs ahead of depreciation.",
-   "link": "https://www.itf-oecd.org/sites/default/files/docs/dp201505.pdf"
+   "answer": 2,
+   "explain": "Interest is ₹56 crore, so equity of ₹300 crore earns 54 or 14. At 50% debt the figures were 14% and 6%: extra debt helps while the business earns more than 8%, and hurts when it does not."
   },
   {
    "cat": "study",
-   "topic": "Too much equity (calculation)",
-   "q": "An invented regulator treats 30% of a utility's ₹10,000 crore asset base as equity and pays 15% on it. Any equity above that earns only the 8% loan rate. The utility has actually put in ₹4,000 crore of equity. Ignoring tax, what return does it earn on that equity?",
+   "topic": "Same ratios, different risk (calculation)",
+   "q": "Two invented companies each have EBITDA of ₹200 crore, net debt of ₹1,000 crore and interest of ₹90 crore. One runs contracted power lines, and its EBITDA falls 5% in a bad year. The other sells power at market prices, and its EBITDA falls 60%. What happens to interest cover in a bad year?",
    "options": [
-    "About 11.3%",
+    "About 2.1x for the lines, about 0.9x for the market seller",
+    "About 2.1x for both, as they owe the same interest",
+    "About 2.1x for the lines, about 1.3x for the market seller",
+    "About 0.9x for the lines, about 2.1x for the market seller"
+   ],
+   "answer": 0,
+   "explain": "190 ÷ 90 is about 2.1 and 80 ÷ 90 is about 0.9. Both show 5x leverage and 2.2x cover today, so a ratio means little until you know how steady the cash behind it is.",
+   "link": "https://ppp.worldbank.org/financing/issues-in-project-financed-transactions"
+  },
+  {
+   "cat": "study",
+   "topic": "Leverage before the asset earns (calculation)",
+   "q": "An invented transmission company has net debt of ₹6,000 crore and EBITDA of ₹600 crore. Of that debt, ₹2,400 crore paid for a line that is finished but not yet switched on. The line will add ₹300 crore of EBITDA a year. If net debt stays the same, what is net debt to EBITDA after its first full year?",
+   "options": [
+    "10x",
+    "6x",
+    "4x",
+    "About 6.7x"
+   ],
+   "answer": 3,
+   "explain": "6,000 ÷ 900 is about 6.7x, against 10x today. During building the debt arrives before the EBITDA, so reported leverage overstates the strain, provided the line does start on time."
+  },
+  {
+   "cat": "study",
+   "topic": "Heavy assets or thin margins (calculation)",
+   "q": "A power line owner earns ₹0.20 of revenue a year for each rupee of capital, with an EBIT margin of 55%. A construction contractor earns ₹2.50 of revenue per rupee of capital, with a margin of 5%. Both are invented. How do their returns on capital compare?",
+   "options": [
+    "The line owner earns far more: 55% against 5%",
+    "The contractor earns slightly more: 12.5% against 11%",
+    "The contractor earns far more: 50% against 11%",
+    "They are the same, as high margins offset heavy assets"
+   ],
+   "answer": 1,
+   "explain": "Return on capital is margin times revenue per rupee of capital: 55% × 0.2 = 11% and 5% × 2.5 = 12.5%. Comparing margins alone would mislead you about a capital-heavy business."
+  },
+  {
+   "cat": "study",
+   "topic": "A project that splits the ratios (calculation)",
+   "q": "An invented company with no debt earns EBIT of ₹700 crore on ₹5,000 crore of equity. It borrows ₹2,000 crore at 8% for a project that earns EBIT of ₹180 crore a year. Ignoring tax, what happens to its return on capital (ROCE) and return on equity (ROE)?",
+   "options": [
+    "Both fall, as the project earns 9% against the old 14%",
+    "ROCE falls to about 12.6% and ROE rises to 14.4%",
+    "Both rise, as the project earns more than its loan costs",
+    "ROCE rises to 17.6% and ROE falls to about 12.6%"
+   ],
+   "answer": 1,
+   "explain": "ROCE is 880 ÷ 7,000 and ROE is (880 − 160) ÷ 5,000. A project that beats its loan cost but not the company's average lifts ROE while making the whole business less productive."
+  },
+  {
+   "cat": "study",
+   "topic": "Refinancing into a covenant (calculation)",
+   "q": "An invented toll road has EBITDA of ₹500 crore, no cash and ₹2,500 crore of debt. It refinances at 10%, up from 8%. The new loan needs EBITDA to be at least 2.2 times interest, and debt to be at most 5.5 times EBITDA. About how much debt must it repay to pass both tests?",
+   "options": [
+    "Nothing, as 5x is inside the 5.5x limit",
+    "About ₹23 crore",
+    "About ₹500 crore",
+    "About ₹227 crore"
+   ],
+   "answer": 3,
+   "explain": "Interest can be at most 500 ÷ 2.2, about ₹227 crore, which supports about ₹2,273 crore of debt at 10%. Leverage ignores the interest rate, so a refinancing can fail on cover while leverage looks fine.",
+   "link": "https://ppp.worldbank.org/financing/issues-in-project-financed-transactions"
+  },
+  {
+   "cat": "infra",
+   "topic": "Dollar debt, rupee taxes (calculation)",
+   "q": "Mumbai is weighing foreign currency borrowing. Suppose a city has ₹1,500 crore a year to pay interest. It owes ₹400 crore of interest on rupee debt and ₹200 crore on dollar debt, with ₹2,500 crore of dollar principal, all unhedged. The dollar becomes 10% more expensive in rupees. What changes?",
+   "options": [
+    "Cover slips from 2.5x to about 2.4x, and the principal rises by ₹250 crore",
+    "Cover slips from 2.5x to about 2.3x, and the principal rises by ₹250 crore",
+    "Cover slips from 2.5x to about 2.4x, and the principal is unchanged",
+    "Cover stays at 2.5x, and the principal rises by ₹250 crore"
+   ],
+   "answer": 0,
+   "explain": "Only the dollar interest rises, to ₹220 crore, so cover is 1,500 ÷ 620. The yearly ratio barely moves, which is why a lender also checks how the principal will be repaid.",
+   "link": "https://theprint.in/india/mumbai-civic-body-eyes-foreign-debt-plans-to-raise-rs-100-billion-through-municipal-bonds/3132609/"
+  },
+  {
+   "cat": "infra",
+   "topic": "Finding enough buyers",
+   "q": "Mumbai wants about ₹10,000 crore from bonds, while all Indian cities together raised about ₹1,000 crore in 2025. It is considering several tranches, a retail issue, InvITs and foreign borrowing. What problem does this mix best address?",
+   "options": [
+    "Its projects may earn too little, and more types of investor would raise their income",
+    "Its rating may be weak, and splitting the issue into tranches would improve it",
+    "The usual pool of city bond buyers may be too small to absorb it all at a good price",
+    "Its total debt may be too high, and spreading it across instruments would lower it"
+   ],
+   "answer": 2,
+   "explain": "The plan is about ten times the market's 2025 total, so reaching several groups of buyers over time makes sense. The mix changes who lends and when, not how much is owed or how it is repaid.",
+   "link": "https://theprint.in/india/mumbai-civic-body-eyes-foreign-debt-plans-to-raise-rs-100-billion-through-municipal-bonds/3132609/"
+  },
+  {
+   "cat": "infra",
+   "topic": "One budget for a whole railway",
+   "q": "Germany's €83 billion agreement funds its rail network for five years against set targets, instead of paying project by project. Which benefit follows most directly from that structure?",
+   "options": [
+    "Private lenders take over the risk that passenger numbers fall short",
+    "The network arm can plan work and book contractors years ahead",
+    "The government no longer needs to check how the money is spent",
+    "The targets will be met, because the agreement includes sanctions"
+   ],
+   "answer": 1,
+   "explain": "Funding known for five years lets the owner group and schedule work across the network. The state still pays and still has to monitor results, and how hard the sanctions bite is not yet known.",
+   "link": "https://www.railjournal.com/infrastructure/german-government-signs-infrastructure-performance-agreement/"
+  },
+  {
+   "cat": "infra",
+   "topic": "The price of jumping the queue (calculation)",
+   "q": "An IEA exercise finds that a data centre accepting a flexible grid connection could open 3 to 5 years sooner, in return for cutting its draw 40 to 70 hours a year. Suppose a site earns $1 billion a year, evenly by the hour, and shuts fully for 70 hours. About how much revenue does it lose each year?",
+   "options": [
+    "About $80 million",
+    "About $190 million",
+    "About $0.8 million",
+    "About $8 million"
+   ],
+   "answer": 3,
+   "explain": "70 ÷ 8,760 hours is about 0.8% of the year, or $8 million. Opening three years sooner brings in about $3 billion of revenue, so the trade looks good if customers can accept the interruptions.",
+   "link": "https://highways.today/2026/12/26/flexible-grid-connections-for-ai-data-centres/"
+  },
+  {
+   "cat": "fin",
+   "topic": "Same gap, higher prices (calculation)",
+   "q": "Kavya's made-up battery buys 1 lakh units a day at noon and sells 90,000 at night, 350 days a year. Noon and night prices both rise by ₹1, from ₹3 and ₹6 to ₹4 and ₹7. What happens to her yearly cash?",
+   "options": [
+    "It falls by about ₹35 lakh",
+    "It does not change, as the gap is still ₹3",
+    "It rises by about ₹35 lakh",
+    "It rises by about ₹3.15 crore"
+   ],
+   "answer": 0,
+   "explain": "She pays ₹1 more on 1 lakh units but earns ₹1 more on only 90,000, so she loses ₹10,000 a day. The units lost inside the battery cost more when power is dearer.",
+   "link": "https://docs.google.com/document/d/1k9ebyTo19XTFSPG29TeHDrNCt1Wb_DohlTckybpn2sU/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "How much to put on contract (calculation)",
+   "q": "Kavya owes the bank ₹10 crore a year on her made-up battery. Fully contracted, it brings in ₹12 crore a year. Fully on the open market, it brings in ₹5 crore in a flat year. What is the smallest share she must contract to cover the bank in a flat year?",
+   "options": [
+    "50%",
+    "About 83%",
+    "About 71%",
+    "About 58%"
+   ],
+   "answer": 2,
+   "explain": "Each 10% moved onto contract adds ₹0.7 crore in a flat year, and she needs ₹5 crore more: 5 ÷ 7 is about 71%. The 83% answer (10 ÷ 12) forgets that the market part still earns something.",
+   "link": "https://docs.google.com/document/d/1k9ebyTo19XTFSPG29TeHDrNCt1Wb_DohlTckybpn2sU/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "A nine-year loan on nine-month contracts",
+   "q": "A battery owner earns 85% of its income from contracts lasting six to nine months, at ₹8 to ₹10 a unit. It asks for a nine-year loan. Which question should the lender press hardest?",
+   "options": [
+    "Whether the current buyers will pay their bills on time this season",
+    "What the battery earns if later contracts are signed at much lower prices",
+    "Whether the 15% sold on the exchange could be moved to contracts",
+    "How much more the owner could earn if evening prices rise further"
+   ],
+   "answer": 1,
+   "explain": "Today's contracts cover under a tenth of the loan's life, so most repayments rest on prices nobody has agreed. That helps explain why an owner might accept a fixed ₹6 for longer certainty.",
+   "link": "https://docs.google.com/document/d/1k9ebyTo19XTFSPG29TeHDrNCt1Wb_DohlTckybpn2sU/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "When the market price halves (calculation)",
+   "q": "Two invented merchant power plants sell at the same market price. Plant A spends ₹0.80 to make a unit and Plant B spends ₹3. The price drops from ₹7 to ₹3.50. How far does each plant's margin per unit fall?",
+   "options": [
+    "Both by 50%, in line with the price",
+    "A by about 87%, B by about 56%",
+    "Both by the same percentage, as each loses ₹3.50 a unit",
+    "A by about 56%, B by about 87%"
+   ],
+   "answer": 3,
+   "explain": "A goes from ₹6.20 to ₹2.70 and B from ₹4 to ₹0.50. Merchant owners cannot set the price, so a low cost is what keeps them, and their lenders, alive in a bad year.",
+   "link": "https://docs.google.com/document/d/1k9ebyTo19XTFSPG29TeHDrNCt1Wb_DohlTckybpn2sU/edit"
+  },
+  {
+   "cat": "review",
+   "topic": "Cash return on equity (earlier miss, new wording)",
+   "q": "An invented fund buys an airport for ₹6,000 crore, half of it with a loan at 8%. The airport brings in ₹640 crore a year after running costs, and tax and upkeep take ₹40 crore. New shops then add ₹90 crore a year, with nothing else changed. What is the yearly cash return on the fund's equity now?",
+   "options": [
     "15%",
-    "8%",
-    "About 13.3%"
-   ],
-   "answer": 3,
-   "explain": "₹3,000 crore earns ₹450 crore and the extra ₹1,000 crore earns ₹80 crore: 530 ÷ 4,000 = 13.25%. The balance sheet shows whether a utility holds more equity than its regulator rewards."
-  },
-  {
-   "cat": "study",
-   "topic": "Income the customer has not paid for",
-   "q": "A power distributor reports steady profit. On its balance sheet, a \"regulatory asset\" (costs it has been told it can recover through future tariffs) has grown from ₹200 crore to ₹900 crore in a year. What should worry a lender most?",
-   "options": [
-    "Profit includes ₹700 crore that customers have not yet been billed for",
-    "Customers have paid ₹700 crore in advance, which must be refunded to them later",
-    "The distributor has spent ₹700 crore on new lines that are not yet in service",
-    "The regulator has cut the distributor's asset base by ₹700 crore this year"
+    "7.5%",
+    "23%",
+    "12%"
    ],
    "answer": 0,
-   "explain": "A growing regulatory asset is income recorded now and collected later, if the regulator follows through. Until then the gap has to be funded, usually with more borrowing."
-  },
-  {
-   "cat": "study",
-   "topic": "Selling an old asset (calculation)",
-   "q": "A company sells an old substation for ₹110 crore in cash. Its book value was ₹80 crore. Ignoring tax, how should your three-statement model show it?",
-   "options": [
-    "Gain of ₹110 crore in profit and operating cash flow; nothing shown in investing",
-    "Gain of ₹30 crore in profit, left in operating cash flow; ₹110 crore in investing",
-    "Gain of ₹30 crore in profit, removed from operating cash flow; ₹110 crore in investing",
-    "No gain in profit; ₹80 crore in investing and ₹30 crore in financing"
-   ],
-   "answer": 2,
-   "explain": "Leaving the ₹30 crore gain in operating cash flow would count it twice, since all ₹110 crore is already in investing. Assets end up ₹30 crore higher, matched by equity."
-  },
-  {
-   "cat": "study",
-   "topic": "A gap that never changes",
-   "q": "Your model's assets exceed liabilities plus equity by exactly ₹60 crore in every forecast year, from year 1 to year 5. The last actual year balances. Which single mistake fits?",
-   "options": [
-    "A one-off ₹60 crore loan in year 1 was subtracted from cash, not added",
-    "Receivables rise by ₹60 crore every year but cash flow ignores it",
-    "A one-off ₹60 crore share issue in year 1 reached cash but not equity",
-    "A ₹60 crore dividend paid every year is missing from the cash flow"
-   ],
-   "answer": 2,
-   "explain": "A constant gap points to a one-off item in the first forecast year. Yearly items make a gap that grows, and a wrong sign on ₹60 crore gives a gap of ₹120 crore.",
-   "link": "https://corporatefinanceinstitute.com/resources/financial-modeling/common-causes-imbalanced-3-statement-models"
-  },
-  {
-   "cat": "study",
-   "topic": "Borrow or issue shares? (calculation)",
-   "q": "A company makes ₹400 crore of net profit and has 100 crore shares trading at ₹50. It needs ₹500 crore for a plant that earns nothing in year 1. It can borrow at 8% (interest is expensed, tax is 25%) or issue new shares at ₹50. What is year 1 profit per share?",
-   "options": [
-    "₹3.70 with debt, ₹3.64 with shares",
-    "₹3.60 with debt, ₹3.64 with shares",
-    "₹3.70 with debt, ₹4 with shares",
-    "₹4.00 with debt, ₹3.64 with shares"
-   ],
-   "answer": 0,
-   "explain": "Debt costs 40 × 75% = ₹30 crore after tax, leaving 370 ÷ 100. Issuing 10 crore shares leaves 400 ÷ 110. Shares carry no interest, but they still dilute existing owners."
-  },
-  {
-   "cat": "study",
-   "topic": "The loan that outlives the asset (calculation)",
-   "q": "A battery project costs ₹900 crore and is written off evenly over its 12-year contract. A colleague's model repays the ₹750 crore loan evenly over 15 years. What does the balance sheet show at the end of year 12?",
-   "options": [
-    "No debt, and an asset worth ₹150 crore",
-    "₹150 crore of debt, with no asset behind it",
-    "₹250 crore of debt, with no asset behind it",
-    "₹150 crore of debt, backed by ₹180 crore of asset"
-   ],
-   "answer": 1,
-   "explain": "Repayments of ₹50 crore a year clear ₹600 crore in 12 years. A regulated utility can keep refinancing against its asset base, but a single-contract project needs its loan repaid before the contract ends."
-  },
-  {
-   "cat": "study",
-   "topic": "A grant on the balance sheet (calculation)",
-   "q": "A developer builds an ₹800 crore battery project and receives a ₹200 crore viability gap grant towards the cost. It deducts the grant from the cost of the asset, which lasts 10 years. What does the model show?",
-   "options": [
-    "Asset of ₹800 crore, and ₹200 crore of profit in year 1",
-    "Asset of ₹600 crore, and a ₹200 crore loan from the government",
-    "Asset of ₹800 crore and depreciation of ₹80 crore a year",
-    "Asset of ₹600 crore and depreciation of ₹60 crore a year"
-   ],
-   "answer": 3,
-   "explain": "Under this method the grant never appears as a lump of income. It reaches profit slowly, as ₹20 crore less depreciation each year, even though the cash came at the start."
-  },
-  {
-   "cat": "study",
-   "topic": "When customers pay later (calculation)",
-   "q": "A generator's yearly revenue grows from ₹730 crore to ₹912.5 crore. At the same time its customers go from paying in 60 days to paying in 90 days. Using a 365-day year, how much extra cash gets tied up in receivables?",
-   "options": [
-    "₹225 crore",
-    "₹105 crore",
-    "₹60 crore",
-    "₹30 crore"
-   ],
-   "answer": 1,
-   "explain": "Receivables go from 730 × 60 ÷ 365 = ₹120 crore to 912.5 × 90 ÷ 365 = ₹225 crore. Growth alone would have needed only ₹30 crore; slower payment causes the rest."
-  },
-  {
-   "cat": "infra",
-   "topic": "How far below break-even? (calculation)",
-   "q": "IEEFA puts the break-even fee for an Indian standalone battery project at ₹2.67 lakh per MW per month. The top of the late 2025 bid range was ₹1.85 lakh. For a 100 MW project, how much income a year is missing compared with break-even?",
-   "options": [
-    "About ₹9.8 crore",
-    "About ₹82 lakh",
-    "About ₹22 crore",
-    "About ₹98 crore"
-   ],
-   "answer": 0,
-   "explain": "The gap is ₹0.82 lakh × 100 MW × 12 months = ₹984 lakh, or ₹9.84 crore a year. At break-even the shareholders only get their money back, so a normal return needs even more.",
-   "link": "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects"
-  },
-  {
-   "cat": "infra",
-   "topic": "Betting on cheaper batteries (calculation)",
-   "q": "In IEEFA's tests, a 10% lower tariff cuts the equity return by about 9.9 percentage points, and a 10% higher battery price cuts it by about 6.9. A developer lowers its bid by 10%, expecting batteries to be 10% cheaper when it buys. If the effects work equally in both directions, what happens to its return?",
-   "options": [
-    "It is unchanged if the battery bet comes off, as the two moves cancel out",
-    "It rises by about 3 points if the battery bet comes off",
-    "It falls by about 3 points even if the bet comes off",
-    "It falls by about 17 points, as both changes hurt"
-   ],
-   "answer": 2,
-   "explain": "Cheaper batteries add about 6.9 points and the lower tariff takes away 9.9. Batteries are only part of the cost, while the tariff is all of the income, so matching the percentages is not enough.",
-   "link": "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects"
-  },
-  {
-   "cat": "infra",
-   "topic": "Convincing a lender",
-   "q": "You are asked to lend to a battery project whose fixed monthly fee is below IEEFA's break-even level. Which fact would best support the developer's case?",
-   "options": [
-    "A battery order fixed well below the study's cost, with a warranty",
-    "A larger contribution of shareholders' money from a well-known business group",
-    "A forecast that the state will need far more storage in ten years",
-    "A record number of storage tenders announced across India this year"
-   ],
-   "answer": 0,
-   "explain": "The fee cannot rise, so the case has to rest on costs that are lower and locked in. More equity protects the lender, but it does not turn a loss-making project into a sound one.",
-   "link": "https://ieefa.org/resources/economics-indias-standalone-battery-storage-projects"
-  },
-  {
-   "cat": "infra",
-   "topic": "What the city still has to find (calculation)",
-   "q": "Projects under the Urban Challenge Fund expect about 61% of their cost from market sources, against a 50% minimum. The Centre pays up to 25%. For an invented ₹1,000 crore project getting the full 25%, what does going from 50% to 61% do?",
-   "options": [
-    "The project's cost falls by ₹110 crore, because market money is cheaper than grants",
-    "The city and state's own share rises from ₹140 crore to ₹250 crore, as lenders want more",
-    "The Centre's share falls from ₹250 crore to ₹140 crore, and the city pays the difference",
-    "The city and state's own share falls from ₹250 crore to ₹140 crore"
-   ],
-   "answer": 3,
-   "explain": "Market money goes from ₹500 crore to ₹610 crore, so ₹110 crore less has to come from local budgets now. Loans and bonds still need user charges or taxes to repay them later.",
-   "link": "https://smartcity.eletsonline.com/mohua-year-end-review-2026/"
-  },
-  {
-   "cat": "infra",
-   "topic": "Small upgrades, big gap (calculation)",
-   "q": "US reactor owners plan about 1,049 MW of upgrades at existing plants by 2034, with about 60% on the PJM grid. PJM's latest auction fell 16,313 MW short. Treating the figures as comparable, how much of the gap could these upgrades fill?",
-   "options": [
-    "About 40%",
-    "About 4%",
-    "About 6%",
-    "About 10%"
-   ],
-   "answer": 1,
-   "explain": "60% of 1,049 is about 630 MW, and 630 ÷ 16,313 is about 4%. Upgrades are usually quicker than new reactors but far too small to close the gap alone. Using all 1,049 MW gives 6%.",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68644"
-  },
-  {
-   "cat": "infra",
-   "topic": "How far does the subsidy stretch? (calculation)",
-   "q": "A new scheme offers ₹14,500 crore to support 92 GWh of storage. NHPC's planned 1,000 MW pumped storage plant costs ₹7,732 crore. Suppose it can run for 8 hours and support is spread evenly per GWh. Roughly what share of its cost would the scheme cover?",
-   "options": [
-    "About 33%",
-    "About 2%",
-    "About 53%",
-    "About 16%"
-   ],
-   "answer": 3,
-   "explain": "₹14,500 crore ÷ 92 is about ₹158 crore per GWh. The plant stores 8 GWh, so it gets about ₹1,260 crore of ₹7,732 crore. The remaining 84% still has to be earned from customers.",
-   "link": "https://www.saurenergy.com/solar-energy-blog/indias-power-sector-key-takeaways-from-2026-12935972"
-  },
-  {
-   "cat": "infra",
-   "topic": "Tolls in rupees, investors in euros (calculation)",
-   "q": "VINCI paid about €1.5 billion for nine Indian toll roads. Suppose their rupee EBITDA grows 8% a year, while a euro costs 3% more rupees each year. Roughly how fast does EBITDA grow in euros?",
-   "options": [
-    "About 3% a year",
-    "About 5% a year",
-    "About 11% a year",
-    "About 8% a year"
-   ],
-   "answer": 1,
-   "explain": "1.08 ÷ 1.03 is about 1.049, or roughly 5% a year. An overseas buyer needs enough toll growth to outrun the rupee's fall before it sees any growth at home.",
-   "link": "https://www.webdisclosure.com/press-release/vinci-completes-the-acquisition-of-nine-highway-concessions-in-india-g8kaTaHMKIb"
-  },
-  {
-   "cat": "infra",
-   "topic": "Has the sponsor got its money back?",
-   "q": "At Dadri the public sponsor is putting in ₹2,464 crore, and Essar's bid carries a guaranteed minimum of ₹2,401 crore. Suppose that minimum is the total paid over the 45-year concession. A minister says the sponsor's outlay is \"almost fully covered\". What is the main flaw?",
-   "options": [
-    "The minimum is only paid if freight traffic reaches the forecast level",
-    "The sponsor's outlay should be compared with Essar's ₹5,881 crore",
-    "Money arriving over 45 years is worth far less than money spent now",
-    "The minimum is a cost to the sponsor, so it should be added to the outlay"
-   ],
-   "answer": 2,
-   "explain": "Spread evenly, ₹2,401 crore is only about ₹53 crore a year, or about 2% of the outlay. The sponsor's real return depends on the timing of the minimum and on earning a revenue share above it.",
-   "link": "https://www.maritimegateway.com/essar-ports-dadri-multi-modal-logistics/"
-  },
-  {
-   "cat": "infra",
-   "topic": "A thin margin under a fixed price (calculation)",
-   "q": "KCC's rail contracts pay a contractor for work done within a fixed price. Take an invented fixed-price contract worth ₹400 crore before GST, bid with a 10% profit margin. Steel and labour push total costs up by 6%. How far does the contractor's profit fall?",
-   "options": [
-    "By about 54%",
-    "By about 6%",
-    "By about 60%",
-    "By about 22%"
-   ],
-   "answer": 0,
-   "explain": "Costs go from ₹360 crore to about ₹381.6 crore, so profit drops from ₹40 crore to ₹18.4 crore. With thin margins, a clause that shares price rises with the owner matters a lot.",
-   "link": "https://indianinfrastructure.com/news/kcc-buildcon-receives-loas-for-packages-c-6a-c-5a-under-haryana-palwal-sonipat-orbital-rail-corridor-project-in-haryana-12943156"
-  },
-  {
-   "cat": "fin",
-   "topic": "\"Of\" and \"on\" in year two (calculation)",
-   "q": "Kavya pays ₹800 crore for a made-up pipeline that pays ₹100 crore a year for 15 years and is then handed back for nothing. Her true earning rate is about 9%. In year 2, roughly how much of the ₹100 crore is her own money coming back?",
-   "options": [
-    "₹28 crore",
-    "About ₹69.5 crore",
-    "About ₹53 crore",
-    "About ₹30.5 crore"
-   ],
-   "answer": 3,
-   "explain": "In year 1 she earns 9% of 800 = ₹72 crore, so ₹28 crore is her own money. In year 2 she earns 9% of 772, about ₹69.5 crore, and ₹30.5 crore comes back. The money-back part grows each year.",
-   "link": "https://docs.google.com/document/d/1QOYBl4LTozrJk9mUjIgQctA6sHaizlnB7tfMyBDUHZY/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "A promise that works like a gym membership (calculation)",
-   "q": "A made-up pipeline earns ₹5 crore a year, after costs, for each unit of gas it carries. One big customer tops up the owners to ₹120 crore in any year that falls short. It carries 18 units this year and 30 next year. What do the owners receive over the two years?",
-   "options": [
-    "₹240 crore",
-    "₹210 crore",
-    "₹270 crore",
-    "₹300 crore"
-   ],
-   "answer": 2,
-   "explain": "This year 18 units earn ₹90 crore, topped up to ₹120 crore. Next year 30 units earn ₹150 crore, with no top-up. The promise sets a floor in bad years and leaves the upside with the owners.",
-   "link": "https://docs.google.com/document/d/1QOYBl4LTozrJk9mUjIgQctA6sHaizlnB7tfMyBDUHZY/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Two pipes, two endings (calculation)",
-   "q": "Two made-up pipelines each cost ₹1,000 crore. Pipe A pays ₹110 crore a year for 20 years and can then be sold for ₹1,000 crore. Pipe B pays ₹120 crore a year for 20 years and is then handed back for nothing. Which has the higher yearly return (IRR)?",
-   "options": [
-    "B, at about 10.3% against 6%",
-    "B, at 12% against 11%",
-    "They are equal, at about 11%",
-    "A, at 11% against about 10.3%"
-   ],
-   "answer": 3,
-   "explain": "A returns the ₹1,000 crore at the end, so its ₹110 crore a year is all earnings: 11%. Part of B's ₹120 crore is Kavya's own money coming back, which pulls 12% down to about 10.3%.",
-   "link": "https://docs.google.com/document/d/1QOYBl4LTozrJk9mUjIgQctA6sHaizlnB7tfMyBDUHZY/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Buying in halfway (calculation)",
-   "q": "A made-up pipeline trust unit trades at ₹82. It will pay ₹12 a year for 12 more years and then be worth nothing. ₹1 a year for 12 years is worth about ₹7.94 today at 7%, ₹6.81 at 10% and ₹5.54 at 14.5%. What yearly return does a buyer at ₹82 earn?",
-   "options": [
-    "About 6.3%",
-    "About 14.6%",
-    "About 10%",
-    "About 7%"
-   ],
-   "answer": 2,
-   "explain": "82 ÷ 12 is about 6.83, which matches 10%. The 14.6% headline yield (12 ÷ 82) counts the buyer's own money coming back as if it were earnings.",
-   "link": "https://docs.google.com/document/d/1QOYBl4LTozrJk9mUjIgQctA6sHaizlnB7tfMyBDUHZY/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "The highest rate the deal can bear (calculation)",
-   "q": "A made-up pipeline clears ₹100 crore a year. Its ₹500 crore loan falls due in full and must be replaced with a new loan of the same size, paying interest only. The owners want at least ₹45 crore a year, and lenders want cash to be at least 2 times interest. What is the highest interest rate that meets both?",
-   "options": [
-    "20%",
-    "10%",
-    "11%",
-    "9%"
-   ],
-   "answer": 1,
-   "explain": "The lenders' test allows ₹50 crore of interest, or 10%. The owners' test allows ₹55 crore, or 11%. The tighter limit decides, and here it is the lenders'.",
-   "link": "https://docs.google.com/document/d/1QOYBl4LTozrJk9mUjIgQctA6sHaizlnB7tfMyBDUHZY/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Passing every test but one (calculation)",
-   "q": "A made-up toll road earns ₹150 crore of tolls, spends ₹30 crore on upkeep and pays ₹90 crore of interest. The team tests three bad cases one at a time: tolls 10% lower, upkeep 20% higher, interest 10% higher. Each leaves cash to spare. What if all three happen together?",
-   "options": [
-    "₹15 crore is left after interest",
-    "There is a ₹30 crore shortfall",
-    "₹21 crore is left after interest",
-    "Nothing is left after interest"
-   ],
-   "answer": 3,
-   "explain": "135 − 36 − 99 = 0. Alone, the three cases leave ₹15 crore, ₹24 crore and ₹21 crore. Bad news often arrives together, so an investment committee should ask for the combined case.",
-   "link": "https://docs.google.com/document/d/1DhnoafIJre0dnwbwywqIJFosraXXCg0B7vvDePz2QD8/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "A fixed fee meets rising costs (calculation)",
-   "q": "Kavya wins a made-up power line with a flat charge of ₹100 crore a year for 35 years. Upkeep is ₹15 crore in the first year and grows 6% a year, so it doubles about every 12 years. What is left after upkeep around year 25?",
-   "options": [
-    "About ₹55 crore",
-    "About ₹40 crore",
-    "₹85 crore, as in year one",
-    "About ₹70 crore"
-   ],
-   "answer": 1,
-   "explain": "Two doublings take upkeep from ₹15 crore to about ₹60 crore. Income stays flat, so the cash left more than halves. A bid that uses only first-year costs will be too low.",
-   "link": "https://docs.google.com/document/d/10SAQpDTi8376u34IawXCFEx2zAXTwzh6Gaw_R384Y5k/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Selling homes before they are built (calculation)",
-   "q": "A made-up township developer needs ₹100 crore now. It can borrow at 12%, with interest added to the loan and everything repaid in 3 years. Or it can sell plots today for ₹100 crore that would fetch ₹130 crore in 3 years. (1.12 multiplied by itself three times is about 1.40.) Which costs less?",
-   "options": [
-    "Selling now: it gives up ₹130 crore, not about ₹140 crore",
-    "Borrowing: it costs 12%, against 30% given up by selling early",
-    "Borrowing: it owes ₹136 crore, but keeps plots that are sure to gain value",
-    "They cost the same, as both raise ₹100 crore today"
-   ],
-   "answer": 0,
-   "explain": "The 30% discount is spread over three years, so it works out at about 9% a year. Selling early also passes the price risk to the buyer, although the developer loses the gain if prices jump.",
-   "link": "https://docs.google.com/document/d/1iTZAAqUDeuz9yHBv__UVToMwkD1ScFSIKMOic4r_34s/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "A fare rise on a fixed-cost railway (calculation)",
-   "q": "A made-up metro collects ₹500 crore in fares and spends ₹450 crore running trains, whatever the passenger numbers. It raises fares by 20% and loses 10% of its passengers. What happens to its operating surplus?",
-   "options": [
-    "It rises from ₹50 crore to ₹54 crore",
-    "It rises from ₹50 crore to ₹90 crore",
-    "It falls from ₹50 crore to nothing",
-    "It rises from ₹50 crore to ₹100 crore"
-   ],
-   "answer": 1,
-   "explain": "Fares become 500 × 1.2 × 0.9 = ₹540 crore while costs stay put. The surplus improves, but the city now has more people on the road, a cost that never appears in the metro's accounts.",
-   "link": "https://docs.google.com/document/d/1YdoinvtbL0c138PlmHFDPEHLgR8GC8ik1AZSnNRgFgY/edit"
-  },
-  {
-   "cat": "review",
-   "topic": "Small move, big swing (earlier miss, new wording)",
-   "q": "An invented power company has an enterprise value of ₹800 crore and net debt of ₹600 crore. Good news lifts the enterprise value by 5%, with debt unchanged. What happens to the value of the equity?",
-   "options": [
-    "It rises by about 6.7%",
-    "It rises by 20%",
-    "It rises by 5%",
-    "It rises by 40%"
-   ],
-   "answer": 1,
-   "explain": "Equity is 800 − 600 = ₹200 crore. The whole ₹40 crore gain goes to shareholders, and 40 ÷ 200 is 20%. A 5% fall would hurt them just as much."
-  },
-  {
-   "cat": "review",
-   "topic": "The third tenant (earlier miss, new wording)",
-   "q": "An invented tower costs ₹60 lakh to build. With two tenants paying ₹4 lakh a year each, it costs ₹2 lakh a year to run. A third tenant pays the same rent and adds ₹50,000 of running costs. What happens to the yearly return on the build cost?",
-   "options": [
-    "It rises from 10% to about 11.7%",
-    "It rises from 10% to 15%",
-    "It rises from 10% to about 15.8%",
-    "It rises from about 13.3% to 20%"
-   ],
-   "answer": 2,
-   "explain": "Two tenants leave ₹6 lakh, or 10% of ₹60 lakh. The third adds ₹3.5 lakh, taking it to ₹9.5 lakh, or 15.8%. Remember to take running costs off rent first; 13.3% and 20% leave them out."
-  },
-  {
-   "cat": "review",
-   "topic": "One payment, two parts (earlier miss, new wording)",
-   "q": "A road company makes a single ₹120 crore payment to its lender at year end. The loan was ₹500 crore at the start of the year, at 9% interest. Tax is 25%. By how much does this payment lower the year's net profit?",
-   "options": [
-    "₹33.75 crore",
-    "₹90 crore",
-    "₹120 crore",
-    "₹45 crore"
-   ],
-   "answer": 0,
-   "explain": "Only the interest, 9% of 500 = ₹45 crore, is an expense, and it saves ₹11.25 crore of tax. The other ₹75 crore repays the loan, which lowers cash and debt but not profit."
+   "explain": "730 − 40 − 240 of interest leaves ₹450 crore on ₹3,000 crore of equity. It was 12% before the shops: interest is fixed, so all the extra income goes to the owners."
   }
  ]
 }
