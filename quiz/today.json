@@ -1,209 +1,209 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "week": 4,
  "questions": [
   {
    "cat": "study",
-   "topic": "A margin with electricity inside it (calculation)",
-   "q": "An invented tower company bills ₹600 crore of rent and ₹400 crore of electricity, which it passes on to tenants at cost. Its EBITDA is ₹420 crore. You are comparing it with a power line owner whose EBITDA margin is 85%. What is the fairest reading of the tower company's margin?",
+   "topic": "Ten more years of contract (calculation)",
+   "q": "An invented gas plant has ₹300 crore a year of cash available for debt. Lenders want that cash to be 1.5 times the yearly loan payment, and lend at 7% only against contracted years. At 7%, each ₹1 of yearly payment supports a loan of ₹9.1 over 15 years, or ₹11.65 over 25 years. How much more can the plant borrow if its contract runs 25 years instead of 15?",
    "options": [
-    "It is 42%, so the towers are half as efficient as the lines",
-    "It is 70% on rent; the pass-through electricity drags the reported margin down to 42%",
-    "It is 105%, because electricity should be taken out of revenue twice",
-    "It is 82%, because the electricity bill should be added to EBITDA"
-   ],
-   "answer": 1,
-   "explain": "420 ÷ 1,000 is 42%, but the ₹400 crore comes in and goes straight out, adding revenue and no profit. On rent alone the margin is 70%. Check what sits inside revenue before comparing margins across business models."
-  },
-  {
-   "cat": "study",
-   "topic": "When cover falls but profit doesn't (calculation)",
-   "q": "An invented regulated power line owner and an invented toll road each have EBITDA of ₹900 crore and interest of ₹300 crore. Higher rates lift interest to ₹400 crore for both. The regulator lets the line owner recover the extra interest through its tariff; tolls do not change. Ignoring tax, what happens?",
-   "options": [
-    "Cover stays at 3.0x for the line owner and falls to 2.25x for the road",
-    "Cover falls to 2.25x for both, and both lose ₹100 crore of profit",
-    "Cover falls to 2.5x for the line owner with profit unchanged; it falls to 2.25x for the road, which loses ₹100 crore",
-    "Cover rises to 3.3x for the line owner, because its EBITDA has gone up"
+    "About ₹2,000 crore more, or 67%",
+    "Nothing more, because yearly cash is unchanged",
+    "About ₹510 crore more, or 28%",
+    "About ₹765 crore more, or 42%"
    ],
    "answer": 2,
-   "explain": "The line owner's EBITDA rises to ₹1,000 crore, so cover is 1,000 ÷ 400 = 2.5x, but the extra income exactly pays the extra interest. A falling ratio does not always mean owners are worse off, so ask who pays for the change."
+   "explain": "The yearly payment is 300 ÷ 1.5 = ₹200 crore, so debt goes from about ₹1,820 crore to ₹2,330 crore. The contract is 67% longer, but distant payments are worth less today, so borrowing grows far less."
   },
   {
    "cat": "study",
-   "topic": "Four times EBITDA, five years left (calculation)",
-   "q": "Two invented companies each have net debt of ₹2,000 crore and EBITDA of ₹500 crore, or 4.0x. One owns a power line with 25 years of contract left. The other owns a toll right that ends in 5 years. The toll loan costs 9% and is repaid in five equal yearly instalments. What does the 4.0x hide?",
+   "topic": "EBITDA halves, owners cheer (calculation)",
+   "q": "An invented power plant earns revenue of ₹700 crore under contract, with running costs of ₹200 crore and loan payments of ₹330 crore a year. In year 15 the contract ends and the loan is fully repaid. In year 16 revenue falls 40% and running costs stay the same. Ignoring tax and capex, what happens to the owners' yearly cash?",
    "options": [
-    "The toll road's EBITDA over five years falls short of its repayments plus interest",
-    "Nothing: the same multiple means the same ability to repay",
-    "The toll road is safer, because its debt will be gone sooner",
-    "The power line is riskier, because 25 years of interest costs more"
+    "It rises from ₹170 crore to ₹220 crore",
+    "It falls from ₹500 crore to ₹220 crore",
+    "It falls from ₹170 crore to ₹90 crore",
+    "It falls below zero"
    ],
    "answer": 0,
-   "explain": "Five years of EBITDA is ₹2,500 crore. Repayments are ₹2,000 crore and interest on the shrinking balance is about ₹540 crore, so it falls short even before tax and resurfacing. For assets with an end date, read leverage next to the years remaining."
+   "explain": "EBITDA drops from ₹500 crore to ₹220 crore, but the ₹330 crore of loan payments has gone. Owners move from 500 − 330 = ₹170 crore to ₹220 crore. This is why owners care about the years after the contract even when lenders give them no credit."
   },
   {
    "cat": "study",
-   "topic": "The tenant who leaves (calculation)",
-   "q": "An invented tower company has revenue of ₹1,500 crore, EBITDA of ₹1,000 crore, depreciation of ₹400 crore, interest of ₹100 crore and capital of ₹5,000 crore. A weak tenant that pays 35% of revenue shuts down, and no costs can be cut. Who feels it most?",
+   "topic": "Growth that eats cash (calculation)",
+   "q": "Two invented companies each have revenue of ₹1,000 crore. A power line owner must invest ₹5 for each extra ₹1 of yearly revenue, and its operating cash flow is ₹400 crore. An engineering consultancy must invest ₹0.50, and its operating cash flow is ₹100 crore. Both raise their growth target from 10% to 20%. Counting only growth capex and holding operating cash flow steady, what happens to this year's free cash flow?",
    "options": [
-    "Lenders, as interest cover drops below 1x",
-    "Neither, as return on capital only falls from 12% to about 10%",
-    "Both equally, as every ratio falls by 35%",
-    "Owners: cover is still about 4.75x, but return on capital falls from 12% to 1.5%"
+    "Line owner: ₹300 crore to ₹200 crore; consultancy: ₹50 crore to zero",
+    "Both fall by ₹100 crore",
+    "Line owner: ₹400 crore to −₹100 crore; consultancy: ₹100 crore to ₹50 crore",
+    "Line owner: −₹100 crore to −₹600 crore; consultancy: ₹50 crore to zero"
    ],
    "answer": 3,
-   "explain": "Lost revenue is ₹525 crore, so EBITDA drops to ₹475 crore and EBIT from ₹600 crore to ₹75 crore. Low debt protects the lenders, not the owners. None of the six ratios would have warned you: customer concentration has to be checked separately."
+   "explain": "At 10% growth the line owner invests ₹500 crore and the consultancy ₹50 crore; at 20% those double. The line owner produces four times the operating cash, yet it is the one that must keep raising money. That is capital intensity at work."
   },
   {
    "cat": "study",
-   "topic": "Debt that sits next door (calculation)",
-   "q": "An invented road group shows net debt of ₹2,000 crore and EBITDA of ₹500 crore. It also owns half of a road trust that has net debt of ₹9,000 crore and EBITDA of ₹1,000 crore. The trust is a joint venture, so its debt is not in the group's figures. What is the group's net debt to EBITDA if you include its half share?",
+   "topic": "Three times covered, still short (calculation)",
+   "q": "An invented toll road has EBITDA of ₹300 crore and interest of ₹100 crore, so interest cover is a comfortable 3.0x. This year it must also repay ₹160 crore of principal and spend ₹60 crore on resurfacing. Ignoring tax, can this year's cash meet its loan payments?",
    "options": [
-    "4.0x",
-    "7.3x",
-    "6.5x",
-    "9.0x"
-   ],
-   "answer": 2,
-   "explain": "Add half of each: (2,000 + 4,500) ÷ (500 + 500) = 6.5x. The 7.3x answer adds the whole trust. Joint venture lenders often cannot claim on the parent, but the group's economic exposure is still larger than 4.0x suggests."
-  },
-  {
-   "cat": "study",
-   "topic": "A ratio that looks too good",
-   "q": "You are auditing a three-company dashboard. For one company, EBITDA margin (55%) and interest cover (8x) look sensible, but net debt to EBITDA shows 0.2x when you expected about 2x. Its annual report is in ₹ million, while the other two report in ₹ crore. What is the most likely error?",
-   "options": [
-    "All of its figures were left in ₹ million",
-    "Its net debt was converted to ₹ crore, but its EBITDA was left in ₹ million",
-    "Its EBITDA was converted to ₹ crore, but its net debt was left in ₹ million",
-    "Its interest was left out of EBITDA"
+    "Yes, with ₹200 crore to spare",
+    "No, it is ₹20 crore short",
+    "Yes, with ₹40 crore to spare",
+    "No, it is ₹160 crore short"
    ],
    "answer": 1,
-   "explain": "₹1 crore is ₹10 million, so mixing units throws a ratio out by exactly ten times. If every figure were in ₹ million, all the ratios would still be right. If only net debt had stayed in ₹ million, the ratio would show 20x."
+   "explain": "After resurfacing, ₹240 crore is left against ₹260 crore of interest and principal, or cover of about 0.92x. Interest cover ignores both principal and upkeep, which is why project lenders look at debt service cover instead."
   },
   {
-   "cat": "infra",
-   "topic": "When tolls stop keeping up (calculation)",
-   "q": "National highway tolls rise each year by 3% plus 40% of the change in wholesale prices. You own a toll road whose running costs rise in line with wholesale prices. Ignoring traffic, above what level of wholesale inflation do your tolls start growing more slowly than your costs?",
+   "cat": "study",
+   "topic": "Better ratios, worse road",
+   "q": "An invented toll road's free cash flow jumps from ₹100 crore to ₹180 crore, and net debt to EBITDA improves from 4.0x to 3.6x. Traffic, tolls and EBITDA are all flat. Spending on resurfacing per kilometre has halved. As a buyer, what should you do with these ratios?",
    "options": [
-    "3%",
-    "4.2%",
-    "7.5%",
-    "5%"
-   ],
-   "answer": 3,
-   "explain": "Tolls match inflation when 3% + 0.4 × inflation = inflation, which gives 5%. Below that, tolls outrun costs; at 10% inflation they rise only 7%. The formula protects owners well in calm years and only partly in inflationary ones.",
-   "link": "https://indianinfrastructure.com/news/morth-sets-revised-wpi-linking-factor-of-2388-for-annual-highway-toll-revision-from-april-2027-12959042"
-  },
-  {
-   "cat": "infra",
-   "topic": "Berths ready, channel late",
-   "q": "At Tuna Tekra, Essar will spend ₹1,553 crore on its terminal and Deendayal Port ₹723 crore on common facilities, under a 30-year concession. Suppose Essar's berths are finished on time, but the port's share of the work runs a year late and ships cannot use them. You are lending to Essar's company. Which contract term would protect you best?",
-   "options": [
-    "Compensation from the port and a longer concession for delays it causes",
-    "The right to set cargo tariffs by market conditions",
-    "A lower revenue share for the port once cargo passes a set level",
-    "A penalty on Essar if its own berths are finished late"
-   ],
-   "answer": 0,
-   "explain": "Interest keeps running while the berths sit idle, so the party that caused the delay should pay for it and give back the lost time. Pricing freedom and revenue share terms help only once ships arrive. The delay is invented, and the article does not describe these terms.",
-   "link": "https://indianinfrastructure.com/news/deendayal-port-signs-rs-2276-billion-agreement-with-essar-for-tuna-tekra-terminal-12959283"
-  },
-  {
-   "cat": "infra",
-   "topic": "Fixed royalty or revenue share (calculation)",
-   "q": "India's auditor found that rising royalties left some port terminals struggling. Take two invented terminals that each charge ₹4,000 a container and spend ₹1,000 running it. One pays the port a fixed ₹1,500 per container; the other pays 37.5% of revenue. Competition cuts the charge to ₹3,000. What does each keep per container?",
-   "options": [
-    "₹500 and ₹500",
-    "₹1,500 and ₹875",
-    "₹500 and ₹875",
-    "₹875 and ₹500"
+    "Pay more, because lower leverage makes the road safer",
+    "Ignore free cash flow and value the road on EBITDA alone",
+    "Work out normal resurfacing cost and rerun the ratios with it",
+    "Assume the operator has become more efficient and carry the saving forward"
    ],
    "answer": 2,
-   "explain": "Both kept ₹1,500 before. Now the first keeps 3,000 − 1,000 − 1,500 = ₹500, and the second 3,000 − 1,000 − 1,125 = ₹875. A revenue share makes the port absorb part of a price fall, while a fixed royalty leaves all of it with the operator.",
-   "link": "https://calm.cag.gov.in//storage/media/DwiOoOKXcs2mYwVUewkjFMRxWTIkf6UQfC4Eaqjx.pdf"
+   "explain": "With EBITDA flat, the extra cash came from spending less on upkeep, and that bill may simply be waiting for the next owner. Using EBITDA alone would hide the problem completely, because resurfacing capex sits below it."
+  },
+  {
+   "cat": "study",
+   "topic": "Debt that became rent (calculation)",
+   "q": "An invented tower company has net debt of ₹1,200 crore and EBITDA of ₹300 crore. It sells some towers for ₹500 crore, repays debt, and rents them back for ₹60 crore a year. Your dashboard treats rent as a running cost. A cautious lender instead counts rent as debt worth 8 times the yearly rent and adds the rent back to EBITDA. What do the two views show after the sale?",
+   "options": [
+    "Dashboard about 2.9x; lender about 3.9x",
+    "Dashboard about 2.3x; lender about 3.9x",
+    "Both about 2.9x",
+    "Dashboard about 4.0x; lender about 2.9x"
+   ],
+   "answer": 0,
+   "explain": "Dashboard: 700 ÷ 240 = 2.9x, a big improvement from 4.0x. Lender: (700 + 480) ÷ 300 = 3.9x, almost no change. The company swapped one fixed promise for another, so check rent commitments before praising lower debt."
   },
   {
    "cat": "infra",
-   "topic": "Fifteen gigawatts wanted, four forecast",
-   "q": "Japan plans about 15 GW of power for AI data centres by fiscal 2031, but the grid operator's forecast covers only about 4 GW of it. Suppose that gap persists. Which position looks strongest for an investor?",
+   "topic": "A contract on something not yet built",
+   "q": "NRG has a 15-year deal to sell power to a cloud company from a $3.2 billion gas plant that should start in late 2029. Compare it with the owner of a nuclear plant already running that signs a similar deal with a tech company. Which risk does NRG carry that the nuclear owner mostly does not?",
    "options": [
-    "Land bought cheaply far from any substation, held until the grid arrives",
-    "A half-built data centre with a signed tenant but no confirmed power date",
-    "A fund that has ordered chips but has not yet picked a site",
-    "A site with a firm grid connection date, even if it cost more"
+    "The tech customer might fail to pay",
+    "Prices might be low once the contract ends",
+    "The plant might need unplanned repairs",
+    "The plant might cost more or open later than planned"
    ],
    "answer": 3,
-   "explain": "When power is the scarce input, whoever already holds it can choose tenants and negotiate better rents. A signed tenant is worth less if you cannot switch the building on, and tenants may be able to leave if the date slips.",
-   "link": "https://techtimes.com/articles/333033/20261228/japan-ai-data-center-plan-approved-grid-forecast-covers-only-about-4-15-gw-power-goal.htm"
+   "explain": "NRG has to spend the money and finish the plant before contract income starts. Customer credit, repairs and prices after the contract are risks for both owners. Even a strong buyer's signature does not build the plant.",
+   "link": "https://thetechcapital.com/nrg-hyperscaler-power-deal-3-2-billion-texas-generation-project"
   },
   {
-   "cat": "fin",
-   "topic": "Double your rupees, then fly home (calculation)",
-   "q": "An invented investor brings $5 million to India when a dollar costs ₹90, and puts it into a power line. Six years later the stake is sold for ₹90 crore, and a dollar costs ₹120. What did they earn in dollars?",
+   "cat": "infra",
+   "topic": "What a deposit really costs a bank (calculation)",
+   "q": "Eligible infrastructure bonds are free of the reserve rules that apply to deposits. Suppose a bank pays 7% on deposits. Of every ₹100, it must hold ₹3 as cash earning nothing and ₹18 in government bonds earning 6.5%. What does each lendable ₹100 from deposits cost, and how does that compare with a 10-year infrastructure bond at 7.94%?",
    "options": [
-    "2.0 times their money, about 12% a year",
-    "1.5 times their money, about 7% a year",
-    "1.33 times their money, about 5% a year",
-    "1.5 times their money, about 12% a year"
+    "About 7.0%, so the bond costs almost 1 point more",
+    "About 7.4%, so the bond costs about half a point more",
+    "About 8.9%, so the bond is about 1 point cheaper",
+    "About 7.9%, so the two cost the same"
    ],
    "answer": 1,
-   "explain": "$5 million was ₹45 crore, so the rupee money doubled. But ₹90 crore at ₹120 is $7.5 million, or 1.5 times, which is about 7% a year over six years. The 12% is right too, but only in rupees.",
-   "link": "https://docs.google.com/document/d/1vixdEMbj0PzFYJ3rQjLBCWS1zJVKsAFYCbVcHXJsgi4/edit"
+   "explain": "The bank pays ₹7, earns 18 × 6.5% = ₹1.17 back, and can lend only ₹79: 5.83 ÷ 79 = 7.4%. The exemption narrows the gap but does not close it here. The rest is the price of 10-year money that will not leave early. The deposit figures are invented.",
+   "link": "https://propnewstime.com/latestnewsstories/NDM3ODI=/indian-banks-plan-inr-300-billion-infrastructure-bond-fundraising-as-liquidity-tightens"
   },
   {
-   "cat": "fin",
-   "topic": "Is the hedged loan really cheaper? (calculation)",
-   "q": "Kavya can borrow for one year at 11% in rupees or 6% in dollars. A dollar costs ₹90 today, and a bank offers to sell her dollars in a year at a fixed ₹96. If she wants no currency risk, which loan should she take?",
+   "cat": "infra",
+   "topic": "Lending against land that isn't sold yet",
+   "q": "The new railways law allows revenue from land development around lines to be shared. Suppose a private line expects 60% of its income from fares and 40% from selling station-area plots in its first five years. You are the lender. Which approach is most sensible?",
    "options": [
-    "The rupee loan: the hedged dollar loan works out at about 13%",
-    "The dollar loan: hedged, it works out at about 6%",
-    "The dollar loan: hedged, it works out at about 10%",
-    "Either one: hedging always makes the two cost exactly the same"
+    "Size the loan mainly on fares, and use land money to repay early when it arrives",
+    "Size the loan on total income, since land spreads the risk away from fares",
+    "Size the loan mainly on land, since plots are sold before fares build up",
+    "Refuse any project with land income, since it can never support debt"
    ],
    "answer": 0,
-   "explain": "For each ₹90 borrowed she repays 1.06 × 96 = ₹101.8, a cost of about 13.1%. The two loans would match at a fixed price of about ₹94.2. Hedged costs tend towards the rupee rate, but the quote you actually get decides it.",
-   "link": "https://docs.google.com/document/d/1vixdEMbj0PzFYJ3rQjLBCWS1zJVKsAFYCbVcHXJsgi4/edit"
+   "explain": "Plot sales come in lumps, depend on the property market, and often suffer when the line is late, so they can fail together with fares. Treating them as extra repayment lets the lender benefit without relying on them. The 60:40 split is invented.",
+   "link": "https://indianinfrastructure.com/news/railways-amendment-bill-2026-passed-in-lok-sabha-12962827"
   },
   {
-   "cat": "fin",
-   "topic": "The bill that grows twice (calculation)",
-   "q": "In an invented Dabhol-style contract, a state board owes a fixed ₹1,000 crore a year plus ₹2 for each unit it uses. It expected to use 500 crore units, or ₹4 a unit. It uses only 200 crore. The whole price is linked to the dollar, which goes from ₹80 to ₹100. What does each unit now cost?",
+   "cat": "infra",
+   "topic": "Why metros look for soft loans (calculation)",
+   "q": "Jaipur Metro Phase II is estimated at ₹13,038 crore. Suppose 60% is borrowed and the line earns ₹200 crore a year after running costs. How well does that cover interest on a development bank loan at 2%, and on a commercial loan at 8%?",
    "options": [
-    "₹5.00",
-    "₹7.00",
-    "₹8.75",
-    "₹7.50"
+    "About 2.1x and 0.5x",
+    "About 0.8x and 0.2x",
+    "About 1.3x and 0.3x",
+    "About 1.3x and 1.0x"
    ],
    "answer": 2,
-   "explain": "Low use alone takes the price to 1,000 ÷ 200 + 2 = ₹7. The dollar then adds 25% to all of it, giving ₹8.75. The two risks multiply, and here both sit with a customer that earns only rupees.",
-   "link": "https://docs.google.com/document/d/1vixdEMbj0PzFYJ3rQjLBCWS1zJVKsAFYCbVcHXJsgi4/edit"
+   "explain": "The loan is about ₹7,820 crore, so interest is about ₹156 crore at 2% and ₹626 crore at 8%. Even the soft loan leaves little for principal, and if it is in foreign currency it adds exchange rate risk. The funding mix and earnings are invented.",
+   "link": "https://indianinfrastructure.com/news/jv-of-ashoka-buildcon-sam-india-builtwell-receive-loas-for-civil-works-under-jaipur-metro-rail-project-phase-ii-12962772"
   },
   {
    "cat": "fin",
-   "topic": "An airport with two currencies",
-   "q": "An invented airport earns 40% of its income in dollars, from foreign airlines and duty-free shops, and the rest in rupees. Dollar loans carry a lower rate than rupee loans. The owner wants the saving without betting on the rupee. What is the most sensible plan?",
+   "topic": "Who cares most about fault? (calculation)",
+   "q": "An invented road contract pays 90% of the loan if the company is at fault. If the government is at fault, it pays the whole loan plus 150% of the owners' ₹400 crore. Early on, ₹900 crore of loan is outstanding; near the end, only ₹100 crore. How do the stakes in a fight over fault change?",
    "options": [
-    "Borrow only in dollars, since the airport has some dollar income",
-    "Borrow only in rupees, since any dollar debt is a gamble",
-    "Borrow only in dollars and hedge just the first year",
-    "Borrow partly in dollars, keeping those payments within its dollar income"
+    "Both the bank's and the owners' stakes shrink by the same share",
+    "The bank's stake falls from ₹90 crore to ₹10 crore; the owners' stays at ₹600 crore",
+    "The bank's stake stays at ₹90 crore; the owners' falls to zero",
+    "The bank's stake falls from ₹810 crore to ₹90 crore; the owners' rises to ₹700 crore"
+   ],
+   "answer": 1,
+   "explain": "The bank risks only the unpaid 10%, which shrinks as the loan is repaid. The owners get either nothing or ₹600 crore, whatever the loan balance. So late in the contract, do not count on the bank to push as hard as you.",
+   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "How sure must you be to fight? (calculation)",
+   "q": "Kavya is offered ₹80 crore today to settle a claim. If she fights and wins, she gets ₹280 crore in four years, including interest. If she loses, she gets nothing. Either way she pays ₹20 crore of costs at the end. She wants 12% a year, and ₹1 today is worth about ₹1.57 in four years. Above roughly what chance of winning should she fight?",
+   "options": [
+    "29%",
+    "36%",
+    "45%",
+    "52%"
    ],
    "answer": 3,
-   "explain": "Dollar income that pays dollar debt is a natural hedge, so that slice needs no forward contract. Beyond it, rupee income would be paying dollar bills. Borrowing only in rupees is safe, but gives up a saving the airport can take without a currency bet.",
-   "link": "https://docs.google.com/document/d/1vixdEMbj0PzFYJ3rQjLBCWS1zJVKsAFYCbVcHXJsgi4/edit"
+   "explain": "₹80 crore today equals about ₹126 crore in four years. She needs that plus ₹20 crore of costs, so 146 ÷ 280 = 52%. The 29% answer simply divides 80 by 280, forgetting both the wait and the costs.",
+   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Repaid in full, slowly (calculation)",
+   "q": "A new duty costs an invented solar developer ₹40 crore today. The regulator agrees it is a change in law and lets the developer recover ₹4 crore a year for 10 years, with nothing for the wait. The developer's money costs 10% a year, and at that rate ₹1 a year for 10 years is worth ₹6.14 today. How much of the cost has it really recovered?",
+   "options": [
+    "All of it",
+    "About 90%",
+    "About 61%",
+    "About 39%"
+   ],
+   "answer": 2,
+   "explain": "4 × 6.14 = ₹24.6 crore in today's money, about 61% of ₹40 crore. Winning the argument is only half the protection. The contract also needs a line on carrying cost, which pays for the time you wait.",
+   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "Writing a better exit clause",
+   "q": "The Delhi airport line fight turned on whether the metro company had to finish repairs within 90 days or only take \"effective steps\". You are advising the operator on a new contract. Which wording would best avoid a repeat?",
+   "options": [
+    "An independent engineer named in advance certifies by day 90 whether trains can run at a stated speed",
+    "The metro company must use its best efforts to complete all material repairs within 90 days",
+    "The operator may leave on day 90 if it reasonably believes that the defects remain",
+    "Any dispute about repairs goes to three arbitrators, whose decision is final"
+   ],
+   "answer": 0,
+   "explain": "A measurable test and an agreed judge leave little to argue about. \"Best efforts\", \"material\" and \"reasonably\" are fuzzy words that bring back the same fight, and arbitration only decides who settles it. In Delhi the award itself was contested for years.",
+   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
   },
   {
    "cat": "review",
-   "topic": "A bigger payout, a lower price (earlier miss, new wording)",
-   "q": "An invented road InvIT pays ₹8 a unit and trades at ₹100, an 8% yield. Higher tolls lift the payout to ₹8.40. In the same month bond yields rise, and investors now want 8.75% from the InvIT. Roughly where should the unit price settle?",
+   "topic": "More debt, more profit (earlier miss, new wording)",
+   "q": "An invented airport has EBIT of ₹900 crore and interest of ₹150 crore, so EBIT covers interest 6 times. It borrows 60% more at the same interest rate to build a terminal, which lifts EBIT by 20%. What is its interest cover now?",
    "options": [
-    "₹96",
-    "₹105",
-    "₹91",
-    "₹100"
+    "7.2x",
+    "4.5x",
+    "3.75x",
+    "5.0x"
    ],
-   "answer": 0,
-   "explain": "Price is payout ÷ required yield: 8.40 ÷ 0.0875 = ₹96. The payout grew 5%, but the yield investors want rose by more than 9% of its old level, so the price still falls. The ₹105 answer counts the payout and ignores the new yield."
+   "answer": 1,
+   "explain": "EBIT becomes ₹1,080 crore and interest ₹240 crore, so cover is 4.5x. Interest rises in line with debt, so cover falls whenever debt grows faster than EBIT. The 3.75x answer forgets the extra EBIT."
   }
  ]
 }
