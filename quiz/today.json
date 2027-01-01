@@ -1,209 +1,211 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "week": 4,
  "questions": [
   {
    "cat": "study",
-   "topic": "Ten more years of contract (calculation)",
-   "q": "An invented gas plant has ₹300 crore a year of cash available for debt. Lenders want that cash to be 1.5 times the yearly loan payment, and lend at 7% only against contracted years. At 7%, each ₹1 of yearly payment supports a loan of ₹9.1 over 15 years, or ₹11.65 over 25 years. How much more can the plant borrow if its contract runs 25 years instead of 15?",
+   "topic": "Following a toll refund through (calculation)",
+   "q": "You add a toll refund scenario to your model. An invented toll road has toll revenue of ₹800 crore, EBITDA of ₹600 crore, interest of ₹240 crore and tax at 25%. Now 5% of tolls must be refunded, and no costs change. If the change flows through correctly, what happens to net profit and to EBITDA interest cover?",
    "options": [
-    "About ₹2,000 crore more, or 67%",
-    "Nothing more, because yearly cash is unchanged",
-    "About ₹510 crore more, or 28%",
-    "About ₹765 crore more, or 42%"
+    "Profit falls ₹40 crore; cover goes from 2.50x to 2.33x",
+    "Profit falls ₹30 crore; cover stays at 2.50x",
+    "Profit falls ₹30 crore; cover goes from 2.50x to 2.33x",
+    "Profit falls ₹30 crore; cover goes from 2.50x to 2.38x"
    ],
    "answer": 2,
-   "explain": "The yearly payment is 300 ÷ 1.5 = ₹200 crore, so debt goes from about ₹1,820 crore to ₹2,330 crore. The contract is 67% longer, but distant payments are worth less today, so borrowing grows far less."
+   "explain": "The refund is ₹40 crore, so EBITDA drops to ₹560 crore and cover to 560 ÷ 240 = 2.33x. Lower tax softens the hit to profit, leaving ₹30 crore. The 2.38x answer cuts EBITDA by 5%, but with fixed costs a 5% fall in revenue takes 6.7% off EBITDA."
   },
   {
    "cat": "study",
-   "topic": "EBITDA halves, owners cheer (calculation)",
-   "q": "An invented power plant earns revenue of ₹700 crore under contract, with running costs of ₹200 crore and loan payments of ₹330 crore a year. In year 15 the contract ends and the loan is fully repaid. In year 16 revenue falls 40% and running costs stay the same. Ignoring tax and capex, what happens to the owners' yearly cash?",
+   "topic": "The year that did not move",
+   "q": "An AI reviewer says your toll model's formulas look fine. To test it, you raise the toll rate input by 10%. Revenue for years 1 to 5 was 200, 210, 220, 231 and 243. It is now 220, 231, 220, 254 and 267. What is the most likely problem?",
    "options": [
-    "It rises from ₹170 crore to ₹220 crore",
-    "It falls from ₹500 crore to ₹220 crore",
-    "It falls from ₹170 crore to ₹90 crore",
-    "It falls below zero"
+    "Year 3 is a typed number, and year 4 does not build on year 3",
+    "Year 3 is a typed number, and year 4 grows from year 3",
+    "The toll rate input is linked only to years 1 and 2",
+    "Traffic growth in year 3 has been set to zero"
    ],
    "answer": 0,
-   "explain": "EBITDA drops from ₹500 crore to ₹220 crore, but the ₹330 crore of loan payments has gone. Owners move from 500 − 330 = ₹170 crore to ₹220 crore. This is why owners care about the years after the contract even when lenders give them no credit."
+   "explain": "Only year 3 ignored the new toll, so someone probably typed over its formula. If year 4 grew from year 3, it would have stayed near 231 too. Changing one input and watching what fails to move is a quick test that a read-through can miss."
   },
   {
    "cat": "study",
-   "topic": "Growth that eats cash (calculation)",
-   "q": "Two invented companies each have revenue of ₹1,000 crore. A power line owner must invest ₹5 for each extra ₹1 of yearly revenue, and its operating cash flow is ₹400 crore. An engineering consultancy must invest ₹0.50, and its operating cash flow is ₹100 crore. Both raise their growth target from 10% to 20%. Counting only growth capex and holding operating cash flow steady, what happens to this year's free cash flow?",
+   "topic": "Two reviewers, same blind spots (calculation)",
+   "q": "Your model has 20 errors. On its own, your audit would catch 60% of them, and an AI reviewer would catch 50%. How many errors are left after both, if what each one catches is unrelated, and how bad could it get if the two tend to catch the same ones?",
    "options": [
-    "Line owner: ₹300 crore to ₹200 crore; consultancy: ₹50 crore to zero",
-    "Both fall by ₹100 crore",
-    "Line owner: ₹400 crore to −₹100 crore; consultancy: ₹100 crore to ₹50 crore",
-    "Line owner: −₹100 crore to −₹600 crore; consultancy: ₹50 crore to zero"
+    "None either way, because 60% plus 50% is over 100%",
+    "2 left, rising to as many as 4",
+    "8 left, rising to as many as 10",
+    "4 left, rising to as many as 8"
    ],
    "answer": 3,
-   "explain": "At 10% growth the line owner invests ₹500 crore and the consultancy ₹50 crore; at 20% those double. The line owner produces four times the operating cash, yet it is the one that must keep raising money. That is capital intensity at work."
+   "explain": "You miss 8, and the AI catches half of those, leaving 4. If everything the AI finds is something you already found, all 8 remain. A second reviewer adds most when it checks differently from you.",
+   "link": "https://arxiv.org/pdf/0804.0797.pdf"
   },
   {
    "cat": "study",
-   "topic": "Three times covered, still short (calculation)",
-   "q": "An invented toll road has EBITDA of ₹300 crore and interest of ₹100 crore, so interest cover is a comfortable 3.0x. This year it must also repay ₹160 crore of principal and spend ₹60 crore on resurfacing. Ignoring tax, can this year's cash meet its loan payments?",
+   "topic": "Small error rates add up (calculation)",
+   "q": "The debt cover figure in your model depends on a chain of 50 different formula cells. Suppose each cell has a 1% chance of being wrong, independently of the others. Roughly what is the chance that at least one of them is wrong?",
    "options": [
-    "Yes, with ₹200 crore to spare",
-    "No, it is ₹20 crore short",
-    "Yes, with ₹40 crore to spare",
-    "No, it is ₹160 crore short"
+    "1%",
+    "39%",
+    "50%",
+    "5%"
    ],
    "answer": 1,
-   "explain": "After resurfacing, ₹240 crore is left against ₹260 crore of interest and principal, or cover of about 0.92x. Interest cover ignores both principal and upkeep, which is why project lenders look at debt service cover instead."
+   "explain": "The chance that all 50 are right is 0.99 multiplied by itself 50 times, about 61%, so there is about a 39% chance of at least one error. Today's paper reports 2% to 5% of formula cells containing mistakes, which would make the odds much worse.",
+   "link": "https://arxiv.org/pdf/0804.0797.pdf"
   },
   {
    "cat": "study",
-   "topic": "Better ratios, worse road",
-   "q": "An invented toll road's free cash flow jumps from ₹100 crore to ₹180 crore, and net debt to EBITDA improves from 4.0x to 3.6x. Traffic, tolls and EBITDA are all flat. Spending on resurfacing per kilometre has halved. As a buyer, what should you do with these ratios?",
+   "topic": "Which error changes the decision? (calculation)",
+   "q": "A lender needs yearly cash to be at least 1.20 times the loan payment. In your model the tightest year is year 6, with cash of ₹250 crore against a payment of ₹200 crore. Year 2 has cash of ₹320 crore against the same payment. An AI reviewer finds four errors. Ignoring tax, which one on its own breaks the lender's test?",
    "options": [
-    "Pay more, because lower leverage makes the road safer",
-    "Ignore free cash flow and value the road on EBITDA alone",
-    "Work out normal resurfacing cost and rerun the ratios with it",
-    "Assume the operator has become more efficient and carry the saving forward"
+    "Year 2 cash is overstated by ₹40 crore",
+    "The sale price in year 20 is overstated by ₹500 crore",
+    "Year 6 running costs are understated by ₹12 crore",
+    "Year 6 depreciation is understated by ₹60 crore"
    ],
    "answer": 2,
-   "explain": "With EBITDA flat, the extra cash came from spending less on upkeep, and that bill may simply be waiting for the next owner. Using EBITDA alone would hide the problem completely, because resurfacing capex sits below it."
+   "explain": "Year 6 cover becomes 238 ÷ 200 = 1.19x, just under the limit. It is the smallest error, but it hits the tightest year. Year 2 still has 1.40x, depreciation is not cash, and a year 20 sale does not help with loan payments in year 6."
   },
   {
    "cat": "study",
-   "topic": "Debt that became rent (calculation)",
-   "q": "An invented tower company has net debt of ₹1,200 crore and EBITDA of ₹300 crore. It sells some towers for ₹500 crore, repays debt, and rents them back for ₹60 crore a year. Your dashboard treats rent as a running cost. A cautious lender instead counts rent as debt worth 8 times the yearly rent and adds the rent back to EBITDA. What do the two views show after the sale?",
+   "topic": "A return ratio with debt mixed in (calculation)",
+   "q": "Two invented port companies each earn EBIT of ₹100 crore on ₹1,000 crore of capital. Company A has no debt. Company B has ₹600 crore of debt at 8%. An AI-built dashboard shows return on capital of 10.0% for A and 5.2% for B. Ignoring tax, what should you conclude?",
    "options": [
-    "Dashboard about 2.9x; lender about 3.9x",
-    "Dashboard about 2.3x; lender about 3.9x",
-    "Both about 2.9x",
-    "Dashboard about 4.0x; lender about 2.9x"
+    "The dashboard takes off interest first; both really earn 10.0%",
+    "B runs its port about half as well as A",
+    "The dashboard leaves debt out of B's capital; B really earns 25.0%",
+    "Both figures are right, because debt lowers return on capital"
    ],
    "answer": 0,
-   "explain": "Dashboard: 700 ÷ 240 = 2.9x, a big improvement from 4.0x. Lender: (700 + 480) ÷ 300 = 3.9x, almost no change. The company swapped one fixed promise for another, so check rent commitments before praising lower debt."
+   "explain": "The 5.2% is (100 − 48) ÷ 1,000. That sets profit left for owners against capital supplied by both owners and lenders. Return on capital should use EBIT, so it compares the ports themselves and not how they were paid for."
   },
   {
    "cat": "infra",
-   "topic": "A contract on something not yet built",
-   "q": "NRG has a 15-year deal to sell power to a cloud company from a $3.2 billion gas plant that should start in late 2029. Compare it with the owner of a nuclear plant already running that signs a similar deal with a tech company. Which risk does NRG carry that the nuclear owner mostly does not?",
+   "topic": "Same potholes, different loser",
+   "q": "A parliamentary committee wants tolls refunded automatically on badly kept highways. Suppose that becomes a rule and no contracts are changed. Two roads have the same potholes. Road A belongs to an investor who paid upfront for the right to keep its tolls. Road B was built under the hybrid annuity model. Who loses the refunded tolls?",
    "options": [
-    "The tech customer might fail to pay",
-    "Prices might be low once the contract ends",
-    "The plant might need unplanned repairs",
-    "The plant might cost more or open later than planned"
+    "The private owner, on both roads",
+    "NHAI, on both roads",
+    "NHAI on Road A; the private owner on Road B",
+    "The private owner on Road A; NHAI on Road B"
    ],
    "answer": 3,
-   "explain": "NRG has to spend the money and finish the plant before contract income starts. Customer credit, repairs and prices after the contract are risks for both owners. Even a strong buyer's signature does not build the plant.",
-   "link": "https://thetechcapital.com/nrg-hyperscaler-power-deal-3-2-billion-texas-generation-project"
+   "explain": "On Road A the tolls belong to the investor. On a hybrid annuity road NHAI collects the tolls and pays the developer fixed amounts, so NHAI takes the direct hit. The developer could still face deductions under its own contract for poor upkeep.",
+   "link": "https://indianinfrastructure.com/news/pac-recommends-automatic-fastag-linked-toll-refunds-for-incomplete-and-poorly-maintained-highways-12967439"
   },
   {
    "cat": "infra",
-   "topic": "What a deposit really costs a bank (calculation)",
-   "q": "Eligible infrastructure bonds are free of the reserve rules that apply to deposits. Suppose a bank pays 7% on deposits. Of every ₹100, it must hold ₹3 as cash earning nothing and ₹18 in government bonds earning 6.5%. What does each lendable ₹100 from deposits cost, and how does that compare with a 10-year infrastructure bond at 7.94%?",
+   "topic": "What a 26% stake does not give you",
+   "q": "Karnataka's state generator will own 26% of a 1,600 MW coal plant that JSW Energy is building in Chhattisgarh. Suppose Karnataka's main aim is dependable electricity, more than dividends. Which term matters most to it?",
    "options": [
-    "About 7.0%, so the bond costs almost 1 point more",
-    "About 7.4%, so the bond costs about half a point more",
-    "About 8.9%, so the bond is about 1 point cheaper",
-    "About 7.9%, so the two cost the same"
+    "A seat on the board and a veto over new debt",
+    "A long-term contract giving its distributors a fixed share of the output",
+    "The right to buy JSW's shares first if JSW ever sells",
+    "A guaranteed minimum dividend every year"
    ],
    "answer": 1,
-   "explain": "The bank pays ₹7, earns 18 × 6.5% = ₹1.17 back, and can lend only ₹79: 5.83 ÷ 79 = 7.4%. The exemption narrows the gap but does not close it here. The rest is the price of 10-year money that will not leave early. The deposit figures are invented.",
-   "link": "https://propnewstime.com/latestnewsstories/NDM3ODI=/indian-banks-plan-inr-300-billion-infrastructure-bond-fundraising-as-liquidity-tightens"
+   "explain": "Owning shares gives a claim on profit, not on electricity. Without a purchase contract, the company could sell its power to whoever pays most. That contract would also help lenders, who want to see who will buy the output. The article does not say whether one is planned.",
+   "link": "https://indianinfrastructure.com/news/jsw-energy-and-kpcl-ink-jv-for-1600-mw-thermal-plant-in-chhattisgarh-12968965"
   },
   {
    "cat": "infra",
-   "topic": "Lending against land that isn't sold yet",
-   "q": "The new railways law allows revenue from land development around lines to be shared. Suppose a private line expects 60% of its income from fares and 40% from selling station-area plots in its first five years. You are the lender. Which approach is most sensible?",
+   "topic": "The cheaper battery that costs more (calculation)",
+   "q": "A Delhi distributor will test a battery that does not use lithium-ion. Take two invented batteries. Lithium costs ₹100 crore, and lenders fund 70% of it at 9%. The new type costs ₹90 crore, but lenders fund only 40% of it, at 11%. Owners want 16% on their money in both cases. Ignoring loan repayment and tax, what does the money cost each year?",
    "options": [
-    "Size the loan mainly on fares, and use land money to repay early when it arrives",
-    "Size the loan on total income, since land spreads the risk away from fares",
-    "Size the loan mainly on land, since plots are sold before fares build up",
-    "Refuse any project with land income, since it can never support debt"
+    "Lithium ₹11.1 crore; new type ₹12.6 crore",
+    "Lithium ₹11.1 crore; new type ₹10.0 crore",
+    "Lithium ₹6.3 crore; new type ₹4.0 crore",
+    "Lithium ₹16.0 crore; new type ₹14.4 crore"
    ],
    "answer": 0,
-   "explain": "Plot sales come in lumps, depend on the property market, and often suffer when the line is late, so they can fail together with fares. Treating them as extra repayment lets the lender benefit without relying on them. The 60:40 split is invented.",
-   "link": "https://indianinfrastructure.com/news/railways-amendment-bill-2026-passed-in-lok-sabha-12962827"
+   "explain": "Lithium: 70 × 9% + 30 × 16% = ₹11.1 crore. New type: 36 × 11% + 54 × 16% = ₹12.6 crore, although it is 10% cheaper to buy. This is one thing a successful trial can change: a track record makes lenders willing to fund more, at a lower rate.",
+   "link": "https://indianinfrastructure.com/news/bypl-giz-india-and-wri-india-partner-to-assess-alternative-battery-storage-technologies-12963178"
   },
   {
    "cat": "infra",
-   "topic": "Why metros look for soft loans (calculation)",
-   "q": "Jaipur Metro Phase II is estimated at ₹13,038 crore. Suppose 60% is borrowed and the line earns ₹200 crore a year after running costs. How well does that cover interest on a development bank loan at 2%, and on a commercial loan at 8%?",
+   "topic": "A data centre that can wait (calculation)",
+   "q": "An invented 1,000 MW data centre runs flat out all year. The grid is short of power for only 50 hours a year. The centre agrees to cut its use by 30% in those hours. New power plants cost $2 million per MW. Roughly how much building does this avoid, and how much of its yearly electricity does the centre give up?",
    "options": [
-    "About 2.1x and 0.5x",
-    "About 0.8x and 0.2x",
-    "About 1.3x and 0.3x",
-    "About 1.3x and 1.0x"
+    "$2 billion, and about 0.6%",
+    "$600 million, and about 30%",
+    "$600 million, and about 0.2%",
+    "$60 million, and about 0.2%"
    ],
    "answer": 2,
-   "explain": "The loan is about ₹7,820 crore, so interest is about ₹156 crore at 2% and ₹626 crore at 8%. Even the soft loan leaves little for principal, and if it is in foreign currency it adds exchange rate risk. The funding mix and earnings are invented.",
-   "link": "https://indianinfrastructure.com/news/jv-of-ashoka-buildcon-sam-india-builtwell-receive-loas-for-civil-works-under-jaipur-metro-rail-project-phase-ii-12962772"
+   "explain": "It avoids 300 MW of plant, worth $600 million. It gives up 30% of its power for 50 of 8,760 hours, or about 0.17% of the year's use. Grids are built for their few worst hours, which is why flexible demand can be worth so much.",
+   "link": "https://eta-publications.lbl.gov/sites/default/files/2026-11/lbnl_lllreview_122026.pdf"
   },
   {
    "cat": "fin",
-   "topic": "Who cares most about fault? (calculation)",
-   "q": "An invented road contract pays 90% of the loan if the company is at fault. If the government is at fault, it pays the whole loan plus 150% of the owners' ₹400 crore. Early on, ₹900 crore of loan is outstanding; near the end, only ₹100 crore. How do the stakes in a fight over fault change?",
+   "topic": "How far from a downgrade? (calculation)",
+   "q": "National Highways Infra Trust has debt of about 41% of what its roads are worth. Its rating agency has said that going above 49% could hurt the triple A. If the debt stays the same, roughly how far could the value of the roads fall before reaching that line?",
    "options": [
-    "Both the bank's and the owners' stakes shrink by the same share",
-    "The bank's stake falls from ₹90 crore to ₹10 crore; the owners' stays at ₹600 crore",
-    "The bank's stake stays at ₹90 crore; the owners' falls to zero",
-    "The bank's stake falls from ₹810 crore to ₹90 crore; the owners' rises to ₹700 crore"
+    "About 8%",
+    "About 16%",
+    "About 24%",
+    "About 51%"
    ],
    "answer": 1,
-   "explain": "The bank risks only the unpaid 10%, which shrinks as the loan is repaid. The owners get either nothing or ₹600 crore, whatever the loan balance. So late in the contract, do not count on the bank to push as hard as you.",
-   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
+   "explain": "On roads worth 100, debt is 41. Debt reaches 49% when value falls to 41 ÷ 0.49 = about 84, a drop of 16%. The 8% answer subtracts the two percentages, but it is the value underneath that is shrinking.",
+   "link": "https://docs.google.com/document/d/1mltLQDgvO6_7KL5_G9_bY9c_fL4JXps80EwvwR-9h2g/edit"
   },
   {
    "cat": "fin",
-   "topic": "How sure must you be to fight? (calculation)",
-   "q": "Kavya is offered ₹80 crore today to settle a claim. If she fights and wins, she gets ₹280 crore in four years, including interest. If she loses, she gets nothing. Either way she pays ₹20 crore of costs at the end. She wants 12% a year, and ₹1 today is worth about ₹1.57 in four years. Above roughly what chance of winning should she fight?",
+   "topic": "Enough cash, still no payment",
+   "q": "An invented road company holds ₹200 crore in a locked account, and its next loan payment is ₹50 crore. Its parent group has just collapsed. You own the road company's bonds. Given what happened to the Jharkhand road company, which question matters most this week?",
    "options": [
-    "29%",
-    "36%",
-    "45%",
-    "52%"
+    "Will traffic on the road grow next year?",
+    "Can the parent raise new money from its shareholders?",
+    "Does the road company have enough cash for this payment?",
+    "Could the parent's rescue process stop this account from paying you?"
    ],
    "answer": 3,
-   "explain": "₹80 crore today equals about ₹126 crore in four years. She needs that plus ₹20 crore of costs, so 146 ÷ 280 = 52%. The 29% answer simply divides 80 by 280, forgetting both the wait and the costs.",
-   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
+   "explain": "The cash is clearly there, four times over. In Jharkhand about ₹345 crore was available for a payment of about ₹76 crore, and it still was not made once a tribunal had paused payments across the group. Being able to pay is only half of it; the company must also be allowed and willing to.",
+   "link": "https://docs.google.com/document/d/1mltLQDgvO6_7KL5_G9_bY9c_fL4JXps80EwvwR-9h2g/edit"
   },
   {
    "cat": "fin",
-   "topic": "Repaid in full, slowly (calculation)",
-   "q": "A new duty costs an invented solar developer ₹40 crore today. The regulator agrees it is a change in law and lets the developer recover ₹4 crore a year for 10 years, with nothing for the wait. The developer's money costs 10% a year, and at that rate ₹1 a year for 10 years is worth ₹6.14 today. How much of the cost has it really recovered?",
+   "topic": "Chance of trouble, size of loss (calculation)",
+   "q": "Two invented loans of ₹100 crore each. Loan A, to a software firm, has a 4% chance of default, and the lender would get back ₹40 crore. Loan B, to a finished power line, has a 10% chance of default, and the lender would get back ₹85 crore. An ordinary rating looks at the chance of default; an expected loss rating also counts the damage. Which loan does each one favour?",
    "options": [
-    "All of it",
-    "About 90%",
-    "About 61%",
-    "About 39%"
-   ],
-   "answer": 2,
-   "explain": "4 × 6.14 = ₹24.6 crore in today's money, about 61% of ₹40 crore. Winning the argument is only half the protection. The contract also needs a line on carrying cost, which pays for the time you wait.",
-   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
-  },
-  {
-   "cat": "fin",
-   "topic": "Writing a better exit clause",
-   "q": "The Delhi airport line fight turned on whether the metro company had to finish repairs within 90 days or only take \"effective steps\". You are advising the operator on a new contract. Which wording would best avoid a repeat?",
-   "options": [
-    "An independent engineer named in advance certifies by day 90 whether trains can run at a stated speed",
-    "The metro company must use its best efforts to complete all material repairs within 90 days",
-    "The operator may leave on day 90 if it reasonably believes that the defects remain",
-    "Any dispute about repairs goes to three arbitrators, whose decision is final"
+    "Ordinary favours A; expected loss favours B",
+    "Ordinary favours B; expected loss favours A",
+    "Both favour A",
+    "Both favour B"
    ],
    "answer": 0,
-   "explain": "A measurable test and an agreed judge leave little to argue about. \"Best efforts\", \"material\" and \"reasonably\" are fuzzy words that bring back the same fight, and arbitration only decides who settles it. In Delhi the award itself was contested for years.",
-   "link": "https://docs.google.com/document/d/1aquhCYax5V8GniVhZcx5EMcypA1dp3i5Vx8Rw9aX0gI/edit"
+   "explain": "A is less likely to default. But its expected loss is 4% × 60 = ₹2.4 crore, against 10% × 15 = ₹1.5 crore for B. This is why the expected loss scale suits infrastructure: after a missed payment, the asset is usually still there and earning.",
+   "link": "https://docs.google.com/document/d/1mltLQDgvO6_7KL5_G9_bY9c_fL4JXps80EwvwR-9h2g/edit"
+  },
+  {
+   "cat": "fin",
+   "topic": "One downgrade, two bonds (calculation)",
+   "q": "A company has two bonds, each bought at ₹100 and paying ₹8 a year. One ends in 1 year, the other in 10. After a downgrade, buyers want 11% on both. At 11%, ₹1 a year for 10 years is worth ₹5.89 today, and ₹1 paid in year 10 is worth ₹0.35. Roughly how much does each bond's price fall?",
+   "options": [
+    "₹3 and ₹30",
+    "₹3 and ₹3",
+    "₹3 and ₹18",
+    "₹18 and ₹18"
+   ],
+   "answer": 2,
+   "explain": "The 1-year bond is worth 108 ÷ 1.11 = about ₹97. The 10-year bond is worth 8 × 5.89 + 100 × 0.35 = about ₹82. A longer bond locks you into the low payment for more years, though not 10 times the loss, because later shortfalls count for less today.",
+   "link": "https://docs.google.com/document/d/1mltLQDgvO6_7KL5_G9_bY9c_fL4JXps80EwvwR-9h2g/edit"
   },
   {
    "cat": "review",
-   "topic": "More debt, more profit (earlier miss, new wording)",
-   "q": "An invented airport has EBIT of ₹900 crore and interest of ₹150 crore, so EBIT covers interest 6 times. It borrows 60% more at the same interest rate to build a terminal, which lifts EBIT by 20%. What is its interest cover now?",
+   "topic": "What holds up a city's bond (earlier miss, new wording)",
+   "q": "An invented city has a bond rated AA+ with no state guarantee. Property tax flows first into a locked account that pays bondholders, and only the remainder goes to the city. Which news should worry bondholders most?",
    "options": [
-    "7.2x",
-    "4.5x",
-    "3.75x",
-    "5.0x"
+    "The state says it will not guarantee any city's future bonds",
+    "The council wants salaries paid from that account before bondholders",
+    "The water project funded by the bond is running six months late",
+    "Property tax collections are expected to grow more slowly next year"
    ],
    "answer": 1,
-   "explain": "EBIT becomes ₹1,080 crore and interest ₹240 crore, so cover is 4.5x. Interest rises in line with debt, so cover falls whenever debt grows faster than EBIT. The 3.75x answer forgets the extra EBIT."
+   "explain": "The rating rests on bondholders being first in line for a dedicated stream of tax. Letting salaries go ahead of them removes that support. There was never a state guarantee to lose, and slower growth still leaves the tax rising."
   }
  ]
 }
