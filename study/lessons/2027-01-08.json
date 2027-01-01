@@ -1,0 +1,54 @@
+{
+ "week": 5,
+ "kind": "Review",
+ "title": "Review, essay outline, frontier watch",
+ "titleHtml": "Review, essay outline, <i>frontier</i> watch",
+ "lead": "Close the week with a review, an outline on why IRR misleads, and a look at why India's rising interest rates matter for infrastructure valuations.",
+ "duration": "1 hour",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–30",
+     "text": "Review with Claude. Post \"review\" in the study thread with your weak-spots list and your three tariff-order observations."
+    },
+    {
+     "min": "30–45",
+     "text": "Essay outline. The angle: <strong>why IRR misleads</strong>. A one-line thesis and three points, with one infrastructure example. Write it yourself."
+    },
+    {
+     "min": "45–60",
+     "text": "Frontier watch. On 4 December 2026 the RBI raised the repo rate by 50 basis points to 6%, and the 10-year government bond yield touched about 7.33% (<a href=\"https://upstox.com/news/market-news/trading/bond-yields-jump-to-7-33-after-rbi-s-50-basis-point-repo-rate-hike-indian-rupee-strengthens-against-us-dollar/article-204474/\">Upstox report</a>). In October it had raised by 25 basis points to 5.5% (<a href=\"https://tradingeconomics.com/india/government-bond-yield/news/590105\">Trading Economics</a>). Write down what this does to the discount rates used for Indian infrastructure."
+    }
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Your essay thesis, in one sentence.",
+   "answer": [
+    "No model answer: this is yours. A strong thesis names who is misled by IRR and how, not just that IRR has flaws."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Frontier watch: how does a 50 basis point rise in the 10-year yield flow through to the value of a 25-year transmission asset?",
+   "answer": [
+    "The risk-free rate is the base of the discount rate (you'll build this next week in WACC). A higher base lifts the discount rate, which cuts the present value of long cash flows the most. Regulated returns fixed in a tariff don't rise with it, so the asset's value falls unless the regulator resets returns."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Essay outline saved.",
+    "Frontier watch note in your log.",
+    "Week 5 hours logged in column M of the plan sheet."
+   ]
+  }
+ ],
+ "later": []
+}

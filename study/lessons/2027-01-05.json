@@ -1,0 +1,87 @@
+{
+ "week": 5,
+ "kind": "Excel drill",
+ "title": "Excel drill: NPV, IRR, XNPV and a loan table",
+ "titleHtml": "Excel drill: <i>NPV</i>, IRR and a loan table",
+ "lead": "Build NPV by hand first, then check it with Excel's functions. Finish with a loan amortisation table, the building block of every debt schedule you'll meet in project finance.",
+ "duration": "1 hour · Excel open",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "From scratch: put Monday's cash flows in a row. Add a discount factor row, <code>=1/(1+$r)^year</code>, and a PV row. Sum the PVs. You should get 169.9."
+    },
+    {
+     "min": "15–25",
+     "text": "Check with <code>=NPV(r, year1:year4) + year0</code>. Note that Excel's NPV assumes the first cash flow is a year away, so year 0 goes outside it. Then <code>=IRR(year0:year4)</code>."
+    },
+    {
+     "min": "25–35",
+     "text": "XNPV and XIRR use real dates. Paste the dated flows below and use <code>=XNPV(10%, values, dates)</code> and <code>=XIRR(values, dates)</code>. Microsoft's <a href=\"https://support.microsoft.com/en-us/excel/functions/xirr-function\">XIRR page</a> shows the syntax."
+    },
+    {
+     "min": "35–60",
+     "text": "Loan table: 1,000 borrowed at 9% over 5 years, equal annual payments. Use <code>=PMT(9%, 5, -1000)</code> for the payment. Rows: opening balance, interest, principal, payment, closing balance."
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "text": "Date,Cash flow\n2027-01-01,-1000\n2027-12-31,300\n2028-12-31,350\n2029-12-31,400\n2030-12-31,450"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the annual payment on the loan?",
+   "options": [
+    "200.00",
+    "257.09",
+    "290.00",
+    "218.00"
+   ],
+   "answer": 1,
+   "explain": "PMT gives 257.09. In year 1, interest is 9% × 1,000 = 90, so principal is 167.09."
+  },
+  {
+   "type": "mcq",
+   "q": "You type <code>=NPV(10%, year0:year4)</code>, including the upfront cost inside the function. What goes wrong?",
+   "options": [
+    "Nothing",
+    "Excel discounts the upfront cost by a year, so the NPV comes out too low by about 10%",
+    "Excel returns an error",
+    "It gives the IRR instead"
+   ],
+   "answer": 1,
+   "explain": "NPV treats the first value as one period away. The result is the true NPV ÷ 1.1 (about 154.4 here instead of 169.9). This is one of the most common errors in real models."
+  },
+  {
+   "type": "reveal",
+   "summary": "Check all your answers",
+   "items": [
+    "NPV at 10%: 169.9. IRR: about 17.1%.",
+    "XNPV and XIRR give slightly different figures, because the dates aren't exactly one year apart.",
+    "Loan interest years 1 to 5: 90.00, 74.96, 58.57, 40.70, 21.23. Closing balance: 832.91, 650.78, 452.25, 235.86, 0."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W05_npv_irr_loan.xlsx."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Reading",
+   "title": "Financial functions (reference)",
+   "by": "Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/excel/financial-functions-reference",
+   "why": "Every Excel finance function in one list: PV, FV, RATE, NPER and more."
+  }
+ ]
+}

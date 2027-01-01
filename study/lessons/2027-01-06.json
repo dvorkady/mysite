@@ -1,0 +1,101 @@
+{
+ "week": 5,
+ "kind": "Indian case",
+ "title": "Power Grid's regulated returns: how tariff cash flows are built",
+ "titleHtml": "Power Grid's <i>regulated</i> returns",
+ "lead": "A regulated transmission line doesn't earn what the market will pay. It earns a tariff the regulator builds up from its costs, plus a set return on equity. Today you read a real tariff order and rebuild that logic.",
+ "duration": "1 hour · the tariff order open",
+ "blocks": [
+  {
+   "type": "box",
+   "items": [
+    "<strong>Source:</strong> <a href=\"https://cercind.gov.in/2026/orders/478-TT-2025.pdf\">CERC order on Petition 478/TT/2025</a> (23 March 2026), which sets transmission charges for a Power Grid asset for 2024-29.",
+    "<strong>Key terms from the order:</strong> base return on equity of 15.5% for existing transmission systems (15.0% for projects commissioned from 1 April 2024), and a 70:30 debt-to-equity split."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–20",
+     "text": "Skim the order. Find the table of annual transmission charges and the regulations it quotes on return on equity."
+    },
+    {
+     "min": "20–40",
+     "text": "Work the simplified example below by hand."
+    },
+    {
+     "min": "40–60",
+     "text": "Answer the questions, then write three observations."
+    }
+   ]
+  },
+  {
+   "type": "h",
+   "text": "How the annual charge is built"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Depreciation:</strong> recovers the capital cost over the asset's life.",
+    "<strong>Interest on loan:</strong> on the debt part of the capital cost.",
+    "<strong>Return on equity:</strong> the set rate on the equity part.",
+    "<strong>O&amp;M expenses</strong> and <strong>interest on working capital</strong>.",
+    "Add them up and that's the annual charge, paid by the users of the grid for making the line available."
+   ]
+  },
+  {
+   "type": "box",
+   "items": [
+    "<strong>Simplified example (₹ crore, made-up):</strong> a new line costs 1,000, funded 70:30 debt to equity. Depreciation over 25 years. Loan interest 8%. Return on equity 15%. O&amp;M 20. Interest on working capital 5."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "What is the year 1 annual charge, and what share of it is return on equity?",
+   "answer": [
+    "Depreciation 1,000 ÷ 25 = 40. Interest 8% × 700 = 56. Return on equity 15% × 300 = 45. O&amp;M 20. Working capital interest 5.",
+    "Annual charge = <strong>166</strong>. Return on equity is 45 ÷ 166 = about <strong>27%</strong> of it."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "The equity in a regulated line earns a set 15% for 25 years, almost regardless of traffic on the grid. If your required return on that equity is 12%, what is the NPV of the equity?",
+   "options": [
+    "Negative",
+    "About zero",
+    "Positive",
+    "It can't be estimated"
+   ],
+   "answer": 2,
+   "explain": "When an asset earns a regulated return above what investors require, its equity is worth more than its book value. That's why regulated utilities often trade above book."
+  },
+  {
+   "type": "open",
+   "q": "Why does the regulator set the return on equity rather than leave it to the market? Who benefits and who carries the risk?",
+   "answer": [
+    "Transmission is a natural monopoly, so a market price would be too high. A set return keeps tariffs down and gives investors certainty.",
+    "Consumers benefit from lower tariffs. Investors carry cost-overrun risk until the regulator approves the costs, and the risk that the set return is cut at the next review."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Three observations in your learning log, each tied to a page in the order."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Report",
+   "title": "POWERGRID annual reports",
+   "by": "Power Grid Corporation",
+   "url": "https://www.powergrid.in/en/annual-reports",
+   "why": "The business section explains the split between regulated and competitively bid assets."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "week": 5,
+ "kind": "Concept",
+ "title": "Time value of money, NPV and IRR",
+ "titleHtml": "Time value, <i>NPV</i> and IRR",
+ "lead": "The Valuation phase starts here. Every valuation method you'll meet rests on one idea: a rupee today is worth more than a rupee next year. Today you turn that into NPV and IRR.",
+ "duration": "1 hour · first 15 minutes are the critique of last week's essay",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–15",
+     "text": "Essay critique. Paste your Week 4 essay in the study thread. Claude critiques the argument only. Fix it and publish."
+    },
+    {
+     "min": "15–30",
+     "text": "Read the notes below and learn the two formulas."
+    },
+    {
+     "min": "30–60",
+     "text": "Work the project example by hand, with a calculator, then answer the questions."
+    }
+   ]
+  },
+  {
+   "type": "h",
+   "text": "The ideas"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Present value:</strong> a cash flow C received in t years is worth C ÷ (1 + r)<sup>t</sup> today, where r is the return you could earn elsewhere at the same risk.",
+    "<strong>NPV</strong> = the sum of all present values, including the upfront cost (negative). NPV above zero means the project beats the required return.",
+    "<strong>IRR</strong> is the discount rate that makes NPV exactly zero. It's the project's own rate of return.",
+    "The rule: accept if NPV &gt; 0, which is the same as IRR &gt; r, <em>for a simple project</em>. On Thursday you'll see when the two disagree."
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Worked example (₹ crore, made-up numbers)"
+  },
+  {
+   "type": "box",
+   "items": [
+    "A small solar plant costs 1,000 today and returns 300, 350, 400 and 450 at the end of years 1 to 4. The required return is 10%."
+   ]
+  },
+  {
+   "type": "open",
+   "q": "Work out the NPV at 10%. Is the IRR above or below 10%?",
+   "answer": [
+    "Present values: 300 ÷ 1.1 = 272.7; 350 ÷ 1.21 = 289.3; 400 ÷ 1.331 = 300.5; 450 ÷ 1.4641 = 307.4. Total 1,169.9.",
+    "NPV = 1,169.9 − 1,000 = <strong>169.9</strong>. It's positive, so the IRR is above 10%. (It's about 17.1%: you'll confirm that in Excel tomorrow.)"
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "If the required return rises from 10% to 14%, what happens to this project's NPV?",
+   "options": [
+    "It rises",
+    "It falls, but stays positive",
+    "It becomes negative",
+    "It doesn't change"
+   ],
+   "answer": 1,
+   "explain": "A higher discount rate shrinks every future cash flow's present value. The IRR is about 17%, so at 14% the NPV is lower but still above zero."
+  },
+  {
+   "type": "mcq",
+   "q": "Why does a rise in interest rates usually lower the value of infrastructure assets?",
+   "options": [
+    "Because toll and tariff revenue fall",
+    "Because their cash flows are long and far in the future, so a higher discount rate cuts their present value a lot",
+    "Because they stop paying dividends",
+    "It doesn't affect them"
+   ],
+   "answer": 1,
+   "explain": "A cash flow 25 years out is hit far harder by a higher rate than one next year. Long-lived assets behave like long-dated bonds."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Week 4 essay critiqued, fixed and published.",
+    "The PV and NPV formulas written from memory in your log."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Course",
+   "title": "Valuation (Spring 2027, undergraduate)",
+   "by": "Aswath Damodaran, NYU Stern",
+   "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/equityUG.html",
+   "why": "The free course the plan follows. Classes start 20 January 2027 and recordings are posted as they happen."
+  }
+ ]
+}

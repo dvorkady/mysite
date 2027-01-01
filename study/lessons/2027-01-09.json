@@ -1,0 +1,58 @@
+{
+ "week": 5,
+ "kind": "Saturday build",
+ "title": "Build free cash flow from the Week 4 model",
+ "titleHtml": "Build: <i>free cash flow</i> from your model",
+ "lead": "Your audited Power Grid model already has the pieces. Today you add a free cash flow block, the input every DCF valuation from next week onward will use.",
+ "duration": "2.5 hours · build it yourself, audit afterwards",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Steps"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "text": "Open W04_powergrid_audited.xlsx and save it as W05_powergrid_fcf.xlsx."
+    },
+    {
+     "text": "Add a free cash flow to the firm (FCFF) block for FY27 to FY31: EBIT × (1 − tax rate) + depreciation − capex − increase in working capital."
+    },
+    {
+     "text": "Add free cash flow to equity (FCFE): FCFF − interest × (1 − tax rate) + net new borrowing."
+    },
+    {
+     "text": "Discount FCFF at 10% with a discount factor row, and find the NPV of the five years. (Next week you'll replace 10% with a proper WACC and add a terminal value.)"
+    },
+    {
+     "text": "Add a check: FCFE should equal dividends plus the change in cash. If it doesn't, find out why."
+    },
+    {
+     "text": "Post the file in the study thread. Claude audits it."
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Why does FCFF use EBIT × (1 − tax) rather than net income?",
+   "options": [
+    "Net income isn't reported",
+    "FCFF is the cash available to all capital providers, so it is measured before interest, with tax as if the firm had no debt",
+    "EBIT is always bigger",
+    "Tax doesn't matter"
+   ],
+   "answer": 1,
+   "explain": "FCFF values the whole business regardless of how it is financed. The tax benefit of debt is counted later, in the discount rate (WACC)."
+  },
+  {
+   "type": "log",
+   "items": [
+    "Workbook saved as W05_powergrid_fcf.xlsx.",
+    "FCFE check passes.",
+    "Sent to Claude for audit."
+   ]
+  }
+ ],
+ "later": []
+}

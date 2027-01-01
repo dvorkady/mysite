@@ -1,0 +1,38 @@
+{
+ "week": 5,
+ "kind": "Sunday essay",
+ "title": "Essay: why IRR misleads",
+ "titleHtml": "Essay: why <i>IRR</i> misleads",
+ "lead": "Write 600 to 800 words from Friday's outline. Write alone, with no AI drafting.",
+ "duration": "2 hours",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "How to approach it"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Open with your thesis in the first two sentences.",
+    "Use at least two of the three traps, with a numerical example you worked yourself.",
+    "Bring in one infrastructure setting: a fund's returns, a regulated asset, or a toll road bid.",
+    "End with what a careful investor should ask for alongside IRR."
+   ]
+  },
+  {
+   "type": "box",
+   "items": [
+    "On Monday 11 January, the first 15 minutes are Claude's critique of the <strong>argument</strong> only."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Draft essay saved.",
+    "Word count between 600 and 800.",
+    "Week 5 total: 5 weekday hours + 4.5 weekend hours = 9.5."
+   ]
+  }
+ ],
+ "later": []
+}

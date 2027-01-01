@@ -1,0 +1,101 @@
+{
+ "week": 5,
+ "kind": "Concept and quiz",
+ "title": "Why IRR can mislead, then a quiz",
+ "titleHtml": "Why <i>IRR</i> can mislead, then a quiz",
+ "lead": "IRR is the number deal teams quote most, and the one that misleads most often. Today you learn the three traps, then Claude quizzes you.",
+ "duration": "1 hour · 20 minutes of it is a quiz with Claude",
+ "blocks": [
+  {
+   "type": "h",
+   "text": "Plan for the hour"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "min": "0–20",
+     "text": "Read the three traps below and answer the questions."
+    },
+    {
+     "min": "20–25",
+     "text": "Skim the first pages of Damodaran's <a href=\"https://www.stern.nyu.edu/~adamodar/pdfiles/eqnotes/ValIntroSpr27.pdf\">Introduction to Valuation slides</a> for Spring 2027."
+    },
+    {
+     "min": "25–45",
+     "text": "Quiz. Post \"quiz\" in the study thread. Claude asks 12 questions on Monday to Wednesday, one at a time. No notes."
+    },
+    {
+     "min": "45–60",
+     "text": "Rework every miss."
+    }
+   ]
+  },
+  {
+   "type": "h",
+   "text": "Three traps"
+  },
+  {
+   "type": "list",
+   "items": [
+    "<strong>Scale:</strong> IRR is a percentage, not rupees. A small project can have a higher IRR and create far less value.",
+    "<strong>Reinvestment:</strong> IRR quietly assumes you can reinvest every cash flow at the IRR itself. A 30% IRR assumes 30% opportunities keep appearing.",
+    "<strong>Timing:</strong> early cash back lifts IRR even if total profit is lower. Funds can raise IRR by returning cash early, while the multiple of money falls."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Project A: invest 100, get 130 in a year. Project B: invest 1,000, get 1,200 in a year. Your required return is 10% and you can only do one. Which creates more value?",
+   "options": [
+    "A, because its IRR is 30% against 20%",
+    "B, because its NPV is about 91 against about 18",
+    "They are equal",
+    "Neither"
+   ],
+   "answer": 1,
+   "explain": "At 10%, A's NPV is 130 ÷ 1.1 − 100 = 18.2. B's is 1,200 ÷ 1.1 − 1,000 = 90.9. IRR ranks A first; NPV, which measures value in rupees, picks B."
+  },
+  {
+   "type": "mcq",
+   "q": "A fund returns most of its money in year 2 instead of year 5, but the total it returns falls slightly. What usually happens?",
+   "options": [
+    "IRR falls and the money multiple rises",
+    "IRR rises and the money multiple falls slightly",
+    "Both rise",
+    "Both fall"
+   ],
+   "answer": 1,
+   "explain": "IRR rewards speed. The multiple (total returned ÷ invested) rewards size. That's why investors quote both."
+  },
+  {
+   "type": "open",
+   "q": "In one or two sentences: when would you trust IRR, and when would you insist on NPV?",
+   "answer": [
+    "IRR is fine for comparing similar-sized projects with similar timing. When size, timing or the pattern of cash flows differs, or when you can only pick one, use NPV at the right discount rate."
+   ]
+  },
+  {
+   "type": "log",
+   "items": [
+    "Quiz score out of 12.",
+    "Weak-spots list updated."
+   ]
+  }
+ ],
+ "later": [
+  {
+   "kind": "Slides",
+   "title": "Introduction to Valuation (Spring 2027)",
+   "by": "Aswath Damodaran",
+   "url": "https://www.stern.nyu.edu/~adamodar/pdfiles/eqnotes/ValIntroSpr27.pdf",
+   "why": "The slides for Session 2 of his course."
+  },
+  {
+   "kind": "Lectures",
+   "title": "Valuation webcasts, Spring 2027",
+   "by": "Aswath Damodaran, NYU Stern",
+   "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/webcasteqUGspr27.htm",
+   "why": "Session recordings get posted here from 20 January 2027."
+  }
+ ]
+}
